@@ -1,0 +1,1 @@
+cmd = /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds/k27me3_lost.bed mm10 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/D2_p12_k27me3_lost_vs_gained -bg /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds/k27me3_gained.bed -size given -mask -p 8

@@ -1,0 +1,34 @@
+=========================================
+Adult DMR BED preparation for deepTools
+Job ID: 56680789  Node: exp-4-50  Start: Wed Dec 23 03:43:22 PST 2026
+=========================================
+  mc_hyper: genes=7522 promoters=966 overall=9151
+  mc_hypo: genes=3267 promoters=726 overall=5357
+  mc_all: genes=10789 promoters=1692 overall=13735
+  hmc_hyper: genes=1967 promoters=156 overall=3344
+  hmc_hypo: genes=9532 promoters=274 overall=9467
+  hmc_all: genes=11499 promoters=430 overall=12074
+
+BED files:
+  11499 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_hmc_all_genes.bed
+  12074 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_hmc_all_overall.bed
+    430 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_hmc_all_promoters.bed
+   1967 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_hmc_hyper_genes.bed
+   3344 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_hmc_hyper_overall.bed
+    156 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_hmc_hyper_promoters.bed
+   9532 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_hmc_hypo_genes.bed
+   9467 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_hmc_hypo_overall.bed
+    274 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_hmc_hypo_promoters.bed
+  10789 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_mc_all_genes.bed
+  13735 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_mc_all_overall.bed
+   1692 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_mc_all_promoters.bed
+   7522 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_mc_hyper_genes.bed
+   9151 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_mc_hyper_overall.bed
+    966 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_mc_hyper_promoters.bed
+   3267 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_mc_hypo_genes.bed
+   5357 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_mc_hypo_overall.bed
+    726 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/beds/adult_dmr_mc_hypo_promoters.bed
+ 101948 total
+
+End: Wed Dec 23 03:43:26 PST 2026
+=========================================

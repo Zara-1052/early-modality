@@ -1,0 +1,136 @@
+#!/bin/bash
+# histone_dmr_analysis/scripts/04_computematrix_marks_at_dmrs.sb
+#SBATCH --job-name=cm_marks_dmrs
+#SBATCH --output=/expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/logs/%x_%j.out
+#SBATCH --partition=shared
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=32
+#SBATCH --mem=128G
+#SBATCH --time=12:00:00
+#SBATCH --account=csd940
+
+# deepTools computeMatrix + plotProfile + plotHeatmap for histone marks
+# centered on adult DMR loci.
+#
+# For each DMR BED (meth × direction × region), compute signal matrix
+# using all 6 histone BigWigs (K119ub/K27ac/K27me3 × ctrl/mut) plus
+# 4 methylation BigWigs (mc/hmc × ctrl/mut).
+#
+# Output: results/metaprofiles/{name}_profile.png, {name}_heatmap.png
+
+source ~/.bashrc
+conda activate calder2_env
+set -eo pipefail
+
+BASE="/expanse/lustre/projects/csd940/zalibhai"
+OUT_BASE="${BASE}/histone_dmr_analysis"
+BED_DIR="${OUT_BASE}/data/beds"
+OUT_DIR="${OUT_BASE}/results/metaprofiles"
+BIGWIG_DIR="${BASE}/sdsc/bigwigs"
+METH_BW="${BASE}/biomodal/evoC-run/exports/bigwig/merged_percpg"
+BLACKLIST="${BASE}/mariner_hi-c/tads/mm10-blacklist.v2.bed"
+
+mkdir -p "$OUT_DIR"
+
+echo "========================================="
+echo "computeMatrix: histone marks at adult DMRs"
+echo "Job ID: $SLURM_JOB_ID  Node: $HOSTNAME  Start: $(date)"
+echo "========================================="
+
+# Histone BigWigs
+HIST_BWS=(
+    "${BIGWIG_DIR}/H2AK119ubCtrl.bw"
+    "${BIGWIG_DIR}/H2AK119ubMut.bw"
+    "${BIGWIG_DIR}/H3K27acCtrl.bw"
+    "${BIGWIG_DIR}/H3K27acMut.bw"
+    "${BIGWIG_DIR}/H3K27me3Ctrl.bw"
+    "${BIGWIG_DIR}/H3K27me3Mut.bw"
+)
+HIST_LABELS=(K119ub_ctrl K119ub_mut K27ac_ctrl K27ac_mut K27me3_ctrl K27me3_mut)
+
+# Methylation BigWigs
+METH_BWS=(
+    "${METH_BW}/CG_mc_ctrl.bw"
+    "${METH_BW}/CG_mc_mut.bw"
+    "${METH_BW}/CG_hmc_ctrl.bw"
+    "${METH_BW}/CG_hmc_mut.bw"
+)
+METH_LABELS=(mC_ctrl mC_mut hmC_ctrl hmC_mut)
+
+ALL_BWS=("${HIST_BWS[@]}" "${METH_BWS[@]}")
+ALL_LABELS=("${HIST_LABELS[@]}" "${METH_LABELS[@]}")
+
+for F in "${ALL_BWS[@]}" "$BLACKLIST"; do
+    if [[ ! -s "$F" ]]; then
+        echo "ERROR: missing or empty: $F"
+        exit 1
+    fi
+done
+
+METHS=(mc hmc)
+DIRS=(hyper hypo)
+REGION_KEYS=(overall genes promoters)
+
+for METH in "${METHS[@]}"; do
+    for DIR in "${DIRS[@]}"; do
+        for REGION in "${REGION_KEYS[@]}"; do
+            BED_FILE="${BED_DIR}/adult_dmr_${METH}_${DIR}_${REGION}.bed"
+            NAME="${METH}_${DIR}_${REGION}"
+
+            if [[ ! -s "$BED_FILE" ]]; then
+                echo "SKIP: ${NAME} (empty or missing BED)"
+                continue
+            fi
+
+            N_REGIONS=$(wc -l < "$BED_FILE")
+            if [[ "$N_REGIONS" -lt 50 ]]; then
+                echo "SKIP: ${NAME} (only ${N_REGIONS} regions, need ≥50)"
+                continue
+            fi
+
+            echo ""
+            echo "--- ${NAME} (${N_REGIONS} regions) ---"
+
+            MATRIX="${OUT_DIR}/${NAME}.gz"
+
+            computeMatrix reference-point \
+                --referencePoint center \
+                -S "${ALL_BWS[@]}" \
+                -R "$BED_FILE" \
+                --samplesLabel "${ALL_LABELS[@]}" \
+                -b 10000 -a 10000 \
+                --binSize 50 \
+                --sortRegions keep \
+                -bl "$BLACKLIST" \
+                --numberOfProcessors 32 \
+                -o "$MATRIX"
+
+            plotProfile \
+                -m "$MATRIX" \
+                --perGroup \
+                --plotTitle "${NAME}: Histone + Methylation Signal at DMRs" \
+                --yAxisLabel "Signal" \
+                -o "${OUT_DIR}/${NAME}_profile.png" \
+                --dpi 300
+
+            plotHeatmap \
+                -m "$MATRIX" \
+                --colorMap RdBu_r \
+                --plotTitle "${NAME}" \
+                -o "${OUT_DIR}/${NAME}_heatmap.png" \
+                --dpi 300
+
+            echo "  Profile: ${OUT_DIR}/${NAME}_profile.png"
+            echo "  Heatmap: ${OUT_DIR}/${NAME}_heatmap.png"
+        done
+    done
+done
+
+echo ""
+echo "========================================="
+echo "Output files:"
+ls -lh "${OUT_DIR}"/*.png 2>/dev/null | wc -l
+echo " PNG files generated"
+echo "End: $(date)"
+echo "========================================="

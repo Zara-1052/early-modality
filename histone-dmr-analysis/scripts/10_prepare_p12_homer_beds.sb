@@ -1,0 +1,196 @@
+#!/bin/bash
+# histone_dmr_analysis/scripts/10_prepare_p12_homer_beds.sb
+#SBATCH --job-name=p12_homer_beds
+#SBATCH --output=/expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/logs/%x_%j.out
+#SBATCH --partition=shared
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=8G
+#SBATCH --time=00:30:00
+#SBATCH --account=csd940
+
+# Prepare P12 BED files for HOMER motif enrichment.
+# Mirrors the adult prepare_beds.sb from mariner_hi-c but uses P12 inputs:
+#   - P12 DMRs from early-modality modality results (gene body)
+#   - P12 K27ac fullpeak BEDs from early-modality/data/fullpeak/
+#   - P12 K27me3 peaks from mariner_hi-c/peaks/new/
+#
+# P12 K119ub DiffBind does not exist — B1-B4 comparisons skipped.
+
+set -eo pipefail
+
+echo "========================================="
+echo "P12 HOMER BED Preparation"
+echo "Job ID: $SLURM_JOB_ID  Node: $HOSTNAME  Start: $(date)"
+echo "========================================="
+
+BASE="/expanse/lustre/projects/csd940/zalibhai"
+OUT_BASE="${BASE}/histone_dmr_analysis"
+BED_DIR="${OUT_BASE}/results/homer_p12/beds"
+
+P12_DMR_DIR="${BASE}/early-modality/Results/gencode.vM25.mouse.genes.annotation/DMR_20261008_101358"
+P12_MC="${P12_DMR_DIR}/DMR_mc_control__mutant_20261008_101358.bed"
+P12_HMC="${P12_DMR_DIR}/DMR_hmc_control__mutant_20261008_101358.bed"
+P12_K27AC_UP="${BASE}/early-modality/data/fullpeak/P12_H3K27ac_fullpeak_up.bed"
+P12_K27AC_DN="${BASE}/early-modality/data/fullpeak/P12_H3K27ac_fullpeak_down.bed"
+P12_K27ME3_UP="${BASE}/mariner_hi-c/peaks/new/P12_H3K27me3_up.bed"
+P12_K27ME3_DN="${BASE}/mariner_hi-c/peaks/new/P12_H3K27me3_down.bed"
+
+echo "Configuration:"
+echo "  P12 DMR mc:    ${P12_MC}"
+echo "  P12 DMR hmc:   ${P12_HMC}"
+echo "  P12 K27ac up:  ${P12_K27AC_UP}"
+echo "  P12 K27ac dn:  ${P12_K27AC_DN}"
+echo "  P12 K27me3 up: ${P12_K27ME3_UP}"
+echo "  P12 K27me3 dn: ${P12_K27ME3_DN}"
+echo "  Output BED:    ${BED_DIR}"
+echo ""
+
+echo "Input validation:"
+REQUIRED=("$P12_MC" "$P12_HMC" "$P12_K27AC_UP" "$P12_K27AC_DN" "$P12_K27ME3_UP" "$P12_K27ME3_DN")
+MISSING=0
+for SRC in "${REQUIRED[@]}"; do
+    if [[ ! -s "$SRC" ]]; then
+        echo "  ERROR: Missing or empty: $SRC"
+        MISSING=$((MISSING + 1))
+    else
+        echo "  OK: $(basename "$SRC") ($(wc -l < "$SRC") lines)"
+    fi
+done
+if [[ $MISSING -gt 0 ]]; then
+    echo "ERROR: ${MISSING} required file(s) missing."
+    exit 1
+fi
+echo ""
+
+mkdir -p "$BED_DIR"
+
+# --- A1-A4: P12 DMR BEDs (add chr prefix, extract hyper/hypo) ---
+
+echo "Converting P12 DMR BEDs..."
+
+# mc hyper (q<0.05, mod_difference > 0)
+awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 > 0 {
+    chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+    print chr"\t"$2"\t"$3
+}' "$P12_MC" > "${BED_DIR}/mc_hyper_homer.bed"
+
+# mc hypo
+awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 < 0 {
+    chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+    print chr"\t"$2"\t"$3
+}' "$P12_MC" > "${BED_DIR}/mc_hypo_homer.bed"
+
+# hmc hyper
+awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 > 0 {
+    chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+    print chr"\t"$2"\t"$3
+}' "$P12_HMC" > "${BED_DIR}/hmc_hyper_homer.bed"
+
+# hmc hypo
+awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 < 0 {
+    chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+    print chr"\t"$2"\t"$3
+}' "$P12_HMC" > "${BED_DIR}/hmc_hypo_homer.bed"
+
+echo "  mc_hyper_homer.bed:  $(wc -l < "${BED_DIR}/mc_hyper_homer.bed") regions"
+echo "  mc_hypo_homer.bed:   $(wc -l < "${BED_DIR}/mc_hypo_homer.bed") regions"
+echo "  hmc_hyper_homer.bed: $(wc -l < "${BED_DIR}/hmc_hyper_homer.bed") regions"
+echo "  hmc_hypo_homer.bed:  $(wc -l < "${BED_DIR}/hmc_hypo_homer.bed") regions"
+echo ""
+
+# --- A5: Coordinated (mc hyper ∩ hmc hypo at same gene) vs Discordant ---
+
+echo "Extracting coordinated and discordant P12 DMR BEDs..."
+
+# Extract gene names for each direction
+awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 > 0 && NF>=14 { print $14 }' "$P12_MC" \
+    | sort -u > "${BED_DIR}/.mc_hyper_genes.tmp"
+awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 < 0 && NF>=14 { print $14 }' "$P12_HMC" \
+    | sort -u > "${BED_DIR}/.hmc_hypo_genes.tmp"
+awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 < 0 && NF>=14 { print $14 }' "$P12_MC" \
+    | sort -u > "${BED_DIR}/.mc_hypo_genes.tmp"
+awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 > 0 && NF>=14 { print $14 }' "$P12_HMC" \
+    | sort -u > "${BED_DIR}/.hmc_hyper_genes.tmp"
+
+# Coordinated Q4: mc hyper AND hmc hypo at same gene
+comm -12 "${BED_DIR}/.mc_hyper_genes.tmp" "${BED_DIR}/.hmc_hypo_genes.tmp" \
+    > "${BED_DIR}/.coordinated_genes.tmp"
+
+# Discordant Q2: mc hypo AND hmc hyper at same gene
+comm -12 "${BED_DIR}/.mc_hypo_genes.tmp" "${BED_DIR}/.hmc_hyper_genes.tmp" \
+    > "${BED_DIR}/.discordant_genes.tmp"
+
+N_COORD=$(wc -l < "${BED_DIR}/.coordinated_genes.tmp")
+N_DISCORD=$(wc -l < "${BED_DIR}/.discordant_genes.tmp")
+echo "  Coordinated genes (mc↑/hmc↓): ${N_COORD}"
+echo "  Discordant genes (mc↓/hmc↑):  ${N_DISCORD}"
+
+# Extract BED3 for coordinated genes from mc_hyper (use mc coordinates)
+awk -F'\t' 'NR==FNR { genes[$1]=1; next }
+    FNR>1 && $12+0 < 0.05 && $9+0 > 0 && NF>=14 && ($14 in genes) {
+    chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+    print chr"\t"$2"\t"$3
+}' "${BED_DIR}/.coordinated_genes.tmp" "$P12_MC" \
+    > "${BED_DIR}/coordinated_q4.bed"
+
+# Extract BED3 for discordant genes from mc_hypo
+awk -F'\t' 'NR==FNR { genes[$1]=1; next }
+    FNR>1 && $12+0 < 0.05 && $9+0 < 0 && NF>=14 && ($14 in genes) {
+    chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+    print chr"\t"$2"\t"$3
+}' "${BED_DIR}/.discordant_genes.tmp" "$P12_MC" \
+    > "${BED_DIR}/discordant_q2.bed"
+
+echo "  coordinated_q4.bed:  $(wc -l < "${BED_DIR}/coordinated_q4.bed") regions"
+echo "  discordant_q2.bed:   $(wc -l < "${BED_DIR}/discordant_q2.bed") regions"
+echo ""
+
+# --- C1-C4: P12 K27ac fullpeak BEDs (already BED3 with chr prefix) ---
+
+echo "Copying P12 K27ac fullpeak BEDs..."
+cp "$P12_K27AC_UP" "${BED_DIR}/k27ac_gained.bed"
+cp "$P12_K27AC_DN" "${BED_DIR}/k27ac_lost.bed"
+echo "  k27ac_gained.bed: $(wc -l < "${BED_DIR}/k27ac_gained.bed") regions"
+echo "  k27ac_lost.bed:   $(wc -l < "${BED_DIR}/k27ac_lost.bed") regions"
+echo ""
+
+# --- D1-D4: P12 K27me3 peaks (from peaks/new/) ---
+
+echo "Copying P12 K27me3 BEDs..."
+cp "$P12_K27ME3_UP" "${BED_DIR}/k27me3_gained.bed"
+cp "$P12_K27ME3_DN" "${BED_DIR}/k27me3_lost.bed"
+echo "  k27me3_gained.bed: $(wc -l < "${BED_DIR}/k27me3_gained.bed") regions"
+echo "  k27me3_lost.bed:   $(wc -l < "${BED_DIR}/k27me3_lost.bed") regions"
+echo ""
+
+# --- Cleanup and validation ---
+
+rm -f "${BED_DIR}"/.*.tmp
+
+echo "Final BED validation:"
+ALL_VALID=1
+for BED_FILE in mc_hyper_homer.bed mc_hypo_homer.bed hmc_hyper_homer.bed hmc_hypo_homer.bed \
+                coordinated_q4.bed discordant_q2.bed \
+                k27ac_gained.bed k27ac_lost.bed \
+                k27me3_gained.bed k27me3_lost.bed; do
+    FPATH="${BED_DIR}/${BED_FILE}"
+    if [[ ! -s "$FPATH" ]]; then
+        echo "  WARNING: ${BED_FILE} is empty"
+        ALL_VALID=0
+    else
+        echo "  OK: ${BED_FILE} ($(wc -l < "$FPATH") regions)"
+    fi
+done
+
+echo ""
+if [[ $ALL_VALID -eq 0 ]]; then
+    echo "WARNING: One or more BED files are empty. HOMER jobs using them will fail."
+else
+    echo "All 10 BED files validated successfully."
+fi
+echo "End time: $(date)"
+echo "========================================="
+
+exit 0

@@ -1,0 +1,104 @@
+#!/bin/bash
+# histone_dmr_analysis/scripts/03_prepare_adult_dmr_beds.sb
+#SBATCH --job-name=dmr_beds_prep
+#SBATCH --output=/expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/logs/%x_%j.out
+#SBATCH --partition=shared
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=8G
+#SBATCH --time=00:30:00
+#SBATCH --account=csd940
+
+# Prepare adult DMR BEDs for deepTools computeMatrix.
+# BED3 (chr, start, end) stratified by direction × region × meth type.
+#
+# Output: data/beds/adult_dmr_{meth}_{direction}_{region}.bed
+
+source ~/.bashrc
+conda activate mariner_env
+set -eo pipefail
+
+BASE="/expanse/lustre/projects/csd940/zalibhai"
+OUT_BASE="${BASE}/histone_dmr_analysis"
+BED_DIR="${OUT_BASE}/data/beds"
+DMR_BASE="${BASE}/mariner_hi-c/biomodal/downstream/modality/DMR_processed/CG"
+
+mkdir -p "$BED_DIR"
+
+echo "========================================="
+echo "Adult DMR BED preparation for deepTools"
+echo "Job ID: $SLURM_JOB_ID  Node: $HOSTNAME  Start: $(date)"
+echo "========================================="
+
+ANNOTATIONS=(genes promoters cpg_islands cpg_shores cpg_shelves tss_region)
+
+extract_dmr_bed() {
+    local SIG_BED="$1"
+    local DIRECTION="$2"  # hyper, hypo, or all
+    local OUT_FILE="$3"
+
+    if [[ ! -s "$SIG_BED" ]]; then
+        touch "$OUT_FILE"
+        return
+    fi
+
+    case "$DIRECTION" in
+        hyper)
+            awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 > 0 {
+                chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+                print chr"\t"$2"\t"$3
+            }' "$SIG_BED" >> "$OUT_FILE"
+            ;;
+        hypo)
+            awk -F'\t' 'NR>1 && $12+0 < 0.05 && $9+0 < 0 {
+                chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+                print chr"\t"$2"\t"$3
+            }' "$SIG_BED" >> "$OUT_FILE"
+            ;;
+        all)
+            awk -F'\t' 'NR>1 && $12+0 < 0.05 {
+                chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+                print chr"\t"$2"\t"$3
+            }' "$SIG_BED" >> "$OUT_FILE"
+            ;;
+    esac
+}
+
+for METH in mc hmc; do
+    for DIR in hyper hypo all; do
+        # Gene body
+        GENE_OUT="${BED_DIR}/adult_dmr_${METH}_${DIR}_genes.bed"
+        > "$GENE_OUT"
+        extract_dmr_bed "${DMR_BASE}/genes/bed/${METH}_significant_q0.05.bed" "$DIR" "$GENE_OUT"
+        sort -k1,1 -k2,2n -o "$GENE_OUT" "$GENE_OUT"
+
+        # Promoter
+        PROM_OUT="${BED_DIR}/adult_dmr_${METH}_${DIR}_promoters.bed"
+        > "$PROM_OUT"
+        extract_dmr_bed "${DMR_BASE}/promoters/bed/${METH}_significant_q0.05.bed" "$DIR" "$PROM_OUT"
+        sort -k1,1 -k2,2n -o "$PROM_OUT" "$PROM_OUT"
+
+        # Overall: union of all 6 annotations, merged
+        OVERALL_TMP="${BED_DIR}/.tmp_overall_${METH}_${DIR}.bed"
+        > "$OVERALL_TMP"
+        for ANNOT in "${ANNOTATIONS[@]}"; do
+            SIG="${DMR_BASE}/${ANNOT}/bed/${METH}_significant_q0.05.bed"
+            if [[ -s "$SIG" ]]; then
+                extract_dmr_bed "$SIG" "$DIR" "$OVERALL_TMP"
+            fi
+        done
+        OVERALL_OUT="${BED_DIR}/adult_dmr_${METH}_${DIR}_overall.bed"
+        sort -k1,1 -k2,2n "$OVERALL_TMP" | bedtools merge -i - > "$OVERALL_OUT"
+        rm -f "$OVERALL_TMP"
+
+        echo "  ${METH}_${DIR}: genes=$(wc -l < "$GENE_OUT") promoters=$(wc -l < "$PROM_OUT") overall=$(wc -l < "$OVERALL_OUT")"
+    done
+done
+
+echo ""
+echo "BED files:"
+wc -l "${BED_DIR}"/adult_dmr_*.bed
+echo ""
+echo "End: $(date)"
+echo "========================================="

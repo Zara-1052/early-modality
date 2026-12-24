@@ -1,0 +1,300 @@
+Local fixture directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90
+test_installed_profile_drift (__main__.MigrationTest.test_installed_profile_drift) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_installed_profile_drift/astra-config-backups/836e912b7f3046df86cf85b3f91033a7
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_installed_profile_drift/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_installed_profile_drift/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_installed_profile_drift/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_migration_and_rerun (__main__.MigrationTest.test_migration_and_rerun) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_migration_and_rerun/astra-config-backups/8b6804722ed04e799da25cb3188b91bd
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_migration_and_rerun/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_migration_and_rerun/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_report_changes_before_writing (__main__.MigrationTest.test_report_changes_before_writing) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Expected rejection: Settings differ in /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5b8113965f404220b254b5d730d9ff90/test_report_changes_before_writing/codex-home/astra-preflight.config.toml
+hooks.SessionStart[0].hooks[0].timeout: expected 30, found 90
+permissions.astra-research.filesystem./data: expected 'read', found 'write'
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.014s
+
+OK
+Local fixture directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7
+test_installed_profile_drift (__main__.MigrationTest.test_installed_profile_drift) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_installed_profile_drift/astra-config-backups/7d1476a158574ebc9fedb9d9a7d0fd61
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_installed_profile_drift/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_installed_profile_drift/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_installed_profile_drift/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_migration_and_rerun (__main__.MigrationTest.test_migration_and_rerun) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_migration_and_rerun/astra-config-backups/7588fd449ac0431e9a44f91609932b6c
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_migration_and_rerun/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_migration_and_rerun/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_report_changes_before_writing (__main__.MigrationTest.test_report_changes_before_writing) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Expected rejection: Settings differ in /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_report_changes_before_writing/codex-home/astra-preflight.config.toml
+hooks.SessionStart[0].hooks[0].timeout: expected 30, found 90
+permissions.astra-research.filesystem./data: expected 'read', found 'write'
+ok
+test_upgrade_installed_ec2_settings (__main__.MigrationTest.test_upgrade_installed_ec2_settings) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_upgrade_installed_ec2_settings/astra-config-backups/d5b2e8cc525247129f970d680f064323
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_upgrade_installed_ec2_settings/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_upgrade_installed_ec2_settings/astra-config-backups/d786ddbe64a14b34863c4da862b6d7a2
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_upgrade_installed_ec2_settings/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/cebb376443b84f168bda72b6e52c43d7/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.023s
+
+OK
+Local fixture directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5
+test_installed_profile_drift (__main__.MigrationTest.test_installed_profile_drift) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_installed_profile_drift/astra-config-backups/224e7d7da7cc43b994b28b4765cdcf66
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_installed_profile_drift/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_installed_profile_drift/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_installed_profile_drift/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_migration_and_rerun (__main__.MigrationTest.test_migration_and_rerun) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_migration_and_rerun/astra-config-backups/ef5a5a9ebfc64380aa6b94f992393361
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_migration_and_rerun/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_migration_and_rerun/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_preflight_hook_agrees_with_profile (__main__.MigrationTest.test_preflight_hook_agrees_with_profile) ... PASS preflight startup
+ok
+test_report_changes_before_writing (__main__.MigrationTest.test_report_changes_before_writing) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Expected rejection: Settings differ in /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_report_changes_before_writing/codex-home/astra-preflight.config.toml
+hooks.SessionStart[0].hooks[0].timeout: expected 30, found 90
+permissions.astra-research.filesystem./data: expected 'read', found 'write'
+ok
+test_upgrade_installed_ec2_settings (__main__.MigrationTest.test_upgrade_installed_ec2_settings) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_upgrade_installed_ec2_settings/astra-config-backups/09c038af7bcf42549c5344b74bbc735f
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_upgrade_installed_ec2_settings/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_upgrade_installed_ec2_settings/astra-config-backups/1eabe75440384cfaa0004531aea0151f
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_upgrade_installed_ec2_settings/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/9cbb0296d42e4179ad14f7cf18e617a5/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.028s
+
+OK
+Local fixture directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1
+test_host_resolver_target (__main__.MigrationTest.test_host_resolver_target) ... Host resolver /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_host_resolver_target/run/systemd/resolve/stub-resolv.conf nameservers 127.0.0.53
+ok
+test_installed_profile_drift (__main__.MigrationTest.test_installed_profile_drift) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_installed_profile_drift/astra-config-backups/7df3e497ff9f4c0eb012b5a83f3cbead
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_installed_profile_drift/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_installed_profile_drift/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_installed_profile_drift/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_migration_and_rerun (__main__.MigrationTest.test_migration_and_rerun) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_migration_and_rerun/astra-config-backups/3761ae26b54146ef9ebf13fb74ee3ec9
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_migration_and_rerun/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_migration_and_rerun/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_preflight_hook_agrees_with_profile (__main__.MigrationTest.test_preflight_hook_agrees_with_profile) ... PASS preflight startup
+ok
+test_report_changes_before_writing (__main__.MigrationTest.test_report_changes_before_writing) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Expected rejection: Settings differ in /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_report_changes_before_writing/codex-home/astra-preflight.config.toml
+hooks.SessionStart[0].hooks[0].timeout: expected 30, found 90
+permissions.astra-research.filesystem./data: expected 'read', found 'write'
+ok
+test_resolver_upgrade_preserves_profile (__main__.MigrationTest.test_resolver_upgrade_preserves_profile) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_resolver_upgrade_preserves_profile/astra-config-backups/8a5da988c7db4e36bbbe73e85dbaecf5
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_resolver_upgrade_preserves_profile/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_resolver_upgrade_preserves_profile/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_resolver_upgrade_preserves_profile/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_resolver_upgrade_preserves_profile/astra-config-backups/68883926b2a64ad38cfa18e527928b3e
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_resolver_upgrade_preserves_profile/codex-home/config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_resolver_upgrade_preserves_profile/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_resolver_upgrade_preserves_profile/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_upgrade_installed_ec2_settings (__main__.MigrationTest.test_upgrade_installed_ec2_settings) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_upgrade_installed_ec2_settings/astra-config-backups/aed78317d3dd4625a940fd50222e0432
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_upgrade_installed_ec2_settings/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_upgrade_installed_ec2_settings/astra-config-backups/43e80156d25a4467a47ba38268d503e7
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_upgrade_installed_ec2_settings/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/5d7dde086c884e53a0a86d7e526533f1/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.042s
+
+OK
+Local fixture directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2
+test_host_resolver_target (__main__.MigrationTest.test_host_resolver_target) ... Host resolver /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_host_resolver_target/run/systemd/resolve/stub-resolv.conf nameservers 127.0.0.53
+ok
+test_installed_profile_drift (__main__.MigrationTest.test_installed_profile_drift) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_installed_profile_drift/astra-config-backups/659fe88375a044fc84e8e07c12bd7560
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_installed_profile_drift/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_installed_profile_drift/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_installed_profile_drift/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_migration_and_rerun (__main__.MigrationTest.test_migration_and_rerun) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_migration_and_rerun/astra-config-backups/105dfb773dc34747a91f2d5523db35e4
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_migration_and_rerun/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_migration_and_rerun/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_migration_and_rerun/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_only_slack_send_is_preapproved (__main__.MigrationTest.test_only_slack_send_is_preapproved) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_only_slack_send_is_preapproved/astra-config-backups/b1e84590ebfe4b58a2cad60612637dc0
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_only_slack_send_is_preapproved/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_only_slack_send_is_preapproved/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_only_slack_send_is_preapproved/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_only_slack_send_is_preapproved/astra-config-backups/cdf02bbbfecf4d18a377ccd12a483c18
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_only_slack_send_is_preapproved/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_only_slack_send_is_preapproved/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_only_slack_send_is_preapproved/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_preflight_hook_agrees_with_profile (__main__.MigrationTest.test_preflight_hook_agrees_with_profile) ... PASS preflight startup
+ok
+test_report_changes_before_writing (__main__.MigrationTest.test_report_changes_before_writing) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Expected rejection: Settings differ in /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_report_changes_before_writing/codex-home/astra-preflight.config.toml
+hooks.SessionStart[0].hooks[0].timeout: expected 30, found 90
+permissions.astra-research.filesystem./data: expected 'read', found 'write'
+ok
+test_resolver_upgrade_preserves_profile (__main__.MigrationTest.test_resolver_upgrade_preserves_profile) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_resolver_upgrade_preserves_profile/astra-config-backups/5622e82d4d9745ad8e9359e56a0600ef
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_resolver_upgrade_preserves_profile/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_resolver_upgrade_preserves_profile/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_resolver_upgrade_preserves_profile/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_resolver_upgrade_preserves_profile/astra-config-backups/b5ffa6c852764f22a732452462917cfd
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_resolver_upgrade_preserves_profile/codex-home/config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_resolver_upgrade_preserves_profile/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_resolver_upgrade_preserves_profile/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+test_upgrade_installed_ec2_settings (__main__.MigrationTest.test_upgrade_installed_ec2_settings) ... Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_upgrade_installed_ec2_settings/astra-config-backups/2b11afc775dd420e913039a3c37548cf
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_upgrade_installed_ec2_settings/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Backup directory /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_upgrade_installed_ec2_settings/astra-config-backups/fe8119a432624eac96265f329a10fa2b
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_upgrade_installed_ec2_settings/codex-home/config.toml
+Installed /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.preflight.toml preflight
+Checked /Users/zakiralibhai/early-modality/astra-bap1/setup/configuration/astra.candidate.toml research
+Checked /Users/zakiralibhai/early-modality/scripts/verify/astra-preflight/f3e375cbad654612b6affc2e0f17c3e2/test_upgrade_installed_ec2_settings/codex-home/astra-preflight.config.toml preflight
+EC2 files checked. Base :workspace, preflight astra-research (never).
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.054s
+
+OK

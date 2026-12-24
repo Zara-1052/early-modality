@@ -1,0 +1,6 @@
+Test state: /Users/zakiralibhai/early-modality/codex-setup/checks/c95baaeaa2f1436583cf3222728a137d
+PASS 650K and 720K boundaries, concurrent deduplication, skipped threshold and separate sessions
+PASS recovery, reset, long tool output, incomplete last record, missing transcript notice
+Live transcript (tokens, window, timestamp): (252750, 638400, '2026-12-20T07:40:55.697Z')
+Current thresholds: (500917, 554862)
+PASS historical usage replay: 226677 of 258400 Final reminder · 226,677 tokens in the last usage report. Preserve unfinished work before compaction.

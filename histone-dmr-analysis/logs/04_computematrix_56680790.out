@@ -1,0 +1,1605 @@
+=========================================
+computeMatrix: histone marks at adult DMRs
+Job ID: 56680790  Node: exp-5-22  Start: Wed Dec 23 08:49:37 PST 2026
+=========================================
+
+--- mc_hyper_overall (9151 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+ chrUn_GL456359	     22974
+chr4_JH584295_random	      1976
+ chrUn_GL456396	     21240
+ chrUn_GL456389	     28772
+chr5_JH584298_random	    184189
+ chrUn_GL456378	     31602
+ chrUn_GL456383	     38659
+chr1_GL456210_random	    169725
+chrY_JH584301_random	    259875
+chr5_JH584296_random	    199368
+ chrUn_GL456239	     40056
+ chrUn_GL456366	     47073
+ chrUn_GL456367	     42057
+ chrUn_GL456385	     35240
+ chrUn_GL456368	     20208
+chr4_GL456350_random	    227966
+chr5_JH584297_random	    205776
+ chrUn_GL456393	     55711
+chr1_GL456213_random	     39340
+chr4_JH584294_random	    191905
+ chrUn_GL456394	     24323
+chrY_JH584300_random	    182347
+chr1_GL456211_random	    241735
+chrY_JH584303_random	    158099
+ chrUn_GL456387	     24685
+ chrUn_GL456382	     23158
+chr1_GL456221_random	    206961
+chr1_GL456212_random	    153618
+chr7_GL456219_random	    175968
+chr4_JH584293_random	    207968
+ chrUn_GL456392	     23629
+chr4_GL456216_random	     66673
+chrX_GL456233_random	    336933
+ chrUn_GL456381	     25871
+chr5_JH584299_random	    953012
+ chrUn_GL456372	     28664
+ chrUn_GL456390	     24668
+ chrUn_GL456370	     26764
+ chrUn_GL456360	     31704
+chr5_GL456354_random	    195993
+chr4_JH584292_random	     14945
+           chrM	     16299
+ chrUn_JH584304	    114452
+ chrUn_GL456379	     72385
+chrY_JH584302_random	    155838
+Skipping chr1:88273213-88275213, due to being absent in the computeMatrix output.
+Skipping chr1:88277660-88389292, due to being absent in the computeMatrix output.
+Skipping chr1:171102718-171104718, due to being absent in the computeMatrix output.
+Skipping chr1:195241589-195241861, due to being absent in the computeMatrix output.
+Skipping chr10:14654754-14705559, due to being absent in the computeMatrix output.
+Skipping chr10:21295978-21368897, due to being absent in the computeMatrix output.
+Skipping chr10:22058829-22060829, due to being absent in the computeMatrix output.
+Skipping chr10:41188171-41303259, due to being absent in the computeMatrix output.
+Skipping chr10:45577828-45712344, due to being absent in the computeMatrix output.
+Skipping chr10:59879555-59899301, due to being absent in the computeMatrix output.
+Skipping chr10:80115802-80131424, due to being absent in the computeMatrix output.
+Skipping chr10:80986034-80988034, due to being absent in the computeMatrix output.
+Skipping chr10:81180870-81182870, due to being absent in the computeMatrix output.
+Skipping chr10:81183004-81193196, due to being absent in the computeMatrix output.
+Skipping chr10:81601183-81605183, due to being absent in the computeMatrix output.
+Skipping chr10:81606269-81620702, due to being absent in the computeMatrix output.
+Skipping chr10:81621784-81627796, due to being absent in the computeMatrix output.
+Skipping chr10:81628539-81647609, due to being absent in the computeMatrix output.
+Skipping chr10:81649058-81667360, due to being absent in the computeMatrix output.
+Skipping chr10:81705157-81707157, due to being absent in the computeMatrix output.
+Skipping chr10:81742820-81771160, due to being absent in the computeMatrix output.
+Skipping chr10:84441455-84445455, due to being absent in the computeMatrix output.
+Skipping chr10:118204941-118210046, due to being absent in the computeMatrix output.
+Skipping chr11:23256040-23298248, due to being absent in the computeMatrix output.
+Skipping chr11:43679870-43681870, due to being absent in the computeMatrix output.
+Skipping chr11:43681997-43721490, due to being absent in the computeMatrix output.
+Skipping chr11:51685385-51688873, due to being absent in the computeMatrix output.
+Skipping chr11:62879454-62916779, due to being absent in the computeMatrix output.
+Skipping chr11:74898070-75164447, due to being absent in the computeMatrix output.
+Skipping chr11:76849047-76851047, due to being absent in the computeMatrix output.
+Skipping chr11:88970251-88991612, due to being absent in the computeMatrix output.
+Skipping chr11:96065527-96067527, due to being absent in the computeMatrix output.
+Skipping chr11:96068851-96075794, due to being absent in the computeMatrix output.
+Skipping chr11:101732918-101767357, due to being absent in the computeMatrix output.
+Skipping chr11:102994046-103068911, due to being absent in the computeMatrix output.
+Skipping chr11:106255573-106263119, due to being absent in the computeMatrix output.
+Skipping chr11:106263178-106272971, due to being absent in the computeMatrix output.
+Skipping chr11:106276671-106288744, due to being absent in the computeMatrix output.
+Skipping chr11:107189486-107191486, due to being absent in the computeMatrix output.
+Skipping chr11:115042130-115048408, due to being absent in the computeMatrix output.
+Skipping chr11:115623761-115627761, due to being absent in the computeMatrix output.
+Skipping chr11:115644044-115708596, due to being absent in the computeMatrix output.
+Skipping chr11:115765432-115799365, due to being absent in the computeMatrix output.
+Skipping chr11:120350438-120352438, due to being absent in the computeMatrix output.
+Skipping chr11:120542887-120549726, due to being absent in the computeMatrix output.
+Skipping chr11:120568476-120570476, due to being absent in the computeMatrix output.
+Skipping chr11:120576994-120581623, due to being absent in the computeMatrix output.
+Skipping chr11:120583808-120585808, due to being absent in the computeMatrix output.
+Skipping chr11:120592120-120598364, due to being absent in the computeMatrix output.
+Skipping chr11:120598420-120608197, due to being absent in the computeMatrix output.
+Skipping chr11:120610086-120617935, due to being absent in the computeMatrix output.
+Skipping chr11:120618028-120635766, due to being absent in the computeMatrix output.
+Skipping chr12:4769443-4771443, due to being absent in the computeMatrix output.
+Skipping chr12:54719752-54721752, due to being absent in the computeMatrix output.
+Skipping chr12:55080261-55115366, due to being absent in the computeMatrix output.
+Skipping chr12:55230167-55263835, due to being absent in the computeMatrix output.
+Skipping chr12:80436956-80438956, due to being absent in the computeMatrix output.
+Skipping chr12:100778056-100908197, due to being absent in the computeMatrix output.
+Skipping chr12:112820228-112829422, due to being absent in the computeMatrix output.
+Skipping chr12:112829747-112831747, due to being absent in the computeMatrix output.
+Skipping chr13:3356212-3358212, due to being absent in the computeMatrix output.
+Skipping chr13:18948204-19150920, due to being absent in the computeMatrix output.
+Skipping chr13:92611090-92711946, due to being absent in the computeMatrix output.
+Skipping chr14:3206456-3208487, due to being absent in the computeMatrix output.
+Skipping chr14:6038572-6040572, due to being absent in the computeMatrix output.
+Skipping chr14:122532139-122534139, due to being absent in the computeMatrix output.
+Skipping chr14:122534323-122917319, due to being absent in the computeMatrix output.
+Skipping chr15:8564749-8566749, due to being absent in the computeMatrix output.
+Skipping chr15:34495303-34530647, due to being absent in the computeMatrix output.
+Skipping chr15:35371159-35938245, due to being absent in the computeMatrix output.
+Skipping chr15:36997026-37007772, due to being absent in the computeMatrix output.
+Skipping chr15:37131477-37133477, due to being absent in the computeMatrix output.
+Skipping chr15:37136021-37138021, due to being absent in the computeMatrix output.
+Skipping chr15:38466458-38470458, due to being absent in the computeMatrix output.
+Skipping chr15:57912198-57970066, due to being absent in the computeMatrix output.
+Skipping chr15:77915046-77929005, due to being absent in the computeMatrix output.
+Skipping chr15:77929138-77933138, due to being absent in the computeMatrix output.
+Skipping chr15:79690844-79721478, due to being absent in the computeMatrix output.
+Skipping chr15:79761452-79777848, due to being absent in the computeMatrix output.
+Skipping chr15:80234017-80255094, due to being absent in the computeMatrix output.
+Skipping chr15:80258136-80260136, due to being absent in the computeMatrix output.
+Skipping chr15:82338958-82349090, due to being absent in the computeMatrix output.
+Skipping chr15:82349923-82354321, due to being absent in the computeMatrix output.
+Skipping chr15:82354675-82356675, due to being absent in the computeMatrix output.
+Skipping chr15:103272713-103299867, due to being absent in the computeMatrix output.
+Skipping chr16:10988394-10990394, due to being absent in the computeMatrix output.
+Skipping chr16:11136591-11176392, due to being absent in the computeMatrix output.
+Skipping chr16:13105636-13107636, due to being absent in the computeMatrix output.
+Skipping chr16:17759617-17793381, due to being absent in the computeMatrix output.
+Skipping chr16:17922241-17924241, due to being absent in the computeMatrix output.
+Skipping chr16:44724300-44746362, due to being absent in the computeMatrix output.
+Skipping chr16:44943677-44981379, due to being absent in the computeMatrix output.
+Skipping chr16:56048337-56190011, due to being absent in the computeMatrix output.
+Skipping chr16:87376650-87432611, due to being absent in the computeMatrix output.
+Skipping chr16:91547071-91565622, due to being absent in the computeMatrix output.
+Skipping chr16:93599616-93601616, due to being absent in the computeMatrix output.
+Skipping chr16:93608245-93612245, due to being absent in the computeMatrix output.
+Skipping chr16:95992091-96082525, due to being absent in the computeMatrix output.
+Skipping chr16:97997314-98082449, due to being absent in the computeMatrix output.
+Skipping chr17:6256859-6319055, due to being absent in the computeMatrix output.
+Skipping chr17:6326893-6328893, due to being absent in the computeMatrix output.
+Skipping chr17:6429111-6436295, due to being absent in the computeMatrix output.
+Skipping chr17:6462927-6471139, due to being absent in the computeMatrix output.
+Skipping chr17:6472492-6476492, due to being absent in the computeMatrix output.
+Skipping chr17:6479282-6481282, due to being absent in the computeMatrix output.
+Skipping chr17:6486135-6490135, due to being absent in the computeMatrix output.
+Skipping chr17:6491954-6493954, due to being absent in the computeMatrix output.
+Skipping chr17:6496314-6498314, due to being absent in the computeMatrix output.
+Skipping chr17:6601670-6609773, due to being absent in the computeMatrix output.
+Skipping chr17:6646601-6657880, due to being absent in the computeMatrix output.
+Skipping chr17:6945995-6947995, due to being absent in the computeMatrix output.
+Skipping chr17:6955010-6961155, due to being absent in the computeMatrix output.
+Skipping chr17:6979108-6981108, due to being absent in the computeMatrix output.
+Skipping chr17:14978467-14991571, due to being absent in the computeMatrix output.
+Skipping chr17:14995786-15041536, due to being absent in the computeMatrix output.
+Skipping chr17:36231266-36231586, due to being absent in the computeMatrix output.
+Skipping chr17:39843168-39848220, due to being absent in the computeMatrix output.
+Skipping chr18:34408488-34506830, due to being absent in the computeMatrix output.
+Skipping chr18:60526184-60560588, due to being absent in the computeMatrix output.
+Skipping chr19:34606969-34607969, due to being absent in the computeMatrix output.
+Skipping chr19:45070901-45072901, due to being absent in the computeMatrix output.
+Skipping chr19:45657672-45659672, due to being absent in the computeMatrix output.
+Skipping chr19:52931925-53040709, due to being absent in the computeMatrix output.
+Skipping chr19:53526701-53528701, due to being absent in the computeMatrix output.
+Skipping chr19:61228712-61230712, due to being absent in the computeMatrix output.
+Skipping chr2:13850281-14060215, due to being absent in the computeMatrix output.
+Skipping chr2:28192991-28230735, due to being absent in the computeMatrix output.
+Skipping chr2:30235159-30237159, due to being absent in the computeMatrix output.
+Skipping chr2:30237714-30344265, due to being absent in the computeMatrix output.
+Skipping chr2:32398707-32400707, due to being absent in the computeMatrix output.
+Skipping chr2:32414486-32451444, due to being absent in the computeMatrix output.
+Skipping chr2:35109491-35178821, due to being absent in the computeMatrix output.
+Skipping chr2:93833466-93849942, due to being absent in the computeMatrix output.
+Skipping chr2:110018038-110020038, due to being absent in the computeMatrix output.
+Skipping chr2:120609382-120621559, due to being absent in the computeMatrix output.
+Skipping chr2:121449194-121458671, due to being absent in the computeMatrix output.
+Skipping chr2:121460234-121474143, due to being absent in the computeMatrix output.
+Skipping chr2:121491910-121506664, due to being absent in the computeMatrix output.
+Skipping chr2:121956000-122013641, due to being absent in the computeMatrix output.
+Skipping chr2:131909927-131956129, due to being absent in the computeMatrix output.
+Skipping chr2:147012995-147077999, due to being absent in the computeMatrix output.
+Skipping chr2:151494181-151511413, due to being absent in the computeMatrix output.
+Skipping chr2:152226838-152281851, due to being absent in the computeMatrix output.
+Skipping chr2:155236532-155250276, due to being absent in the computeMatrix output.
+Skipping chr2:156194538-156309951, due to being absent in the computeMatrix output.
+Skipping chr2:165488858-165490858, due to being absent in the computeMatrix output.
+Skipping chr2:166803343-166805343, due to being absent in the computeMatrix output.
+Skipping chr2:166805987-166809987, due to being absent in the computeMatrix output.
+Skipping chr2:167421711-167476999, due to being absent in the computeMatrix output.
+Skipping chr2:180036373-180042432, due to being absent in the computeMatrix output.
+Skipping chr2:180042508-180070200, due to being absent in the computeMatrix output.
+Skipping chr2:180070791-180072791, due to being absent in the computeMatrix output.
+Skipping chr2:181290161-181292161, due to being absent in the computeMatrix output.
+Skipping chr3:88056282-88058494, due to being absent in the computeMatrix output.
+Skipping chr3:88717076-88719076, due to being absent in the computeMatrix output.
+Skipping chr3:88744699-88776163, due to being absent in the computeMatrix output.
+Skipping chr3:88835230-88910102, due to being absent in the computeMatrix output.
+Skipping chr3:96236527-96239126, due to being absent in the computeMatrix output.
+Skipping chr3:96243231-96245231, due to being absent in the computeMatrix output.
+Skipping chr3:96246684-96249299, due to being absent in the computeMatrix output.
+Skipping chr3:99885405-100206980, due to being absent in the computeMatrix output.
+Skipping chr3:106147553-106167563, due to being absent in the computeMatrix output.
+Skipping chr3:106201489-106219506, due to being absent in the computeMatrix output.
+Skipping chr3:122295957-122297957, due to being absent in the computeMatrix output.
+Skipping chr3:157947238-158008033, due to being absent in the computeMatrix output.
+Skipping chr4:146067084-146067925, due to being absent in the computeMatrix output.
+Skipping chr4:146934990-146936990, due to being absent in the computeMatrix output.
+Skipping chr4:147738466-147739154, due to being absent in the computeMatrix output.
+Skipping chr4:147822985-147848365, due to being absent in the computeMatrix output.
+Skipping chr6:18848578-18855750, due to being absent in the computeMatrix output.
+Skipping chr6:47681839-47683839, due to being absent in the computeMatrix output.
+Skipping chr6:47749373-47751373, due to being absent in the computeMatrix output.
+Skipping chr6:47770100-47772100, due to being absent in the computeMatrix output.
+Skipping chr6:47776345-47778345, due to being absent in the computeMatrix output.
+Skipping chr6:50622950-50624950, due to being absent in the computeMatrix output.
+Skipping chr6:54982579-54995161, due to being absent in the computeMatrix output.
+Skipping chr6:59206734-59208734, due to being absent in the computeMatrix output.
+Skipping chr6:114643309-114645309, due to being absent in the computeMatrix output.
+Skipping chr7:7282308-7301850, due to being absent in the computeMatrix output.
+Skipping chr7:110061216-110095393, due to being absent in the computeMatrix output.
+Skipping chr7:116444061-116446061, due to being absent in the computeMatrix output.
+Skipping chr8:20122868-20124868, due to being absent in the computeMatrix output.
+Skipping chr8:20294932-20296932, due to being absent in the computeMatrix output.
+Skipping chr8:20557946-20561946, due to being absent in the computeMatrix output.
+Skipping chr9:3335139-3391153, due to being absent in the computeMatrix output.
+Skipping chr9:8042712-8044712, due to being absent in the computeMatrix output.
+Skipping chr9:19622101-19649730, due to being absent in the computeMatrix output.
+Skipping chr9:20345135-20385176, due to being absent in the computeMatrix output.
+Skipping chr9:21907490-21918191, due to being absent in the computeMatrix output.
+Skipping chr9:21920315-21937032, due to being absent in the computeMatrix output.
+Skipping chr9:22156845-22159236, due to being absent in the computeMatrix output.
+Skipping chr9:44309236-44320284, due to being absent in the computeMatrix output.
+Skipping chr9:44346249-44361669, due to being absent in the computeMatrix output.
+Skipping chr9:44375153-44377153, due to being absent in the computeMatrix output.
+Skipping chr9:44379489-44392368, due to being absent in the computeMatrix output.
+Skipping chr9:44407138-44410426, due to being absent in the computeMatrix output.
+Skipping chr9:53098634-53248052, due to being absent in the computeMatrix output.
+Skipping chr9:55938118-55939118, due to being absent in the computeMatrix output.
+Skipping chr9:62812030-62814030, due to being absent in the computeMatrix output.
+Skipping chr9:62837784-62838784, due to being absent in the computeMatrix output.
+Skipping chr9:62838985-62840985, due to being absent in the computeMatrix output.
+Skipping chr9:65294259-65330657, due to being absent in the computeMatrix output.
+Skipping chr9:72958851-73042778, due to being absent in the computeMatrix output.
+Skipping chr9:78585606-78587606, due to being absent in the computeMatrix output.
+Skipping chr9:88688601-88720295, due to being absent in the computeMatrix output.
+Skipping chr9:101105083-101255791, due to being absent in the computeMatrix output.
+Skipping chr9:103302907-103304907, due to being absent in the computeMatrix output.
+Skipping chr9:103353093-103365839, due to being absent in the computeMatrix output.
+Skipping chr9:109074567-109082586, due to being absent in the computeMatrix output.
+Skipping chr9:119890747-119926586, due to being absent in the computeMatrix output.
+Skipping chrX:94800359-94802359, due to being absent in the computeMatrix output.
+Skipping chrY:90741077-90744975, due to being absent in the computeMatrix output.
+Skipping chrY:90788243-90790243, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hyper_overall_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hyper_overall_heatmap.png
+
+--- mc_hyper_genes (7522 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr1_GL456221_random	    206961
+chr1_GL456210_random	    169725
+ chrUn_GL456385	     35240
+ chrUn_GL456372	     28664
+chrY_JH584303_random	    158099
+chrY_JH584302_random	    155838
+chr5_JH584297_random	    205776
+chr4_GL456350_random	    227966
+ chrUn_GL456370	     26764
+ chrUn_GL456394	     24323
+ chrUn_GL456368	     20208
+ chrUn_GL456389	     28772
+ chrUn_GL456359	     22974
+chr1_GL456212_random	    153618
+ chrUn_GL456393	     55711
+ chrUn_GL456392	     23629
+chr4_GL456216_random	     66673
+chr7_GL456219_random	    175968
+ chrUn_GL456378	     31602
+chr1_GL456211_random	    241735
+chr4_JH584292_random	     14945
+ chrUn_GL456383	     38659
+chr4_JH584295_random	      1976
+ chrUn_JH584304	    114452
+           chrM	     16299
+chr5_JH584299_random	    953012
+chrY_JH584300_random	    182347
+chr5_JH584296_random	    199368
+chrY_JH584301_random	    259875
+ chrUn_GL456382	     23158
+ chrUn_GL456390	     24668
+chr1_GL456213_random	     39340
+chr4_JH584294_random	    191905
+chr4_JH584293_random	    207968
+ chrUn_GL456239	     40056
+ chrUn_GL456387	     24685
+chr5_JH584298_random	    184189
+ chrUn_GL456366	     47073
+ chrUn_GL456360	     31704
+ chrUn_GL456381	     25871
+chrX_GL456233_random	    336933
+ chrUn_GL456379	     72385
+ chrUn_GL456396	     21240
+ chrUn_GL456367	     42057
+chr5_GL456354_random	    195993
+Skipping chr1:88277660-88389292, due to being absent in the computeMatrix output.
+Skipping chr10:14654754-14705559, due to being absent in the computeMatrix output.
+Skipping chr10:21295978-21368897, due to being absent in the computeMatrix output.
+Skipping chr10:41188171-41303259, due to being absent in the computeMatrix output.
+Skipping chr10:45577828-45712344, due to being absent in the computeMatrix output.
+Skipping chr10:59879555-59899301, due to being absent in the computeMatrix output.
+Skipping chr10:80115802-80130681, due to being absent in the computeMatrix output.
+Skipping chr10:81183004-81193196, due to being absent in the computeMatrix output.
+Skipping chr10:81606269-81620702, due to being absent in the computeMatrix output.
+Skipping chr10:81621784-81627796, due to being absent in the computeMatrix output.
+Skipping chr10:81628539-81647609, due to being absent in the computeMatrix output.
+Skipping chr10:81649058-81667360, due to being absent in the computeMatrix output.
+Skipping chr10:81742820-81771160, due to being absent in the computeMatrix output.
+Skipping chr10:118204941-118210046, due to being absent in the computeMatrix output.
+Skipping chr11:23256040-23298248, due to being absent in the computeMatrix output.
+Skipping chr11:43681997-43721490, due to being absent in the computeMatrix output.
+Skipping chr11:51685385-51688873, due to being absent in the computeMatrix output.
+Skipping chr11:62879454-62916779, due to being absent in the computeMatrix output.
+Skipping chr11:74898070-74909341, due to being absent in the computeMatrix output.
+Skipping chr11:88970251-88991612, due to being absent in the computeMatrix output.
+Skipping chr11:96068851-96075669, due to being absent in the computeMatrix output.
+Skipping chr11:101732918-101767357, due to being absent in the computeMatrix output.
+Skipping chr11:102994046-103028332, due to being absent in the computeMatrix output.
+Skipping chr11:103028189-103068911, due to being absent in the computeMatrix output.
+Skipping chr11:106256153-106263119, due to being absent in the computeMatrix output.
+Skipping chr11:106263178-106272971, due to being absent in the computeMatrix output.
+Skipping chr11:106276671-106288744, due to being absent in the computeMatrix output.
+Skipping chr11:115042130-115048408, due to being absent in the computeMatrix output.
+Skipping chr11:115644044-115708596, due to being absent in the computeMatrix output.
+Skipping chr11:115765432-115799365, due to being absent in the computeMatrix output.
+Skipping chr11:120542887-120549726, due to being absent in the computeMatrix output.
+Skipping chr11:120578103-120581623, due to being absent in the computeMatrix output.
+Skipping chr11:120592120-120598364, due to being absent in the computeMatrix output.
+Skipping chr11:120598420-120608197, due to being absent in the computeMatrix output.
+Skipping chr11:120610086-120617935, due to being absent in the computeMatrix output.
+Skipping chr11:120618371-120625239, due to being absent in the computeMatrix output.
+Skipping chr11:120625116-120633599, due to being absent in the computeMatrix output.
+Skipping chr12:55080261-55115366, due to being absent in the computeMatrix output.
+Skipping chr12:55230167-55263835, due to being absent in the computeMatrix output.
+Skipping chr12:100779056-100896980, due to being absent in the computeMatrix output.
+Skipping chr12:112820228-112829422, due to being absent in the computeMatrix output.
+Skipping chr13:18948204-19150920, due to being absent in the computeMatrix output.
+Skipping chr13:92611090-92711946, due to being absent in the computeMatrix output.
+Skipping chr14:122534323-122891099, due to being absent in the computeMatrix output.
+Skipping chr15:34495303-34530647, due to being absent in the computeMatrix output.
+Skipping chr15:35371159-35931228, due to being absent in the computeMatrix output.
+Skipping chr15:36997026-37007772, due to being absent in the computeMatrix output.
+Skipping chr15:57912198-57970066, due to being absent in the computeMatrix output.
+Skipping chr15:77915046-77929005, due to being absent in the computeMatrix output.
+Skipping chr15:79690844-79721478, due to being absent in the computeMatrix output.
+Skipping chr15:79761452-79777848, due to being absent in the computeMatrix output.
+Skipping chr15:80234017-80253370, due to being absent in the computeMatrix output.
+Skipping chr15:82338958-82349090, due to being absent in the computeMatrix output.
+Skipping chr15:82350139-82354321, due to being absent in the computeMatrix output.
+Skipping chr15:103272713-103299867, due to being absent in the computeMatrix output.
+Skipping chr16:11136591-11176392, due to being absent in the computeMatrix output.
+Skipping chr16:17759617-17793381, due to being absent in the computeMatrix output.
+Skipping chr16:44724300-44737283, due to being absent in the computeMatrix output.
+Skipping chr16:44943677-44981379, due to being absent in the computeMatrix output.
+Skipping chr16:56048337-56190011, due to being absent in the computeMatrix output.
+Skipping chr16:87376650-87432611, due to being absent in the computeMatrix output.
+Skipping chr16:91547071-91565622, due to being absent in the computeMatrix output.
+Skipping chr16:95992091-96082525, due to being absent in the computeMatrix output.
+Skipping chr16:97997314-98031800, due to being absent in the computeMatrix output.
+Skipping chr16:98001309-98082449, due to being absent in the computeMatrix output.
+Skipping chr17:6256859-6308313, due to being absent in the computeMatrix output.
+Skipping chr17:6306339-6317499, due to being absent in the computeMatrix output.
+Skipping chr17:6430111-6436295, due to being absent in the computeMatrix output.
+Skipping chr17:6601670-6609773, due to being absent in the computeMatrix output.
+Skipping chr17:6646601-6655899, due to being absent in the computeMatrix output.
+Skipping chr17:6955010-6961155, due to being absent in the computeMatrix output.
+Skipping chr17:14978467-14991571, due to being absent in the computeMatrix output.
+Skipping chr17:14995786-15041536, due to being absent in the computeMatrix output.
+Skipping chr17:15010175-15022448, due to being absent in the computeMatrix output.
+Skipping chr18:34408488-34444115, due to being absent in the computeMatrix output.
+Skipping chr18:60526184-60558765, due to being absent in the computeMatrix output.
+Skipping chr19:45005662-45012761, due to being absent in the computeMatrix output.
+Skipping chr19:45014413-45027110, due to being absent in the computeMatrix output.
+Skipping chr19:52931925-53040213, due to being absent in the computeMatrix output.
+Skipping chr2:13850281-14056134, due to being absent in the computeMatrix output.
+Skipping chr2:28192991-28230735, due to being absent in the computeMatrix output.
+Skipping chr2:30237714-30263789, due to being absent in the computeMatrix output.
+Skipping chr2:32414486-32451444, due to being absent in the computeMatrix output.
+Skipping chr2:35109491-35178821, due to being absent in the computeMatrix output.
+Skipping chr2:93833466-93849942, due to being absent in the computeMatrix output.
+Skipping chr2:120609382-120621559, due to being absent in the computeMatrix output.
+Skipping chr2:121449194-121458312, due to being absent in the computeMatrix output.
+Skipping chr2:121453289-121458671, due to being absent in the computeMatrix output.
+Skipping chr2:121460234-121474066, due to being absent in the computeMatrix output.
+Skipping chr2:121491910-121506664, due to being absent in the computeMatrix output.
+Skipping chr2:121956000-122013641, due to being absent in the computeMatrix output.
+Skipping chr2:131909927-131938428, due to being absent in the computeMatrix output.
+Skipping chr2:131909956-131956129, due to being absent in the computeMatrix output.
+Skipping chr2:147012995-147077999, due to being absent in the computeMatrix output.
+Skipping chr2:151494181-151511413, due to being absent in the computeMatrix output.
+Skipping chr2:152226838-152281851, due to being absent in the computeMatrix output.
+Skipping chr2:155236532-155250276, due to being absent in the computeMatrix output.
+Skipping chr2:156196465-156309951, due to being absent in the computeMatrix output.
+Skipping chr2:167421711-167476999, due to being absent in the computeMatrix output.
+Skipping chr2:180036373-180042432, due to being absent in the computeMatrix output.
+Skipping chr2:180042508-180070200, due to being absent in the computeMatrix output.
+Skipping chr3:88056519-88058494, due to being absent in the computeMatrix output.
+Skipping chr3:88744699-88775163, due to being absent in the computeMatrix output.
+Skipping chr3:88835230-88910102, due to being absent in the computeMatrix output.
+Skipping chr3:96238107-96239126, due to being absent in the computeMatrix output.
+Skipping chr3:96246684-96248508, due to being absent in the computeMatrix output.
+Skipping chr3:99885405-100143321, due to being absent in the computeMatrix output.
+Skipping chr3:106147553-106167563, due to being absent in the computeMatrix output.
+Skipping chr3:106201489-106219506, due to being absent in the computeMatrix output.
+Skipping chr3:157947238-158008033, due to being absent in the computeMatrix output.
+Skipping chr4:147822985-147848365, due to being absent in the computeMatrix output.
+Skipping chr6:18848578-18855750, due to being absent in the computeMatrix output.
+Skipping chr6:54982579-54992949, due to being absent in the computeMatrix output.
+Skipping chr7:7282308-7300850, due to being absent in the computeMatrix output.
+Skipping chr7:110061216-110095393, due to being absent in the computeMatrix output.
+Skipping chr9:3335139-3391153, due to being absent in the computeMatrix output.
+Skipping chr9:19622101-19649730, due to being absent in the computeMatrix output.
+Skipping chr9:20345135-20385176, due to being absent in the computeMatrix output.
+Skipping chr9:21907490-21918191, due to being absent in the computeMatrix output.
+Skipping chr9:21921007-21927555, due to being absent in the computeMatrix output.
+Skipping chr9:21927470-21935871, due to being absent in the computeMatrix output.
+Skipping chr9:22156845-22158357, due to being absent in the computeMatrix output.
+Skipping chr9:44309236-44320284, due to being absent in the computeMatrix output.
+Skipping chr9:44347748-44361669, due to being absent in the computeMatrix output.
+Skipping chr9:44379489-44392368, due to being absent in the computeMatrix output.
+Skipping chr9:44407138-44410426, due to being absent in the computeMatrix output.
+Skipping chr9:53098634-53248052, due to being absent in the computeMatrix output.
+Skipping chr9:65294259-65330657, due to being absent in the computeMatrix output.
+Skipping chr9:65908923-66045014, due to being absent in the computeMatrix output.
+Skipping chr9:72958851-73016318, due to being absent in the computeMatrix output.
+Skipping chr9:72985428-73016339, due to being absent in the computeMatrix output.
+Skipping chr9:88688601-88720295, due to being absent in the computeMatrix output.
+Skipping chr9:101105083-101251794, due to being absent in the computeMatrix output.
+Skipping chr9:103353093-103365839, due to being absent in the computeMatrix output.
+Skipping chr9:109074567-109082586, due to being absent in the computeMatrix output.
+Skipping chr9:119894877-119926586, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hyper_genes_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hyper_genes_heatmap.png
+
+--- mc_hyper_promoters (966 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+ chrUn_GL456383	     38659
+ chrUn_GL456359	     22974
+chr4_JH584295_random	      1976
+ chrUn_GL456392	     23629
+chr4_GL456350_random	    227966
+chr4_JH584293_random	    207968
+           chrM	     16299
+ chrUn_GL456378	     31602
+ chrUn_JH584304	    114452
+chr5_JH584296_random	    199368
+chr5_GL456354_random	    195993
+ chrUn_GL456387	     24685
+chr4_JH584294_random	    191905
+chr1_GL456212_random	    153618
+ chrUn_GL456370	     26764
+ chrUn_GL456394	     24323
+ chrUn_GL456393	     55711
+ chrUn_GL456385	     35240
+ chrUn_GL456368	     20208
+chr1_GL456221_random	    206961
+chr1_GL456210_random	    169725
+chr5_JH584299_random	    953012
+chr1_GL456213_random	     39340
+ chrUn_GL456367	     42057
+ chrUn_GL456381	     25871
+chr5_JH584298_random	    184189
+ chrUn_GL456366	     47073
+ chrUn_GL456360	     31704
+ chrUn_GL456382	     23158
+chrX_GL456233_random	    336933
+ chrUn_GL456396	     21240
+chrY_JH584303_random	    158099
+ chrUn_GL456390	     24668
+ chrUn_GL456379	     72385
+chr5_JH584297_random	    205776
+ chrUn_GL456372	     28664
+chrY_JH584300_random	    182347
+chr7_GL456219_random	    175968
+ chrUn_GL456389	     28772
+ chrUn_GL456239	     40056
+chrY_JH584301_random	    259875
+chrY_JH584302_random	    155838
+chr4_GL456216_random	     66673
+chr1_GL456211_random	    241735
+chr4_JH584292_random	     14945
+Skipping chr11:120625239-120626239, due to being absent in the computeMatrix output.
+Skipping chr11:120633599-120634599, due to being absent in the computeMatrix output.
+Skipping chr12:100778056-100779056, due to being absent in the computeMatrix output.
+Skipping chr14:3207487-3208487, due to being absent in the computeMatrix output.
+Skipping chr15:57892447-57893447, due to being absent in the computeMatrix output.
+Skipping chr17:6317499-6318499, due to being absent in the computeMatrix output.
+Skipping chr17:6429111-6430111, due to being absent in the computeMatrix output.
+Skipping chr17:6655899-6656899, due to being absent in the computeMatrix output.
+Skipping chr19:34606969-34607969, due to being absent in the computeMatrix output.
+Skipping chr2:32449456-32450456, due to being absent in the computeMatrix output.
+Skipping chr2:156195465-156196465, due to being absent in the computeMatrix output.
+Skipping chr2:181288034-181289034, due to being absent in the computeMatrix output.
+Skipping chr3:88775163-88776163, due to being absent in the computeMatrix output.
+Skipping chr6:54992949-54993949, due to being absent in the computeMatrix output.
+Skipping chr7:7300850-7301850, due to being absent in the computeMatrix output.
+Skipping chr9:55938118-55939118, due to being absent in the computeMatrix output.
+Skipping chr9:62837784-62838784, due to being absent in the computeMatrix output.
+Skipping chr9:109081492-109082492, due to being absent in the computeMatrix output.
+Skipping chr9:118150176-118151176, due to being absent in the computeMatrix output.
+Skipping chr9:119893877-119894877, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hyper_promoters_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hyper_promoters_heatmap.png
+
+--- mc_hypo_overall (5357 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr1_GL456211_random	    241735
+chr4_GL456350_random	    227966
+ chrUn_GL456359	     22974
+ chrUn_GL456379	     72385
+ chrUn_GL456372	     28664
+ chrUn_GL456378	     31602
+chr1_GL456213_random	     39340
+ chrUn_GL456396	     21240
+ chrUn_GL456385	     35240
+chr5_JH584296_random	    199368
+chr4_GL456216_random	     66673
+ chrUn_GL456239	     40056
+chr4_JH584295_random	      1976
+chr1_GL456221_random	    206961
+chr5_JH584297_random	    205776
+ chrUn_GL456389	     28772
+chr4_JH584293_random	    207968
+ chrUn_GL456382	     23158
+ chrUn_GL456393	     55711
+ chrUn_GL456368	     20208
+chr4_JH584294_random	    191905
+ chrUn_JH584304	    114452
+chrY_JH584302_random	    155838
+chr7_GL456219_random	    175968
+ chrUn_GL456381	     25871
+chr4_JH584292_random	     14945
+ chrUn_GL456387	     24685
+chrX_GL456233_random	    336933
+chrY_JH584300_random	    182347
+ chrUn_GL456370	     26764
+chr1_GL456212_random	    153618
+           chrM	     16299
+ chrUn_GL456366	     47073
+ chrUn_GL456394	     24323
+ chrUn_GL456383	     38659
+chrY_JH584301_random	    259875
+ chrUn_GL456367	     42057
+chr5_JH584298_random	    184189
+ chrUn_GL456360	     31704
+ chrUn_GL456392	     23629
+chrY_JH584303_random	    158099
+ chrUn_GL456390	     24668
+chr5_JH584299_random	    953012
+chr1_GL456210_random	    169725
+chr5_GL456354_random	    195993
+Skipping chr1:84992689-85270565, due to being absent in the computeMatrix output.
+Skipping chr1:85484251-85485141, due to being absent in the computeMatrix output.
+Skipping chr1:88275213-88277660, due to being absent in the computeMatrix output.
+Skipping chr1:151182536-151184242, due to being absent in the computeMatrix output.
+Skipping chr1:171034072-171036072, due to being absent in the computeMatrix output.
+Skipping chr1:171051173-171064934, due to being absent in the computeMatrix output.
+Skipping chr1:171068327-171070327, due to being absent in the computeMatrix output.
+Skipping chr1:171070786-171072098, due to being absent in the computeMatrix output.
+Skipping chr1:171086059-171088059, due to being absent in the computeMatrix output.
+Skipping chr10:80113340-80115340, due to being absent in the computeMatrix output.
+Skipping chr10:80930072-80934449, due to being absent in the computeMatrix output.
+Skipping chr10:80981711-80983711, due to being absent in the computeMatrix output.
+Skipping chr10:81196691-81198691, due to being absent in the computeMatrix output.
+Skipping chr10:81707157-81709157, due to being absent in the computeMatrix output.
+Skipping chr11:49015873-49051241, due to being absent in the computeMatrix output.
+Skipping chr11:98587367-98589434, due to being absent in the computeMatrix output.
+Skipping chr11:98646758-98657963, due to being absent in the computeMatrix output.
+Skipping chr11:102992927-102995168, due to being absent in the computeMatrix output.
+Skipping chr11:106036871-106059323, due to being absent in the computeMatrix output.
+Skipping chr11:106275671-106276671, due to being absent in the computeMatrix output.
+Skipping chr11:119307767-119345374, due to being absent in the computeMatrix output.
+Skipping chr11:120308793-120310793, due to being absent in the computeMatrix output.
+Skipping chr11:120311320-120313320, due to being absent in the computeMatrix output.
+Skipping chr11:120530698-120538985, due to being absent in the computeMatrix output.
+Skipping chr11:120608476-120609092, due to being absent in the computeMatrix output.
+Skipping chr12:22031105-22033105, due to being absent in the computeMatrix output.
+Skipping chr12:23426574-23427274, due to being absent in the computeMatrix output.
+Skipping chr12:24708240-24714145, due to being absent in the computeMatrix output.
+Skipping chr12:54732754-54734754, due to being absent in the computeMatrix output.
+Skipping chr12:111417016-111431796, due to being absent in the computeMatrix output.
+Skipping chr13:21780713-21782962, due to being absent in the computeMatrix output.
+Skipping chr13:21787217-21789853, due to being absent in the computeMatrix output.
+Skipping chr13:33484789-33496003, due to being absent in the computeMatrix output.
+Skipping chr13:113292158-113379710, due to being absent in the computeMatrix output.
+Skipping chr13:119487972-119489121, due to being absent in the computeMatrix output.
+Skipping chr14:3211210-3213210, due to being absent in the computeMatrix output.
+Skipping chr14:4664191-4670849, due to being absent in the computeMatrix output.
+Skipping chr14:6289444-6291444, due to being absent in the computeMatrix output.
+Skipping chr14:6583958-6590612, due to being absent in the computeMatrix output.
+Skipping chr14:7568624-7570624, due to being absent in the computeMatrix output.
+Skipping chr14:42539311-42541311, due to being absent in the computeMatrix output.
+Skipping chr14:43275035-43306010, due to being absent in the computeMatrix output.
+Skipping chr15:3317759-3583491, due to being absent in the computeMatrix output.
+Skipping chr15:6522852-6663312, due to being absent in the computeMatrix output.
+Skipping chr15:74819070-74841642, due to being absent in the computeMatrix output.
+Skipping chr15:77403788-77411134, due to being absent in the computeMatrix output.
+Skipping chr15:77422208-77447491, due to being absent in the computeMatrix output.
+Skipping chr15:79891658-79915905, due to being absent in the computeMatrix output.
+Skipping chr16:17201416-17203416, due to being absent in the computeMatrix output.
+Skipping chr16:17234141-17236141, due to being absent in the computeMatrix output.
+Skipping chr16:17913106-17915058, due to being absent in the computeMatrix output.
+Skipping chr16:17915177-17917177, due to being absent in the computeMatrix output.
+Skipping chr16:17919791-17921791, due to being absent in the computeMatrix output.
+Skipping chr17:6961684-6965684, due to being absent in the computeMatrix output.
+Skipping chr17:7362814-7386463, due to being absent in the computeMatrix output.
+Skipping chr17:13354571-13377222, due to being absent in the computeMatrix output.
+Skipping chr17:35439154-35443772, due to being absent in the computeMatrix output.
+Skipping chr19:34592890-34601955, due to being absent in the computeMatrix output.
+Skipping chr19:39113897-39187071, due to being absent in the computeMatrix output.
+Skipping chr19:39688833-39741053, due to being absent in the computeMatrix output.
+Skipping chr19:44147636-44192441, due to being absent in the computeMatrix output.
+Skipping chr19:45075200-45079797, due to being absent in the computeMatrix output.
+Skipping chr19:61264505-61266505, due to being absent in the computeMatrix output.
+Skipping chr2:32384632-32388251, due to being absent in the computeMatrix output.
+Skipping chr2:34914025-34916039, due to being absent in the computeMatrix output.
+Skipping chr2:35105335-35109335, due to being absent in the computeMatrix output.
+Skipping chr2:36009376-36011376, due to being absent in the computeMatrix output.
+Skipping chr2:85885639-85891212, due to being absent in the computeMatrix output.
+Skipping chr2:93849942-93850942, due to being absent in the computeMatrix output.
+Skipping chr2:125625295-125627295, due to being absent in the computeMatrix output.
+Skipping chr2:155018265-155027103, due to being absent in the computeMatrix output.
+Skipping chr2:165503786-165519916, due to being absent in the computeMatrix output.
+Skipping chr2:166791530-166793660, due to being absent in the computeMatrix output.
+Skipping chr2:170509377-170511377, due to being absent in the computeMatrix output.
+Skipping chr3:15495750-15575064, due to being absent in the computeMatrix output.
+Skipping chr3:27317027-27342426, due to being absent in the computeMatrix output.
+Skipping chr3:122294135-122530190, due to being absent in the computeMatrix output.
+Skipping chr4:146065084-146067084, due to being absent in the computeMatrix output.
+Skipping chr4:146941727-146942646, due to being absent in the computeMatrix output.
+Skipping chr4:147127246-147129246, due to being absent in the computeMatrix output.
+Skipping chr4:147553276-147585197, due to being absent in the computeMatrix output.
+Skipping chr4:147611936-147642512, due to being absent in the computeMatrix output.
+Skipping chr5:14933220-14938428, due to being absent in the computeMatrix output.
+Skipping chr6:114643096-114860613, due to being absent in the computeMatrix output.
+Skipping chr6:123172892-123204670, due to being absent in the computeMatrix output.
+Skipping chr6:131219222-131247361, due to being absent in the computeMatrix output.
+Skipping chr7:8136949-8161653, due to being absent in the computeMatrix output.
+Skipping chr7:15388947-15556865, due to being absent in the computeMatrix output.
+Skipping chr9:22126726-22135710, due to being absent in the computeMatrix output.
+Skipping chr9:44399451-44401451, due to being absent in the computeMatrix output.
+Skipping chr9:44405135-44407135, due to being absent in the computeMatrix output.
+Skipping chr9:71110658-71168681, due to being absent in the computeMatrix output.
+Skipping chr9:78288922-78289922, due to being absent in the computeMatrix output.
+Skipping chr9:109038564-109057776, due to being absent in the computeMatrix output.
+Skipping chr9:123925609-123927609, due to being absent in the computeMatrix output.
+Skipping chrX:170674488-170675049, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hypo_overall_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hypo_overall_heatmap.png
+
+--- mc_hypo_genes (3267 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr1_GL456213_random	     39340
+ chrUn_GL456367	     42057
+chrY_JH584301_random	    259875
+ chrUn_GL456359	     22974
+ chrUn_GL456392	     23629
+chr4_JH584292_random	     14945
+ chrUn_GL456366	     47073
+chr1_GL456221_random	    206961
+chr4_JH584295_random	      1976
+ chrUn_GL456360	     31704
+ chrUn_GL456385	     35240
+ chrUn_GL456370	     26764
+chr5_JH584297_random	    205776
+chr4_JH584294_random	    191905
+chr5_GL456354_random	    195993
+ chrUn_GL456396	     21240
+chrY_JH584300_random	    182347
+chr5_JH584299_random	    953012
+ chrUn_GL456387	     24685
+           chrM	     16299
+chr7_GL456219_random	    175968
+ chrUn_GL456394	     24323
+ chrUn_GL456390	     24668
+chr1_GL456212_random	    153618
+chr1_GL456210_random	    169725
+ chrUn_GL456379	     72385
+chr5_JH584298_random	    184189
+chr5_JH584296_random	    199368
+chrY_JH584303_random	    158099
+ chrUn_GL456368	     20208
+chr1_GL456211_random	    241735
+ chrUn_GL456381	     25871
+ chrUn_GL456382	     23158
+ chrUn_JH584304	    114452
+chrX_GL456233_random	    336933
+chr4_GL456216_random	     66673
+ chrUn_GL456239	     40056
+ chrUn_GL456389	     28772
+chrY_JH584302_random	    155838
+chr4_GL456350_random	    227966
+ chrUn_GL456378	     31602
+ chrUn_GL456383	     38659
+ chrUn_GL456372	     28664
+chr4_JH584293_random	    207968
+ chrUn_GL456393	     55711
+Skipping chr1:84992689-85270565, due to being absent in the computeMatrix output.
+Skipping chr1:85484251-85485141, due to being absent in the computeMatrix output.
+Skipping chr1:151182536-151184242, due to being absent in the computeMatrix output.
+Skipping chr1:171051173-171064934, due to being absent in the computeMatrix output.
+Skipping chr10:80930072-80932203, due to being absent in the computeMatrix output.
+Skipping chr11:49015873-49051241, due to being absent in the computeMatrix output.
+Skipping chr11:98646758-98657963, due to being absent in the computeMatrix output.
+Skipping chr11:106036871-106059323, due to being absent in the computeMatrix output.
+Skipping chr11:119307767-119345374, due to being absent in the computeMatrix output.
+Skipping chr11:120530698-120538985, due to being absent in the computeMatrix output.
+Skipping chr11:120608476-120609092, due to being absent in the computeMatrix output.
+Skipping chr12:24708240-24714145, due to being absent in the computeMatrix output.
+Skipping chr12:111417016-111431677, due to being absent in the computeMatrix output.
+Skipping chr13:21787460-21789212, due to being absent in the computeMatrix output.
+Skipping chr13:33484789-33496003, due to being absent in the computeMatrix output.
+Skipping chr13:74692367-74808809, due to being absent in the computeMatrix output.
+Skipping chr13:113293158-113379710, due to being absent in the computeMatrix output.
+Skipping chr14:4664191-4670849, due to being absent in the computeMatrix output.
+Skipping chr14:6583958-6590612, due to being absent in the computeMatrix output.
+Skipping chr14:43275035-43306010, due to being absent in the computeMatrix output.
+Skipping chr15:3317759-3583491, due to being absent in the computeMatrix output.
+Skipping chr15:6522852-6663312, due to being absent in the computeMatrix output.
+Skipping chr15:74819070-74834870, due to being absent in the computeMatrix output.
+Skipping chr15:77403788-77411134, due to being absent in the computeMatrix output.
+Skipping chr15:77422208-77447491, due to being absent in the computeMatrix output.
+Skipping chr15:79891658-79915905, due to being absent in the computeMatrix output.
+Skipping chr15:100364541-100383963, due to being absent in the computeMatrix output.
+Skipping chr16:17913106-17915058, due to being absent in the computeMatrix output.
+Skipping chr17:7362814-7385463, due to being absent in the computeMatrix output.
+Skipping chr17:13354571-13377222, due to being absent in the computeMatrix output.
+Skipping chr17:35439154-35443772, due to being absent in the computeMatrix output.
+Skipping chr19:34592890-34601955, due to being absent in the computeMatrix output.
+Skipping chr19:39113897-39187071, due to being absent in the computeMatrix output.
+Skipping chr19:39688833-39741053, due to being absent in the computeMatrix output.
+Skipping chr19:44147636-44192441, due to being absent in the computeMatrix output.
+Skipping chr19:45075240-45079288, due to being absent in the computeMatrix output.
+Skipping chr2:32384632-32388251, due to being absent in the computeMatrix output.
+Skipping chr2:85885639-85891212, due to being absent in the computeMatrix output.
+Skipping chr2:155018265-155027103, due to being absent in the computeMatrix output.
+Skipping chr2:165503786-165519916, due to being absent in the computeMatrix output.
+Skipping chr3:15495750-15575064, due to being absent in the computeMatrix output.
+Skipping chr3:27317027-27342426, due to being absent in the computeMatrix output.
+Skipping chr3:122294135-122530190, due to being absent in the computeMatrix output.
+Skipping chr4:147553276-147585197, due to being absent in the computeMatrix output.
+Skipping chr4:147611936-147642512, due to being absent in the computeMatrix output.
+Skipping chr5:14933220-14938428, due to being absent in the computeMatrix output.
+Skipping chr6:114643096-114860613, due to being absent in the computeMatrix output.
+Skipping chr6:123172892-123204670, due to being absent in the computeMatrix output.
+Skipping chr6:131219222-131247361, due to being absent in the computeMatrix output.
+Skipping chr7:8136949-8161653, due to being absent in the computeMatrix output.
+Skipping chr7:15388947-15556865, due to being absent in the computeMatrix output.
+Skipping chr9:22126726-22135710, due to being absent in the computeMatrix output.
+Skipping chr9:71110658-71168681, due to being absent in the computeMatrix output.
+Skipping chr9:109038564-109057776, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hypo_genes_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hypo_genes_heatmap.png
+
+--- mc_hypo_promoters (726 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+ chrUn_GL456366	     47073
+ chrUn_GL456392	     23629
+ chrUn_GL456370	     26764
+ chrUn_GL456387	     24685
+chr1_GL456221_random	    206961
+ chrUn_GL456360	     31704
+chrY_JH584303_random	    158099
+ chrUn_GL456394	     24323
+ chrUn_GL456368	     20208
+ chrUn_GL456381	     25871
+chr4_GL456216_random	     66673
+ chrUn_GL456372	     28664
+chrY_JH584302_random	    155838
+chr1_GL456210_random	    169725
+chr1_GL456211_random	    241735
+chr1_GL456213_random	     39340
+ chrUn_GL456383	     38659
+           chrM	     16299
+ chrUn_GL456378	     31602
+ chrUn_GL456239	     40056
+ chrUn_GL456385	     35240
+chr4_JH584294_random	    191905
+ chrUn_GL456359	     22974
+ chrUn_GL456382	     23158
+chrY_JH584300_random	    182347
+chr5_GL456354_random	    195993
+chr5_JH584298_random	    184189
+ chrUn_GL456367	     42057
+chr4_GL456350_random	    227966
+chr4_JH584295_random	      1976
+ chrUn_GL456393	     55711
+chrY_JH584301_random	    259875
+chr4_JH584293_random	    207968
+ chrUn_GL456379	     72385
+ chrUn_GL456389	     28772
+chr5_JH584297_random	    205776
+ chrUn_GL456390	     24668
+chr5_JH584299_random	    953012
+ chrUn_GL456396	     21240
+ chrUn_JH584304	    114452
+chr7_GL456219_random	    175968
+chr4_JH584292_random	     14945
+chr5_JH584296_random	    199368
+chr1_GL456212_random	    153618
+chrX_GL456233_random	    336933
+Skipping chr1:88276660-88277660, due to being absent in the computeMatrix output.
+Skipping chr11:98587367-98588367, due to being absent in the computeMatrix output.
+Skipping chr11:106275671-106276671, due to being absent in the computeMatrix output.
+Skipping chr13:21787217-21788217, due to being absent in the computeMatrix output.
+Skipping chr13:113292158-113293158, due to being absent in the computeMatrix output.
+Skipping chr17:7385463-7386463, due to being absent in the computeMatrix output.
+Skipping chr2:34914025-34915025, due to being absent in the computeMatrix output.
+Skipping chr2:93849942-93850942, due to being absent in the computeMatrix output.
+Skipping chr2:166791530-166792530, due to being absent in the computeMatrix output.
+Skipping chr9:78288922-78289922, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hypo_promoters_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/mc_hypo_promoters_heatmap.png
+
+--- hmc_hyper_overall (3344 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+ chrUn_GL456379	     72385
+ chrUn_GL456239	     40056
+ chrUn_GL456366	     47073
+chr1_GL456213_random	     39340
+chrY_JH584300_random	    182347
+chr1_GL456211_random	    241735
+chrY_JH584301_random	    259875
+ chrUn_GL456390	     24668
+           chrM	     16299
+chrY_JH584302_random	    155838
+ chrUn_GL456378	     31602
+chr4_JH584294_random	    191905
+ chrUn_GL456359	     22974
+ chrUn_GL456382	     23158
+ chrUn_GL456394	     24323
+ chrUn_GL456387	     24685
+chr7_GL456219_random	    175968
+chrY_JH584303_random	    158099
+chr1_GL456212_random	    153618
+chr5_JH584298_random	    184189
+chr5_GL456354_random	    195993
+chr5_JH584299_random	    953012
+ chrUn_GL456385	     35240
+ chrUn_GL456368	     20208
+ chrUn_GL456393	     55711
+chr1_GL456221_random	    206961
+ chrUn_GL456392	     23629
+ chrUn_GL456372	     28664
+ chrUn_GL456389	     28772
+chr1_GL456210_random	    169725
+chr4_JH584292_random	     14945
+ chrUn_GL456396	     21240
+ chrUn_GL456367	     42057
+ chrUn_GL456383	     38659
+chr4_JH584293_random	    207968
+chr5_JH584296_random	    199368
+ chrUn_GL456370	     26764
+ chrUn_JH584304	    114452
+ chrUn_GL456381	     25871
+chr4_JH584295_random	      1976
+ chrUn_GL456360	     31704
+chr5_JH584297_random	    205776
+chr4_GL456216_random	     66673
+chrX_GL456233_random	    336933
+chr4_GL456350_random	    227966
+Skipping chr1:151182536-151184242, due to being absent in the computeMatrix output.
+Skipping chr1:171070786-171072098, due to being absent in the computeMatrix output.
+Skipping chr1:171086059-171088059, due to being absent in the computeMatrix output.
+Skipping chr10:3256207-3267770, due to being absent in the computeMatrix output.
+Skipping chr10:22158585-22288848, due to being absent in the computeMatrix output.
+Skipping chr11:48978888-49135386, due to being absent in the computeMatrix output.
+Skipping chr11:74894412-74896412, due to being absent in the computeMatrix output.
+Skipping chr11:76847047-76849047, due to being absent in the computeMatrix output.
+Skipping chr11:106268450-106270450, due to being absent in the computeMatrix output.
+Skipping chr11:115630442-115632442, due to being absent in the computeMatrix output.
+Skipping chr11:120311320-120315320, due to being absent in the computeMatrix output.
+Skipping chr12:24708240-24714145, due to being absent in the computeMatrix output.
+Skipping chr12:33394853-33401266, due to being absent in the computeMatrix output.
+Skipping chr13:21829851-21831851, due to being absent in the computeMatrix output.
+Skipping chr13:92608599-92610599, due to being absent in the computeMatrix output.
+Skipping chr13:97194025-97196025, due to being absent in the computeMatrix output.
+Skipping chr14:3206456-3208456, due to being absent in the computeMatrix output.
+Skipping chr14:4021122-4023122, due to being absent in the computeMatrix output.
+Skipping chr14:7006114-7027448, due to being absent in the computeMatrix output.
+Skipping chr14:7485993-7487993, due to being absent in the computeMatrix output.
+Skipping chr14:96102735-96519101, due to being absent in the computeMatrix output.
+Skipping chr15:6522852-6663312, due to being absent in the computeMatrix output.
+Skipping chr15:8571494-8573494, due to being absent in the computeMatrix output.
+Skipping chr15:74819070-74841642, due to being absent in the computeMatrix output.
+Skipping chr15:77388218-77399109, due to being absent in the computeMatrix output.
+Skipping chr15:77403788-77411134, due to being absent in the computeMatrix output.
+Skipping chr15:80255183-80258136, due to being absent in the computeMatrix output.
+Skipping chr17:7352063-7385463, due to being absent in the computeMatrix output.
+Skipping chr17:15041207-15090043, due to being absent in the computeMatrix output.
+Skipping chr17:35439154-35443772, due to being absent in the computeMatrix output.
+Skipping chr17:39843168-39846346, due to being absent in the computeMatrix output.
+Skipping chr19:44147636-44192441, due to being absent in the computeMatrix output.
+Skipping chr2:28193410-28197410, due to being absent in the computeMatrix output.
+Skipping chr2:35105335-35107335, due to being absent in the computeMatrix output.
+Skipping chr2:110018038-110020038, due to being absent in the computeMatrix output.
+Skipping chr2:131910095-131914095, due to being absent in the computeMatrix output.
+Skipping chr2:165503786-165519916, due to being absent in the computeMatrix output.
+Skipping chr2:166791660-166793660, due to being absent in the computeMatrix output.
+Skipping chr3:9966626-9968626, due to being absent in the computeMatrix output.
+Skipping chr3:27317027-27342426, due to being absent in the computeMatrix output.
+Skipping chr3:96462737-96464737, due to being absent in the computeMatrix output.
+Skipping chr9:22126726-22135710, due to being absent in the computeMatrix output.
+Skipping chr9:109038564-109057776, due to being absent in the computeMatrix output.
+Skipping chr9:123852314-123862028, due to being absent in the computeMatrix output.
+Skipping chr9:123927609-123929609, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hyper_overall_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hyper_overall_heatmap.png
+
+--- hmc_hyper_genes (1967 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr1_GL456211_random	    241735
+ chrUn_GL456394	     24323
+chr4_JH584293_random	    207968
+chr4_JH584295_random	      1976
+ chrUn_GL456360	     31704
+ chrUn_GL456396	     21240
+chrY_JH584300_random	    182347
+ chrUn_GL456387	     24685
+chrY_JH584301_random	    259875
+chr4_GL456350_random	    227966
+chr4_JH584294_random	    191905
+chr1_GL456212_random	    153618
+ chrUn_GL456239	     40056
+chr5_GL456354_random	    195993
+chr4_JH584292_random	     14945
+           chrM	     16299
+ chrUn_GL456382	     23158
+chrY_JH584303_random	    158099
+ chrUn_GL456378	     31602
+ chrUn_GL456359	     22974
+chrX_GL456233_random	    336933
+chr5_JH584299_random	    953012
+ chrUn_GL456381	     25871
+chr1_GL456221_random	    206961
+chr5_JH584296_random	    199368
+ chrUn_GL456390	     24668
+ chrUn_GL456393	     55711
+chr7_GL456219_random	    175968
+chr1_GL456213_random	     39340
+chr1_GL456210_random	    169725
+ chrUn_GL456367	     42057
+ chrUn_JH584304	    114452
+chr4_GL456216_random	     66673
+ chrUn_GL456368	     20208
+chr5_JH584298_random	    184189
+ chrUn_GL456379	     72385
+ chrUn_GL456389	     28772
+ chrUn_GL456383	     38659
+chr5_JH584297_random	    205776
+ chrUn_GL456366	     47073
+ chrUn_GL456370	     26764
+chrY_JH584302_random	    155838
+ chrUn_GL456385	     35240
+ chrUn_GL456372	     28664
+ chrUn_GL456392	     23629
+Skipping chr1:151182536-151184242, due to being absent in the computeMatrix output.
+Skipping chr10:3256207-3267770, due to being absent in the computeMatrix output.
+Skipping chr10:22158585-22288848, due to being absent in the computeMatrix output.
+Skipping chr11:48978888-49135386, due to being absent in the computeMatrix output.
+Skipping chr11:49015873-49051241, due to being absent in the computeMatrix output.
+Skipping chr12:24708240-24714145, due to being absent in the computeMatrix output.
+Skipping chr12:33394853-33401266, due to being absent in the computeMatrix output.
+Skipping chr14:7006114-7027448, due to being absent in the computeMatrix output.
+Skipping chr14:96102735-96519101, due to being absent in the computeMatrix output.
+Skipping chr15:6522852-6663312, due to being absent in the computeMatrix output.
+Skipping chr15:74819070-74834870, due to being absent in the computeMatrix output.
+Skipping chr15:77388218-77399109, due to being absent in the computeMatrix output.
+Skipping chr15:77403788-77411134, due to being absent in the computeMatrix output.
+Skipping chr15:80255183-80257540, due to being absent in the computeMatrix output.
+Skipping chr17:7352063-7371978, due to being absent in the computeMatrix output.
+Skipping chr17:7362814-7385463, due to being absent in the computeMatrix output.
+Skipping chr17:15041207-15090043, due to being absent in the computeMatrix output.
+Skipping chr17:35439154-35443772, due to being absent in the computeMatrix output.
+Skipping chr19:44147636-44192441, due to being absent in the computeMatrix output.
+Skipping chr2:165503786-165519916, due to being absent in the computeMatrix output.
+Skipping chr3:27317027-27342426, due to being absent in the computeMatrix output.
+Skipping chr9:22126726-22135710, due to being absent in the computeMatrix output.
+Skipping chr9:109038564-109057776, due to being absent in the computeMatrix output.
+Skipping chr9:123852314-123862028, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hyper_genes_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hyper_genes_heatmap.png
+
+--- hmc_hyper_promoters (156 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+ chrUn_JH584304	    114452
+chr4_JH584295_random	      1976
+chr4_GL456350_random	    227966
+chrY_JH584300_random	    182347
+chr5_JH584299_random	    953012
+chr5_GL456354_random	    195993
+chr1_GL456211_random	    241735
+chrY_JH584303_random	    158099
+ chrUn_GL456394	     24323
+ chrUn_GL456370	     26764
+ chrUn_GL456378	     31602
+ chrUn_GL456390	     24668
+ chrUn_GL456366	     47073
+ chrUn_GL456382	     23158
+ chrUn_GL456360	     31704
+chr4_JH584294_random	    191905
+ chrUn_GL456239	     40056
+ chrUn_GL456392	     23629
+chr1_GL456212_random	    153618
+ chrUn_GL456393	     55711
+chr7_GL456219_random	    175968
+ chrUn_GL456383	     38659
+chr1_GL456210_random	    169725
+ chrUn_GL456385	     35240
+ chrUn_GL456372	     28664
+chrY_JH584302_random	    155838
+chr1_GL456221_random	    206961
+ chrUn_GL456389	     28772
+           chrM	     16299
+ chrUn_GL456368	     20208
+ chrUn_GL456396	     21240
+chrY_JH584301_random	    259875
+chr5_JH584298_random	    184189
+ chrUn_GL456359	     22974
+chr4_GL456216_random	     66673
+ chrUn_GL456387	     24685
+ chrUn_GL456381	     25871
+chr5_JH584296_random	    199368
+chrX_GL456233_random	    336933
+chr4_JH584293_random	    207968
+chr5_JH584297_random	    205776
+chr1_GL456213_random	     39340
+chr4_JH584292_random	     14945
+ chrUn_GL456379	     72385
+ chrUn_GL456367	     42057
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hyper_promoters_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hyper_promoters_heatmap.png
+
+--- hmc_hypo_overall (9467 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+ chrUn_GL456381	     25871
+chrX_GL456233_random	    336933
+chr5_JH584299_random	    953012
+ chrUn_GL456366	     47073
+chr5_JH584298_random	    184189
+ chrUn_GL456359	     22974
+chrY_JH584300_random	    182347
+chr1_GL456210_random	    169725
+chr5_JH584296_random	    199368
+chr4_JH584294_random	    191905
+chr5_GL456354_random	    195993
+ chrUn_GL456367	     42057
+chr4_JH584292_random	     14945
+ chrUn_GL456368	     20208
+chr4_JH584295_random	      1976
+ chrUn_GL456382	     23158
+chr4_GL456350_random	    227966
+chrY_JH584302_random	    155838
+ chrUn_GL456239	     40056
+ chrUn_GL456393	     55711
+chr1_GL456213_random	     39340
+ chrUn_GL456379	     72385
+ chrUn_GL456383	     38659
+ chrUn_GL456392	     23629
+chr1_GL456211_random	    241735
+chr5_JH584297_random	    205776
+chr1_GL456221_random	    206961
+chrY_JH584301_random	    259875
+ chrUn_GL456394	     24323
+ chrUn_GL456360	     31704
+ chrUn_GL456385	     35240
+chr4_GL456216_random	     66673
+ chrUn_GL456387	     24685
+ chrUn_GL456389	     28772
+chr7_GL456219_random	    175968
+           chrM	     16299
+chrY_JH584303_random	    158099
+ chrUn_JH584304	    114452
+chr4_JH584293_random	    207968
+ chrUn_GL456378	     31602
+ chrUn_GL456396	     21240
+ chrUn_GL456370	     26764
+chr1_GL456212_random	    153618
+ chrUn_GL456390	     24668
+ chrUn_GL456372	     28664
+Skipping chr1:88262470-88277632, due to being absent in the computeMatrix output.
+Skipping chr10:14654754-14705559, due to being absent in the computeMatrix output.
+Skipping chr10:21295978-21368897, due to being absent in the computeMatrix output.
+Skipping chr10:41188171-41303259, due to being absent in the computeMatrix output.
+Skipping chr10:45577828-45712344, due to being absent in the computeMatrix output.
+Skipping chr10:59879555-59899301, due to being absent in the computeMatrix output.
+Skipping chr10:79247691-79294534, due to being absent in the computeMatrix output.
+Skipping chr10:80115802-80145817, due to being absent in the computeMatrix output.
+Skipping chr10:80930072-80934449, due to being absent in the computeMatrix output.
+Skipping chr10:80948623-81014944, due to being absent in the computeMatrix output.
+Skipping chr10:81176630-81182870, due to being absent in the computeMatrix output.
+Skipping chr10:81183004-81193196, due to being absent in the computeMatrix output.
+Skipping chr10:81606269-81620702, due to being absent in the computeMatrix output.
+Skipping chr10:81621784-81627796, due to being absent in the computeMatrix output.
+Skipping chr10:81628539-81647609, due to being absent in the computeMatrix output.
+Skipping chr10:81649058-81667360, due to being absent in the computeMatrix output.
+Skipping chr10:81742820-81771160, due to being absent in the computeMatrix output.
+Skipping chr10:118204941-118210046, due to being absent in the computeMatrix output.
+Skipping chr11:3187359-3266414, due to being absent in the computeMatrix output.
+Skipping chr11:23253140-23255140, due to being absent in the computeMatrix output.
+Skipping chr11:23256040-23298248, due to being absent in the computeMatrix output.
+Skipping chr11:62879454-62916779, due to being absent in the computeMatrix output.
+Skipping chr11:74898070-75164447, due to being absent in the computeMatrix output.
+Skipping chr11:88970251-88991612, due to being absent in the computeMatrix output.
+Skipping chr11:94629766-94660088, due to being absent in the computeMatrix output.
+Skipping chr11:101732918-101767357, due to being absent in the computeMatrix output.
+Skipping chr11:102992927-103068911, due to being absent in the computeMatrix output.
+Skipping chr11:106037324-106039324, due to being absent in the computeMatrix output.
+Skipping chr11:115614177-115628294, due to being absent in the computeMatrix output.
+Skipping chr11:115644044-115708596, due to being absent in the computeMatrix output.
+Skipping chr11:115764432-115813638, due to being absent in the computeMatrix output.
+Skipping chr11:120530999-120532999, due to being absent in the computeMatrix output.
+Skipping chr11:120542887-120549726, due to being absent in the computeMatrix output.
+Skipping chr11:120560297-120573252, due to being absent in the computeMatrix output.
+Skipping chr11:120576994-120578994, due to being absent in the computeMatrix output.
+Skipping chr11:120583808-120585808, due to being absent in the computeMatrix output.
+Skipping chr11:120592120-120598364, due to being absent in the computeMatrix output.
+Skipping chr11:120598420-120609092, due to being absent in the computeMatrix output.
+Skipping chr11:120618371-120633599, due to being absent in the computeMatrix output.
+Skipping chr11:121421400-121431287, due to being absent in the computeMatrix output.
+Skipping chr12:8636898-8638898, due to being absent in the computeMatrix output.
+Skipping chr12:55080835-55082835, due to being absent in the computeMatrix output.
+Skipping chr12:55230167-55263835, due to being absent in the computeMatrix output.
+Skipping chr12:80436956-80438956, due to being absent in the computeMatrix output.
+Skipping chr12:100779056-100908197, due to being absent in the computeMatrix output.
+Skipping chr12:112820228-112829422, due to being absent in the computeMatrix output.
+Skipping chr13:3356212-3358212, due to being absent in the computeMatrix output.
+Skipping chr13:18948204-19150920, due to being absent in the computeMatrix output.
+Skipping chr13:38644206-38659057, due to being absent in the computeMatrix output.
+Skipping chr13:92611090-92711946, due to being absent in the computeMatrix output.
+Skipping chr14:122534323-122913756, due to being absent in the computeMatrix output.
+Skipping chr15:3317759-3583491, due to being absent in the computeMatrix output.
+Skipping chr15:34495303-34530647, due to being absent in the computeMatrix output.
+Skipping chr15:35371159-35938245, due to being absent in the computeMatrix output.
+Skipping chr15:36997026-37007772, due to being absent in the computeMatrix output.
+Skipping chr15:57892605-57894605, due to being absent in the computeMatrix output.
+Skipping chr15:57912198-57970066, due to being absent in the computeMatrix output.
+Skipping chr15:76576357-76607590, due to being absent in the computeMatrix output.
+Skipping chr15:77915046-77929005, due to being absent in the computeMatrix output.
+Skipping chr15:79690844-79721478, due to being absent in the computeMatrix output.
+Skipping chr15:79724069-79742535, due to being absent in the computeMatrix output.
+Skipping chr15:79770227-79772227, due to being absent in the computeMatrix output.
+Skipping chr15:80234017-80253370, due to being absent in the computeMatrix output.
+Skipping chr15:82349923-82354321, due to being absent in the computeMatrix output.
+Skipping chr15:100574247-100599983, due to being absent in the computeMatrix output.
+Skipping chr15:100615348-100620760, due to being absent in the computeMatrix output.
+Skipping chr15:103272713-103299867, due to being absent in the computeMatrix output.
+Skipping chr16:10988394-10990394, due to being absent in the computeMatrix output.
+Skipping chr16:11136591-11176392, due to being absent in the computeMatrix output.
+Skipping chr16:17759617-17793381, due to being absent in the computeMatrix output.
+Skipping chr16:32496264-32561965, due to being absent in the computeMatrix output.
+Skipping chr16:44724300-44746362, due to being absent in the computeMatrix output.
+Skipping chr16:44943677-44981379, due to being absent in the computeMatrix output.
+Skipping chr16:56048337-56190011, due to being absent in the computeMatrix output.
+Skipping chr16:58635166-58638738, due to being absent in the computeMatrix output.
+Skipping chr16:58670291-58717635, due to being absent in the computeMatrix output.
+Skipping chr16:87376650-87432611, due to being absent in the computeMatrix output.
+Skipping chr16:91547071-91565879, due to being absent in the computeMatrix output.
+Skipping chr16:93583456-93604062, due to being absent in the computeMatrix output.
+Skipping chr16:95992091-96082525, due to being absent in the computeMatrix output.
+Skipping chr16:97997314-98082449, due to being absent in the computeMatrix output.
+Skipping chr17:6256859-6317499, due to being absent in the computeMatrix output.
+Skipping chr17:6326893-6328893, due to being absent in the computeMatrix output.
+Skipping chr17:6430111-6436295, due to being absent in the computeMatrix output.
+Skipping chr17:6462927-6467139, due to being absent in the computeMatrix output.
+Skipping chr17:6472492-6476492, due to being absent in the computeMatrix output.
+Skipping chr17:6486135-6488135, due to being absent in the computeMatrix output.
+Skipping chr17:6601670-6609773, due to being absent in the computeMatrix output.
+Skipping chr17:6646601-6655899, due to being absent in the computeMatrix output.
+Skipping chr17:6956837-6958837, due to being absent in the computeMatrix output.
+Skipping chr17:6978903-7043949, due to being absent in the computeMatrix output.
+Skipping chr17:14978467-14991571, due to being absent in the computeMatrix output.
+Skipping chr17:14995786-15041536, due to being absent in the computeMatrix output.
+Skipping chr17:23455172-23479698, due to being absent in the computeMatrix output.
+Skipping chr17:35375546-35377546, due to being absent in the computeMatrix output.
+Skipping chr18:11633275-11745220, due to being absent in the computeMatrix output.
+Skipping chr18:12955851-12992949, due to being absent in the computeMatrix output.
+Skipping chr18:34408488-34506830, due to being absent in the computeMatrix output.
+Skipping chr18:60212079-60247819, due to being absent in the computeMatrix output.
+Skipping chr18:60526184-60560588, due to being absent in the computeMatrix output.
+Skipping chr18:64452913-64490250, due to being absent in the computeMatrix output.
+Skipping chr19:13764605-13770247, due to being absent in the computeMatrix output.
+Skipping chr19:39269404-39330712, due to being absent in the computeMatrix output.
+Skipping chr19:45014413-45045716, due to being absent in the computeMatrix output.
+Skipping chr19:45070901-45072901, due to being absent in the computeMatrix output.
+Skipping chr19:45075200-45079797, due to being absent in the computeMatrix output.
+Skipping chr19:52931925-53040213, due to being absent in the computeMatrix output.
+Skipping chr2:13850281-14056134, due to being absent in the computeMatrix output.
+Skipping chr2:28203444-28205444, due to being absent in the computeMatrix output.
+Skipping chr2:30237714-30344265, due to being absent in the computeMatrix output.
+Skipping chr2:32395895-32405771, due to being absent in the computeMatrix output.
+Skipping chr2:32414486-32451444, due to being absent in the computeMatrix output.
+Skipping chr2:34914039-34915496, due to being absent in the computeMatrix output.
+Skipping chr2:35109491-35178821, due to being absent in the computeMatrix output.
+Skipping chr2:89878436-89883025, due to being absent in the computeMatrix output.
+Skipping chr2:92093116-92364665, due to being absent in the computeMatrix output.
+Skipping chr2:93833466-93849942, due to being absent in the computeMatrix output.
+Skipping chr2:110017816-110173359, due to being absent in the computeMatrix output.
+Skipping chr2:120629120-120850603, due to being absent in the computeMatrix output.
+Skipping chr2:121439009-121456780, due to being absent in the computeMatrix output.
+Skipping chr2:121460234-121474143, due to being absent in the computeMatrix output.
+Skipping chr2:121491910-121506664, due to being absent in the computeMatrix output.
+Skipping chr2:121506722-121544859, due to being absent in the computeMatrix output.
+Skipping chr2:121956000-122013641, due to being absent in the computeMatrix output.
+Skipping chr2:125627446-125724147, due to being absent in the computeMatrix output.
+Skipping chr2:131909927-131956129, due to being absent in the computeMatrix output.
+Skipping chr2:147012995-147077999, due to being absent in the computeMatrix output.
+Skipping chr2:150749041-150771674, due to being absent in the computeMatrix output.
+Skipping chr2:151494181-151511413, due to being absent in the computeMatrix output.
+Skipping chr2:152226838-152281851, due to being absent in the computeMatrix output.
+Skipping chr2:155236532-155250276, due to being absent in the computeMatrix output.
+Skipping chr2:156196465-156309951, due to being absent in the computeMatrix output.
+Skipping chr2:165488858-165493323, due to being absent in the computeMatrix output.
+Skipping chr2:166782632-166784632, due to being absent in the computeMatrix output.
+Skipping chr2:166805587-166898051, due to being absent in the computeMatrix output.
+Skipping chr2:167421711-167476999, due to being absent in the computeMatrix output.
+Skipping chr2:180036373-180042432, due to being absent in the computeMatrix output.
+Skipping chr2:180042508-180070200, due to being absent in the computeMatrix output.
+Skipping chr2:180070587-180085901, due to being absent in the computeMatrix output.
+Skipping chr2:181290161-181292161, due to being absent in the computeMatrix output.
+Skipping chr3:15495750-15575064, due to being absent in the computeMatrix output.
+Skipping chr3:88716837-88731048, due to being absent in the computeMatrix output.
+Skipping chr3:88835230-88913998, due to being absent in the computeMatrix output.
+Skipping chr3:94693555-94704412, due to being absent in the computeMatrix output.
+Skipping chr3:94760068-94786514, due to being absent in the computeMatrix output.
+Skipping chr3:96221118-96223737, due to being absent in the computeMatrix output.
+Skipping chr3:99885405-100206980, due to being absent in the computeMatrix output.
+Skipping chr3:102818498-102936099, due to being absent in the computeMatrix output.
+Skipping chr3:122294135-122530190, due to being absent in the computeMatrix output.
+Skipping chr3:157947238-158008033, due to being absent in the computeMatrix output.
+Skipping chr4:147822985-147848365, due to being absent in the computeMatrix output.
+Skipping chr4:156331102-156339498, due to being absent in the computeMatrix output.
+Skipping chr6:18848578-18855750, due to being absent in the computeMatrix output.
+Skipping chr6:47770100-47772100, due to being absent in the computeMatrix output.
+Skipping chr6:54982579-54992949, due to being absent in the computeMatrix output.
+Skipping chr6:114641000-114860613, due to being absent in the computeMatrix output.
+Skipping chr7:7213016-7278288, due to being absent in the computeMatrix output.
+Skipping chr7:7282308-7300850, due to being absent in the computeMatrix output.
+Skipping chr7:26061496-26096196, due to being absent in the computeMatrix output.
+Skipping chr7:27731388-27753701, due to being absent in the computeMatrix output.
+Skipping chr7:80711582-80825973, due to being absent in the computeMatrix output.
+Skipping chr7:110061216-110095393, due to being absent in the computeMatrix output.
+Skipping chr8:20122868-20124868, due to being absent in the computeMatrix output.
+Skipping chr8:20294932-20296932, due to being absent in the computeMatrix output.
+Skipping chr8:20337663-20363209, due to being absent in the computeMatrix output.
+Skipping chr8:20550808-20552808, due to being absent in the computeMatrix output.
+Skipping chr9:3335139-3391153, due to being absent in the computeMatrix output.
+Skipping chr9:19622101-19649730, due to being absent in the computeMatrix output.
+Skipping chr9:20345135-20385176, due to being absent in the computeMatrix output.
+Skipping chr9:21907490-21918191, due to being absent in the computeMatrix output.
+Skipping chr9:21920315-21927555, due to being absent in the computeMatrix output.
+Skipping chr9:44309236-44320284, due to being absent in the computeMatrix output.
+Skipping chr9:44324916-44326916, due to being absent in the computeMatrix output.
+Skipping chr9:44335581-44344227, due to being absent in the computeMatrix output.
+Skipping chr9:44346249-44361669, due to being absent in the computeMatrix output.
+Skipping chr9:44379489-44392368, due to being absent in the computeMatrix output.
+Skipping chr9:44403135-44405135, due to being absent in the computeMatrix output.
+Skipping chr9:44407138-44418568, due to being absent in the computeMatrix output.
+Skipping chr9:53098634-53248052, due to being absent in the computeMatrix output.
+Skipping chr9:62858079-62875920, due to being absent in the computeMatrix output.
+Skipping chr9:65294259-65330657, due to being absent in the computeMatrix output.
+Skipping chr9:65908923-66045014, due to being absent in the computeMatrix output.
+Skipping chr9:72958851-73042778, due to being absent in the computeMatrix output.
+Skipping chr9:88688601-88720295, due to being absent in the computeMatrix output.
+Skipping chr9:101105083-101251794, due to being absent in the computeMatrix output.
+Skipping chr9:103305214-103350427, due to being absent in the computeMatrix output.
+Skipping chr9:109057932-109074123, due to being absent in the computeMatrix output.
+Skipping chr9:109074323-109082586, due to being absent in the computeMatrix output.
+Skipping chr9:110305172-110322101, due to being absent in the computeMatrix output.
+Skipping chr9:119894877-119937564, due to being absent in the computeMatrix output.
+Skipping chrY:90741077-90744975, due to being absent in the computeMatrix output.
+Skipping chrY:90761349-90762300, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hypo_overall_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hypo_overall_heatmap.png
+
+--- hmc_hypo_genes (9532 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr1_GL456212_random	    153618
+chr4_JH584294_random	    191905
+chr4_JH584293_random	    207968
+ chrUn_GL456239	     40056
+chrX_GL456233_random	    336933
+ chrUn_GL456360	     31704
+chrY_JH584301_random	    259875
+ chrUn_GL456359	     22974
+ chrUn_GL456383	     38659
+chr4_JH584295_random	      1976
+chr4_JH584292_random	     14945
+chrY_JH584302_random	    155838
+chr7_GL456219_random	    175968
+chrY_JH584303_random	    158099
+chr4_GL456350_random	    227966
+ chrUn_JH584304	    114452
+ chrUn_GL456379	     72385
+chr5_JH584296_random	    199368
+ chrUn_GL456368	     20208
+ chrUn_GL456382	     23158
+chrY_JH584300_random	    182347
+chr4_GL456216_random	     66673
+ chrUn_GL456389	     28772
+chr1_GL456210_random	    169725
+ chrUn_GL456392	     23629
+ chrUn_GL456390	     24668
+ chrUn_GL456396	     21240
+ chrUn_GL456370	     26764
+ chrUn_GL456372	     28664
+ chrUn_GL456387	     24685
+ chrUn_GL456367	     42057
+chr5_JH584299_random	    953012
+ chrUn_GL456385	     35240
+ chrUn_GL456378	     31602
+chr1_GL456221_random	    206961
+ chrUn_GL456393	     55711
+ chrUn_GL456366	     47073
+ chrUn_GL456381	     25871
+           chrM	     16299
+chr5_JH584297_random	    205776
+chr5_JH584298_random	    184189
+chr5_GL456354_random	    195993
+chr1_GL456211_random	    241735
+ chrUn_GL456394	     24323
+chr1_GL456213_random	     39340
+Skipping chr1:88262470-88277632, due to being absent in the computeMatrix output.
+Skipping chr10:14654754-14705559, due to being absent in the computeMatrix output.
+Skipping chr10:21295978-21368897, due to being absent in the computeMatrix output.
+Skipping chr10:41188171-41303259, due to being absent in the computeMatrix output.
+Skipping chr10:45577828-45712344, due to being absent in the computeMatrix output.
+Skipping chr10:59879555-59899301, due to being absent in the computeMatrix output.
+Skipping chr10:79247691-79294534, due to being absent in the computeMatrix output.
+Skipping chr10:80115802-80130681, due to being absent in the computeMatrix output.
+Skipping chr10:80930072-80932203, due to being absent in the computeMatrix output.
+Skipping chr10:80948623-81014944, due to being absent in the computeMatrix output.
+Skipping chr10:81176630-81182497, due to being absent in the computeMatrix output.
+Skipping chr10:81183004-81193196, due to being absent in the computeMatrix output.
+Skipping chr10:81606269-81620702, due to being absent in the computeMatrix output.
+Skipping chr10:81621784-81627796, due to being absent in the computeMatrix output.
+Skipping chr10:81628539-81647609, due to being absent in the computeMatrix output.
+Skipping chr10:81649058-81667360, due to being absent in the computeMatrix output.
+Skipping chr10:81742820-81771160, due to being absent in the computeMatrix output.
+Skipping chr10:118204941-118210046, due to being absent in the computeMatrix output.
+Skipping chr11:3187359-3266414, due to being absent in the computeMatrix output.
+Skipping chr11:23256040-23298248, due to being absent in the computeMatrix output.
+Skipping chr11:62879454-62916779, due to being absent in the computeMatrix output.
+Skipping chr11:74898070-74909341, due to being absent in the computeMatrix output.
+Skipping chr11:88970251-88991612, due to being absent in the computeMatrix output.
+Skipping chr11:94629766-94645215, due to being absent in the computeMatrix output.
+Skipping chr11:101732918-101767357, due to being absent in the computeMatrix output.
+Skipping chr11:102994046-103028332, due to being absent in the computeMatrix output.
+Skipping chr11:103028189-103068911, due to being absent in the computeMatrix output.
+Skipping chr11:106256153-106263119, due to being absent in the computeMatrix output.
+Skipping chr11:115614177-115628294, due to being absent in the computeMatrix output.
+Skipping chr11:115644044-115708596, due to being absent in the computeMatrix output.
+Skipping chr11:115765432-115799365, due to being absent in the computeMatrix output.
+Skipping chr11:120542887-120549726, due to being absent in the computeMatrix output.
+Skipping chr11:120560297-120573252, due to being absent in the computeMatrix output.
+Skipping chr11:120592120-120598364, due to being absent in the computeMatrix output.
+Skipping chr11:120598420-120608197, due to being absent in the computeMatrix output.
+Skipping chr11:120608476-120609092, due to being absent in the computeMatrix output.
+Skipping chr11:120618371-120625239, due to being absent in the computeMatrix output.
+Skipping chr11:120625116-120633599, due to being absent in the computeMatrix output.
+Skipping chr11:121204432-121222654, due to being absent in the computeMatrix output.
+Skipping chr11:121421400-121431287, due to being absent in the computeMatrix output.
+Skipping chr12:55230167-55263835, due to being absent in the computeMatrix output.
+Skipping chr12:100779056-100896980, due to being absent in the computeMatrix output.
+Skipping chr12:112820228-112829422, due to being absent in the computeMatrix output.
+Skipping chr13:18948204-19150920, due to being absent in the computeMatrix output.
+Skipping chr13:38644206-38659057, due to being absent in the computeMatrix output.
+Skipping chr13:92611090-92711946, due to being absent in the computeMatrix output.
+Skipping chr14:122534323-122891099, due to being absent in the computeMatrix output.
+Skipping chr15:3317759-3583491, due to being absent in the computeMatrix output.
+Skipping chr15:34495303-34530647, due to being absent in the computeMatrix output.
+Skipping chr15:35371159-35931228, due to being absent in the computeMatrix output.
+Skipping chr15:36997026-37007772, due to being absent in the computeMatrix output.
+Skipping chr15:57912198-57970066, due to being absent in the computeMatrix output.
+Skipping chr15:76576357-76595815, due to being absent in the computeMatrix output.
+Skipping chr15:77915046-77929005, due to being absent in the computeMatrix output.
+Skipping chr15:79690844-79721478, due to being absent in the computeMatrix output.
+Skipping chr15:79724069-79742535, due to being absent in the computeMatrix output.
+Skipping chr15:80234017-80253370, due to being absent in the computeMatrix output.
+Skipping chr15:82350139-82354321, due to being absent in the computeMatrix output.
+Skipping chr15:100575317-100599983, due to being absent in the computeMatrix output.
+Skipping chr15:100615348-100620760, due to being absent in the computeMatrix output.
+Skipping chr15:103272713-103299867, due to being absent in the computeMatrix output.
+Skipping chr16:11136591-11176392, due to being absent in the computeMatrix output.
+Skipping chr16:17759617-17793381, due to being absent in the computeMatrix output.
+Skipping chr16:32496264-32561965, due to being absent in the computeMatrix output.
+Skipping chr16:44724300-44737283, due to being absent in the computeMatrix output.
+Skipping chr16:44943677-44981379, due to being absent in the computeMatrix output.
+Skipping chr16:56048337-56190011, due to being absent in the computeMatrix output.
+Skipping chr16:58635166-58638738, due to being absent in the computeMatrix output.
+Skipping chr16:58670291-58717635, due to being absent in the computeMatrix output.
+Skipping chr16:87376650-87432611, due to being absent in the computeMatrix output.
+Skipping chr16:91547071-91565622, due to being absent in the computeMatrix output.
+Skipping chr16:93583456-93604062, due to being absent in the computeMatrix output.
+Skipping chr16:95992091-96082525, due to being absent in the computeMatrix output.
+Skipping chr16:97997314-98031800, due to being absent in the computeMatrix output.
+Skipping chr16:98001309-98082449, due to being absent in the computeMatrix output.
+Skipping chr17:6256859-6308313, due to being absent in the computeMatrix output.
+Skipping chr17:6306339-6317499, due to being absent in the computeMatrix output.
+Skipping chr17:6430111-6436295, due to being absent in the computeMatrix output.
+Skipping chr17:6601670-6609773, due to being absent in the computeMatrix output.
+Skipping chr17:6646601-6655899, due to being absent in the computeMatrix output.
+Skipping chr17:6978903-7043949, due to being absent in the computeMatrix output.
+Skipping chr17:14978467-14991571, due to being absent in the computeMatrix output.
+Skipping chr17:14995786-15041536, due to being absent in the computeMatrix output.
+Skipping chr17:15010175-15022448, due to being absent in the computeMatrix output.
+Skipping chr17:23455172-23479698, due to being absent in the computeMatrix output.
+Skipping chr18:11633275-11745220, due to being absent in the computeMatrix output.
+Skipping chr18:12955851-12992949, due to being absent in the computeMatrix output.
+Skipping chr18:34408488-34444115, due to being absent in the computeMatrix output.
+Skipping chr18:60212079-60247819, due to being absent in the computeMatrix output.
+Skipping chr18:60526184-60558765, due to being absent in the computeMatrix output.
+Skipping chr18:64452913-64490250, due to being absent in the computeMatrix output.
+Skipping chr19:13764605-13770247, due to being absent in the computeMatrix output.
+Skipping chr19:39269404-39330712, due to being absent in the computeMatrix output.
+Skipping chr19:45014413-45027110, due to being absent in the computeMatrix output.
+Skipping chr19:45026905-45045716, due to being absent in the computeMatrix output.
+Skipping chr19:45075240-45079288, due to being absent in the computeMatrix output.
+Skipping chr19:52931925-53040213, due to being absent in the computeMatrix output.
+Skipping chr2:13850281-14056134, due to being absent in the computeMatrix output.
+Skipping chr2:26348120-26352109, due to being absent in the computeMatrix output.
+Skipping chr2:30237714-30263789, due to being absent in the computeMatrix output.
+Skipping chr2:32395895-32405771, due to being absent in the computeMatrix output.
+Skipping chr2:32414486-32451444, due to being absent in the computeMatrix output.
+Skipping chr2:35109491-35178821, due to being absent in the computeMatrix output.
+Skipping chr2:71055327-71099141, due to being absent in the computeMatrix output.
+Skipping chr2:89878436-89883025, due to being absent in the computeMatrix output.
+Skipping chr2:92093116-92364665, due to being absent in the computeMatrix output.
+Skipping chr2:93833466-93849942, due to being absent in the computeMatrix output.
+Skipping chr2:110017816-110173359, due to being absent in the computeMatrix output.
+Skipping chr2:120609382-120621559, due to being absent in the computeMatrix output.
+Skipping chr2:120629120-120731894, due to being absent in the computeMatrix output.
+Skipping chr2:121439009-121444277, due to being absent in the computeMatrix output.
+Skipping chr2:121439058-121456780, due to being absent in the computeMatrix output.
+Skipping chr2:121460234-121474066, due to being absent in the computeMatrix output.
+Skipping chr2:121491910-121506664, due to being absent in the computeMatrix output.
+Skipping chr2:121506722-121544859, due to being absent in the computeMatrix output.
+Skipping chr2:121956000-122013641, due to being absent in the computeMatrix output.
+Skipping chr2:125627446-125724147, due to being absent in the computeMatrix output.
+Skipping chr2:131909927-131938428, due to being absent in the computeMatrix output.
+Skipping chr2:131909956-131956129, due to being absent in the computeMatrix output.
+Skipping chr2:147012995-147077999, due to being absent in the computeMatrix output.
+Skipping chr2:150749041-150771674, due to being absent in the computeMatrix output.
+Skipping chr2:151494181-151511413, due to being absent in the computeMatrix output.
+Skipping chr2:152226838-152281851, due to being absent in the computeMatrix output.
+Skipping chr2:155236532-155250276, due to being absent in the computeMatrix output.
+Skipping chr2:156196465-156309951, due to being absent in the computeMatrix output.
+Skipping chr2:165490109-165493323, due to being absent in the computeMatrix output.
+Skipping chr2:166805587-166898051, due to being absent in the computeMatrix output.
+Skipping chr2:167421711-167476999, due to being absent in the computeMatrix output.
+Skipping chr2:180036373-180042432, due to being absent in the computeMatrix output.
+Skipping chr2:180042508-180070200, due to being absent in the computeMatrix output.
+Skipping chr2:180070587-180085901, due to being absent in the computeMatrix output.
+Skipping chr3:15495750-15575064, due to being absent in the computeMatrix output.
+Skipping chr3:88716837-88731048, due to being absent in the computeMatrix output.
+Skipping chr3:88835230-88910102, due to being absent in the computeMatrix output.
+Skipping chr3:94693555-94704412, due to being absent in the computeMatrix output.
+Skipping chr3:94760068-94786514, due to being absent in the computeMatrix output.
+Skipping chr3:96221118-96223737, due to being absent in the computeMatrix output.
+Skipping chr3:99885405-100143321, due to being absent in the computeMatrix output.
+Skipping chr3:102818498-102936099, due to being absent in the computeMatrix output.
+Skipping chr3:122294135-122530190, due to being absent in the computeMatrix output.
+Skipping chr3:157947238-158008033, due to being absent in the computeMatrix output.
+Skipping chr4:147822985-147848365, due to being absent in the computeMatrix output.
+Skipping chr4:156331102-156339498, due to being absent in the computeMatrix output.
+Skipping chr6:18848578-18855750, due to being absent in the computeMatrix output.
+Skipping chr6:54982579-54992949, due to being absent in the computeMatrix output.
+Skipping chr6:114643096-114860613, due to being absent in the computeMatrix output.
+Skipping chr7:7213016-7278288, due to being absent in the computeMatrix output.
+Skipping chr7:7282308-7300850, due to being absent in the computeMatrix output.
+Skipping chr7:26061496-26096196, due to being absent in the computeMatrix output.
+Skipping chr7:27731388-27753701, due to being absent in the computeMatrix output.
+Skipping chr7:80711582-80825973, due to being absent in the computeMatrix output.
+Skipping chr7:110061216-110095393, due to being absent in the computeMatrix output.
+Skipping chr8:20337663-20363209, due to being absent in the computeMatrix output.
+Skipping chr9:3335139-3391153, due to being absent in the computeMatrix output.
+Skipping chr9:19622101-19649730, due to being absent in the computeMatrix output.
+Skipping chr9:20345135-20385176, due to being absent in the computeMatrix output.
+Skipping chr9:21907490-21918191, due to being absent in the computeMatrix output.
+Skipping chr9:21921007-21927555, due to being absent in the computeMatrix output.
+Skipping chr9:44309236-44320284, due to being absent in the computeMatrix output.
+Skipping chr9:44336338-44344227, due to being absent in the computeMatrix output.
+Skipping chr9:44347748-44361669, due to being absent in the computeMatrix output.
+Skipping chr9:44379489-44392368, due to being absent in the computeMatrix output.
+Skipping chr9:44407138-44410426, due to being absent in the computeMatrix output.
+Skipping chr9:53098634-53248052, due to being absent in the computeMatrix output.
+Skipping chr9:62858079-62875920, due to being absent in the computeMatrix output.
+Skipping chr9:65294259-65330657, due to being absent in the computeMatrix output.
+Skipping chr9:65908923-66045014, due to being absent in the computeMatrix output.
+Skipping chr9:72958851-73016318, due to being absent in the computeMatrix output.
+Skipping chr9:72985428-73016339, due to being absent in the computeMatrix output.
+Skipping chr9:88688601-88720295, due to being absent in the computeMatrix output.
+Skipping chr9:101105083-101251794, due to being absent in the computeMatrix output.
+Skipping chr9:103305214-103350427, due to being absent in the computeMatrix output.
+Skipping chr9:109057932-109074123, due to being absent in the computeMatrix output.
+Skipping chr9:109074567-109082586, due to being absent in the computeMatrix output.
+Skipping chr9:110305172-110322101, due to being absent in the computeMatrix output.
+Skipping chr9:119894877-119926586, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hypo_genes_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hypo_genes_heatmap.png
+
+--- hmc_hypo_promoters (274 regions) ---
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr1_GL456210_random	    169725
+ chrUn_GL456387	     24685
+chrY_JH584301_random	    259875
+ chrUn_GL456385	     35240
+ chrUn_GL456389	     28772
+chr7_GL456219_random	    175968
+chrY_JH584300_random	    182347
+chr5_JH584298_random	    184189
+chr5_JH584296_random	    199368
+chr1_GL456221_random	    206961
+ chrUn_GL456359	     22974
+ chrUn_GL456383	     38659
+chr5_JH584299_random	    953012
+ chrUn_GL456379	     72385
+chr4_JH584294_random	    191905
+chr4_GL456350_random	    227966
+chr4_GL456216_random	     66673
+ chrUn_GL456370	     26764
+ chrUn_GL456367	     42057
+chr4_JH584295_random	      1976
+ chrUn_GL456372	     28664
+ chrUn_GL456368	     20208
+ chrUn_GL456239	     40056
+ chrUn_JH584304	    114452
+ chrUn_GL456396	     21240
+chr4_JH584292_random	     14945
+ chrUn_GL456381	     25871
+chr5_GL456354_random	    195993
+ chrUn_GL456393	     55711
+ chrUn_GL456394	     24323
+ chrUn_GL456382	     23158
+chr1_GL456212_random	    153618
+chrY_JH584302_random	    155838
+           chrM	     16299
+chr5_JH584297_random	    205776
+ chrUn_GL456390	     24668
+chr1_GL456213_random	     39340
+chrY_JH584303_random	    158099
+chr1_GL456211_random	    241735
+ chrUn_GL456378	     31602
+chrX_GL456233_random	    336933
+ chrUn_GL456392	     23629
+chr4_JH584293_random	    207968
+ chrUn_GL456360	     31704
+ chrUn_GL456366	     47073
+Skipping chr11:115764432-115765432, due to being absent in the computeMatrix output.
+Skipping chr11:120607476-120608476, due to being absent in the computeMatrix output.
+Skipping chr6:114642096-114643096, due to being absent in the computeMatrix output.
+Skipping chr9:44325018-44326018, due to being absent in the computeMatrix output.
+  Profile: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hypo_promoters_profile.png
+  Heatmap: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/metaprofiles/hmc_hypo_promoters_heatmap.png
+
+=========================================
+Output files:
+24
+ PNG files generated
+End: Wed Dec 23 09:03:30 PST 2026
+=========================================

@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-18T11:52:26.255313+00:00",
+  "mode": "preflight",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 49958,
+      "sha256": "ce3d81c33ecd5b06642ba6a7b961f924f695f99aa4cc99710a11d4a484726cd7"
+    },
+    "GOAL.md": {
+      "bytes": 15205,
+      "sha256": "e6ff933a2b7c7149365a9227d36a45869b0cd4d5e0c1d0dccae1a1e57702f650"
+    },
+    "CONTEXT.md": {
+      "bytes": 100505,
+      "sha256": "45710a66ecaab1447b32e636765088955300f659214f7575541d004d1914f73a"
+    },
+    "WORKSPACE.md": {
+      "bytes": 63565,
+      "sha256": "453587129994c95a6ff3904f83ddb7c1df19f17501f68c5a2989f4a5f1054026"
+    }
+  },
+  "source": "startup",
+  "session_id": "38c3df5c-deec-4b6f-9be4-8026021d6d00",
+  "records": "initial startup without records",
+  "markers": [
+    "a5a97f186748",
+    "2d7abc916fc1",
+    "522aad4ae28c"
+  ],
+  "context_bytes": 180722,
+  "result": "prepared"
+}

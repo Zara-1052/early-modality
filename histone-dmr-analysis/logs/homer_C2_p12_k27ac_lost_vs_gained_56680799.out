@@ -1,0 +1,874 @@
+=========================================
+HOMER findMotifsGenome.pl — P12 Comparison
+=========================================
+Job ID: 56680799
+Node: exp-5-12
+Start time: Wed Dec 23 06:35:14 PST 2026
+
+Arguments:
+  Foreground: k27ac_lost.bed
+  Background: k27ac_gained.bed
+  Output dir: C2_p12_k27ac_lost_vs_gained
+=========================================
+
+Foreground: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds/k27ac_lost.bed (5013 regions)
+Background: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds/k27ac_gained.bed (1703 regions)
+
+Running findMotifsGenome.pl...
+  Genome: mm10
+  CPUs:   8
+  Flags:  -size given -mask
+  Start:  Wed Dec 23 06:35:17 PST 2026
+
+
+	Position file = /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds/k27ac_lost.bed
+	Genome = mm10
+	Output Directory = /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/C2_p12_k27ac_lost_vs_gained
+	background position file: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds/k27ac_gained.bed
+	Using actual sizes of regions (-size given)
+	Fragment size set to given
+	Will use repeat masked sequences
+	Using 8 CPUs
+	Found mset for "mouse", will check against vertebrates motifs
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 5013
+		peakfile formatted lines: 0
+
+	Peak File Statistics:
+		Total Peaks: 5013
+		Redundant Peak IDs: 0
+		Peaks lacking information: 0 (need at least 5 columns per peak)
+		Peaks with misformatted coordinates: 0 (should be integer)
+		Peaks with misformatted strand: 0 (should be either +/- or 0/1)
+
+	Peak file looks good!
+
+	Peak/BED file conversion summary:
+		BED/Header formatted lines: 1703
+		peakfile formatted lines: 0
+	Max distance to merge: direct overlap required (-d given)
+	Calculating co-bound peaks relative to reference: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/C2_p12_k27ac_lost_vs_gained/bg.clean.pos
+
+	Comparing peaks: (peakfile, overlapping peaks, logRatio(obs/expected), logP)
+		/expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/C2_p12_k27ac_lost_vs_gained/target.clean..pos	0	-10.05	11.25
+
+	Co-bound by 0 peaks: 1703
+	Co-bound by 1 peaks: 0 (max: 0 effective total)
+	Custom genome sequence directory: /home/zalibhai/homer//data/genomes/mm10//
+
+	Extracting sequences from directory: /home/zalibhai/homer//data/genomes/mm10//
+	Extracting 462 sequences from chr1
+	Extracting 536 sequences from chr2
+	Extracting 331 sequences from chr3
+	Extracting 502 sequences from chr4
+	Extracting 367 sequences from chr5
+	Extracting 440 sequences from chr6
+	Extracting 313 sequences from chr7
+	Extracting 321 sequences from chr8
+	Extracting 363 sequences from chr9
+	Extracting 386 sequences from chr10
+	Extracting 443 sequences from chr11
+	Extracting 311 sequences from chr12
+	Extracting 297 sequences from chr13
+	Extracting 300 sequences from chr14
+	Extracting 317 sequences from chr15
+	Extracting 235 sequences from chr16
+	Extracting 289 sequences from chr17
+	Extracting 327 sequences from chr18
+	Extracting 126 sequences from chr19
+	Extracting 49 sequences from chrX
+	Extracting 1 sequences from chrUn_JH584304
+
+	Not removing redundant sequences
+
+
+	Sequences processed:
+		Auto detected maximum sequence length of 1226 bp
+		6716 total
+
+	Frequency Bins: 0.2 0.25 0.3 0.35 0.4 0.45 0.5 0.6 0.7 0.8
+	Freq	Bin	Count
+	0.3	2	2
+	0.35	3	141
+	0.4	4	682
+	0.45	5	1571
+	0.5	6	2042
+	0.6	7	2254
+	0.7	8	24
+	Bin	# Targets	# Background	Background Weight
+	3	140	1	47.579
+	4	654	28	7.938
+	5	1400	171	2.782
+	6	1552	490	1.076
+	7	1248	1006	0.422
+	8	17	7	0.825
+	Normalizing lower order oligos using homer2
+
+	Reading input files...
+	6714 total sequences read
+	Autonormalization: 1-mers (4 total)
+		A	27.06%	26.84%	1.008
+		C	22.94%	23.16%	0.990
+		G	22.94%	23.16%	0.990
+		T	27.06%	26.84%	1.008
+	Autonormalization: 2-mers (16 total)
+		AA	8.01%	7.69%	1.043
+		CA	7.63%	7.82%	0.975
+		GA	6.31%	6.27%	1.005
+		TA	5.11%	5.06%	1.011
+		AC	5.18%	5.29%	0.978
+		CC	6.12%	6.21%	0.987
+		GC	5.33%	5.39%	0.990
+		TC	6.31%	6.27%	1.005
+		AG	7.79%	7.92%	0.984
+		CG	1.39%	1.21%	1.148
+		GG	6.12%	6.21%	0.987
+		TG	7.63%	7.82%	0.975
+		AT	6.09%	5.95%	1.023
+		CT	7.79%	7.92%	0.984
+		GT	5.18%	5.29%	0.978
+		TT	8.01%	7.69%	1.043
+	Autonormalization: 3-mers (64 total)
+	Normalization weights can be found in file: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/C2_p12_k27ac_lost_vs_gained/seq.autonorm.tsv
+	Converging on autonormalization solution:
+	...............................................................................
+	Final normalization:	Autonormalization: 1-mers (4 total)
+		A	27.06%	26.95%	1.004
+		C	22.94%	23.05%	0.995
+		G	22.94%	23.05%	0.995
+		T	27.06%	26.95%	1.004
+	Autonormalization: 2-mers (16 total)
+		AA	8.01%	7.83%	1.023
+		CA	7.63%	7.73%	0.986
+		GA	6.31%	6.26%	1.007
+		TA	5.11%	5.12%	0.998
+		AC	5.18%	5.27%	0.983
+		CC	6.12%	6.16%	0.995
+		GC	5.33%	5.37%	0.993
+		TC	6.31%	6.26%	1.007
+		AG	7.79%	7.84%	0.994
+		CG	1.39%	1.31%	1.058
+		GG	6.12%	6.16%	0.995
+		TG	7.63%	7.73%	0.986
+		AT	6.09%	6.02%	1.012
+		CT	7.79%	7.84%	0.994
+		GT	5.18%	5.27%	0.983
+		TT	8.01%	7.83%	1.023
+	Autonormalization: 3-mers (64 total)
+	Finished preparing sequence/group files
+
+	----------------------------------------------------------
+	Known motif enrichment
+
+	Reading input files...
+	6714 total sequences read
+	472 motifs loaded
+	Cache length = 11180
+	Using binomial scoring
+	Checking enrichment of 472 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Preparing HTML output with sequence logos...
+		1 of 472 (1e-10) IRF3(IRF)/BMDM-Irf3-ChIP-Seq(GSE67343)/Homer
+		2 of 472 (1e-10) RORg(NR)/Liver-Rorc-ChIP-Seq(GSE101115)/Homer
+		3 of 472 (1e-10) DUX(Homeobox)/C2C12-Dux-ChIP-Seq(GSE87279)/Homer
+		4 of 472 (1e-9) OCT:OCT(POU,Homeobox)/NPC-Brn1-ChIP-Seq(GSE35496)/Homer
+		5 of 472 (1e-8) DUX4(Homeobox)/Myoblasts-DUX4.V5-ChIP-Seq(GSE75791)/Homer
+		6 of 472 (1e-5) Brn1(POU,Homeobox)/NPC-Brn1-ChIP-Seq(GSE35496)/Homer
+		7 of 472 (1e-3) OCT:OCT(POU,Homeobox)/NPC-OCT6-ChIP-Seq(GSE43916)/Homer
+		8 of 472 (1e-3) NFkB-p65-Rel(RHD)/ThioMac-LPS-Expression(GSE23622)/Homer
+		9 of 472 (1e-3) Oct2(POU,Homeobox)/Bcell-Oct2-ChIP-Seq(GSE21512)/Homer
+		10 of 472 (1e-3) Atf4(bZIP)/MEF-Atf4-ChIP-Seq(GSE35681)/Homer
+		11 of 472 (1e-3) RORgt(NR)/EL4-RORgt.Flag-ChIP-Seq(GSE56019)/Homer
+		12 of 472 (1e-3) RORgt(NR)/EL4-RORgt.Flag-ChIP-Seq(GSE56019)/Homer
+		13 of 472 (1e-3) Zic3(Zf)/mES-Zic3-ChIP-Seq(GSE37889)/Homer
+		14 of 472 (1e-3) Mef2d(MADS)/Retina-Mef2d-ChIP-Seq(GSE61391)/Homer
+		15 of 472 (1e-2) NF1:FOXA1(CTF,Forkhead)/LNCAP-FOXA1-ChIP-Seq(GSE27824)/Homer
+		16 of 472 (1e-2) BANP(?)/ESC-Banp-ChIP-Seq(GSE155603)/Homer
+		17 of 472 (1e-2) GFX(?)/Promoter/Homer
+		18 of 472 (1e-2) Maz(Zf)/HepG2-Maz-ChIP-Seq(GSE31477)/Homer
+		19 of 472 (1e-2) PGR(NR)/EndoStromal-PGR-ChIP-Seq(GSE69539)/Homer
+		20 of 472 (1e-2) Unknown-ESC-element(?)/mES-Nanog-ChIP-Seq(GSE11724)/Homer
+		21 of 472 (1e-2) NF1(CTF)/LNCAP-NF1-ChIP-Seq(Unpublished)/Homer
+	----------------------------------------------------------
+	De novo motif finding (HOMER)
+
+	Number of Trial motifs (-T) set to 8 (from 10) to work well with 8 CPUs
+	Scanning input files...
+	Parsing sequences...
+	|0%                                   50%                                  100%|
+	================================================================================
+	Total number of Oligos: 32896
+	Autoadjustment for sequence coverage in background: 1.10x
+
+	Oligos: 32896 of 34497 max
+	Tree  : 67020 of 172485 max
+	Optimizing memory usage...
+	Cache length = 11180
+	Using binomial scoring
+
+	Global Optimization Phase: Looking for enriched oligos with up to 2 mismatches...
+
+	Screening oligos 32896 (allowing 0 mismatches):
+	|0%                                   50%                                  100%|
+	================================================================================
+		0.00% skipped, 100.00% checked (32896 of 32896), of those checked:
+		0.00% not in target, 0.00% increased p-value, 0.00% high p-value
+
+	Screening oligos 32896 (allowing 1 mismatches):
+	|0%                                   50%                                  100%|
+	================================================================================
+		0.00% skipped, 100.00% checked (32896 of 32896), of those checked:
+		0.00% not in target, 56.03% increased p-value, 35.57% high p-value
+
+	Screening oligos 32896 (allowing 2 mismatches):
+	|0%                                   50%                                  100%|
+	================================================================================
+		73.32% skipped, 26.68% checked (8776 of 32896), of those checked:
+		0.00% not in target, 26.56% increased p-value, 0.00% high p-value
+	Reading input files...
+	6714 total sequences read
+	Cache length = 11180
+	Using binomial scoring
+
+	Local Optimization Phase:
+	1 of 25 Initial Sequence: AAATTTCA... (-109.390)
+		Round 1: -157.23 AAATTTCA T:1847.2(30.83%),B:400.0(20.30%),P:1e-68
+		Round 2: -157.23 AAATTTCA T:1847.2(30.83%),B:400.0(20.30%),P:1e-68
+		=Final=: -81.29 AAATTTCA T:1200.0(23.95%),B:271.1(17.01%),P:1e-35
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	2 of 25 Initial Sequence: GAATATTC... (-89.500)
+		Round 1: -89.50 GAATATTC T:190.8(3.72%),B:22.4(1.24%),P:1e-38
+		Round 2: -89.50 GAATATTC T:190.8(3.72%),B:22.4(1.24%),P:1e-38
+		=Final=: -73.58 GAATATTC T:214.0(4.27%),B:28.0(1.75%),P:1e-31
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	3 of 25 Initial Sequence: AGTTTATT... (-89.199)
+		Round 1: -126.11 AGTTTATT T:1232.6(21.80%),B:259.4(13.70%),P:1e-54
+		Round 2: -136.55 CGCTTATT T:1881.4(31.30%),B:423.7(21.38%),P:1e-59
+		Round 3: -136.55 CGCTTATT T:1881.4(31.30%),B:423.7(21.38%),P:1e-59
+		=Final=: -62.21 CGCTTATT T:1688.0(33.69%),B:426.9(26.78%),P:1e-27
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	4 of 25 Initial Sequence: AGATATCT... (-88.125)
+		Round 1: -149.32 AKATATCT T:2309.3(36.92%),B:528.0(25.94%),P:1e-64
+		Round 2: -149.32 AKATATCT T:2309.3(36.92%),B:528.0(25.94%),P:1e-64
+		=Final=: -46.19 AKATATCT T:1492.0(29.77%),B:383.7(24.07%),P:1e-20
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	5 of 25 Initial Sequence: GATATATA... (-96.241)
+		Round 1: -96.24 GATATATA T:50.4(0.99%),B:0.2(0.00%),P:1e-41
+		Round 2: -96.24 GATATATA T:50.4(0.99%),B:0.2(0.00%),P:1e-41
+		=Final=: -43.58 GATATATA T:94.0(1.88%),B:10.9(0.69%),P:1e-18
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	6 of 25 Initial Sequence: TATTAAAA... (-81.819)
+		Round 1: -137.51 TATYAAAA T:1119.1(20.01%),B:223.7(11.91%),P:1e-59
+		Round 2: -161.77 AATCAAAA T:2675.5(41.37%),B:615.5(29.52%),P:1e-70
+		Round 3: -161.77 AATCAAAA T:2675.5(41.37%),B:615.5(29.52%),P:1e-70
+		=Final=: -62.83 AATCAAAA T:1737.0(34.66%),B:440.8(27.65%),P:1e-27
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	7 of 25 Initial Sequence: GAAATTAG... (-79.776)
+		Round 1: -120.60 GAAATTAG T:843.5(15.49%),B:162.7(8.80%),P:1e-52
+		Round 2: -120.60 GAAATTAG T:843.5(15.49%),B:162.7(8.80%),P:1e-52
+		=Final=: -73.91 GAAATTAG T:898.0(17.92%),B:193.8(12.16%),P:1e-32
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	8 of 25 Initial Sequence: GGTTTAAA... (-77.915)
+		Round 1: -112.95 GGTTTAAA T:998.2(18.06%),B:205.5(11.01%),P:1e-49
+		Round 2: -112.95 GGTTTAAA T:998.2(18.06%),B:205.5(11.01%),P:1e-49
+		=Final=: -54.71 GGTTTAAA T:706.0(14.09%),B:153.6(9.64%),P:1e-23
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	9 of 25 Initial Sequence: AAAATATG... (-75.652)
+		Round 1: -142.78 AAAATATG T:1428.4(24.80%),B:300.2(15.69%),P:1e-62
+		Round 2: -152.71 AAAATATA T:3347.7(48.73%),B:806.7(36.77%),P:1e-66
+		Round 3: -152.71 AAAATATA T:3347.7(48.73%),B:806.7(36.77%),P:1e-66
+		=Final=: -40.67 AAAATATA T:1812.0(36.16%),B:485.3(30.44%),P:1e-17
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	10 of 25 Initial Sequence: TAATTCAT... (-75.808)
+		Round 1: -105.03 TAATTCAT T:749.7(13.88%),B:145.7(7.92%),P:1e-45
+		Round 2: -105.03 TAATTCAT T:749.7(13.88%),B:145.7(7.92%),P:1e-45
+		=Final=: -58.30 TAATTCAT T:490.0(9.78%),B:95.2(5.97%),P:1e-25
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	11 of 25 Initial Sequence: AAACGATA... (-74.508)
+		Round 1: -93.09 AAACGATA T:159.5(3.12%),B:16.1(0.91%),P:1e-40
+		Round 2: -93.09 AAACGATA T:159.5(3.12%),B:16.1(0.91%),P:1e-40
+		=Final=: -68.60 AAACGATA T:183.0(3.65%),B:22.2(1.39%),P:1e-29
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	12 of 25 Initial Sequence: ACGGTTTA... (-74.011)
+		Round 1: -110.92 ACGGTTTA T:139.4(2.74%),B:11.9(0.62%),P:1e-48
+		Round 2: -110.92 ACGGTTTA T:139.4(2.74%),B:11.9(0.62%),P:1e-48
+		=Final=: -58.86 ACGGTTTA T:173.0(3.45%),B:22.8(1.43%),P:1e-25
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	13 of 25 Initial Sequence: CCTATATT... (-69.731)
+		Round 1: -138.87 CCTATATT T:817.6(15.05%),B:148.2(8.07%),P:1e-60
+		Round 2: -138.87 CCTATATT T:817.6(15.05%),B:148.2(8.07%),P:1e-60
+		=Final=: -69.99 CCTATATT T:654.0(13.05%),B:131.3(8.24%),P:1e-30
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	14 of 25 Initial Sequence: ACATAGTT... (-68.359)
+		Round 1: -101.80 ACATAGTT T:212.4(4.14%),B:24.9(1.36%),P:1e-44
+		Round 2: -101.80 ACATAGTT T:212.4(4.14%),B:24.9(1.36%),P:1e-44
+		=Final=: -69.24 ACATAGTT T:263.0(5.25%),B:38.0(2.38%),P:1e-30
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	15 of 25 Initial Sequence: ATCGAAAT... (-67.223)
+		Round 1: -83.11 ATCGAAAT T:133.5(2.62%),B:13.5(0.74%),P:1e-36
+		Round 2: -86.08 WTCGAAAW T:405.7(7.76%),B:69.4(3.85%),P:1e-37
+		Round 3: -108.11 TKCGAAAT T:322.0(6.22%),B:44.1(2.47%),P:1e-46
+		Round 4: -126.26 TTCGAAAT T:209.3(4.09%),B:20.8(1.13%),P:1e-54
+		Round 5: -126.26 TTCGAAAT T:209.3(4.09%),B:20.8(1.13%),P:1e-54
+		=Final=: -87.16 TTCGAAAT T:233.0(4.65%),B:28.1(1.76%),P:1e-37
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	16 of 25 Initial Sequence: TTTCCGGA... (-66.377)
+		Round 1: -109.33 TTTCCGGA T:3266.8(47.89%),B:834.0(37.77%),P:1e-47
+		Round 2: -123.27 TTTCCGGA T:2656.8(41.14%),B:647.5(30.79%),P:1e-53
+		Round 3: -123.27 TTTCCGGA T:2656.8(41.14%),B:647.5(30.79%),P:1e-53
+		=Final=: -53.15 TTTCCGGA T:2181.0(43.52%),B:584.5(36.67%),P:1e-23
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	17 of 25 Initial Sequence: AATCGAGA... (-70.503)
+		Round 1: -70.50 AATCGAGA T:62.6(1.23%),B:5.0(0.23%),P:1e-30
+		Round 2: -70.50 AATCGAGA T:62.6(1.23%),B:5.0(0.23%),P:1e-30
+		=Final=: -25.36 AATCGAGA T:71.0(1.42%),B:9.1(0.57%),P:1e-11
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	18 of 25 Initial Sequence: CTACAATG... (-65.206)
+		Round 1: -77.38 CTACAATK T:736.4(13.66%),B:157.0(8.49%),P:1e-33
+		Round 2: -122.65 CTAYAATK T:2199.2(35.52%),B:522.7(25.69%),P:1e-53
+		Round 3: -140.05 CTACAATT T:1717.6(29.01%),B:377.7(19.30%),P:1e-60
+		Round 4: -140.05 CTACAATT T:1717.6(29.01%),B:377.7(19.30%),P:1e-60
+		=Final=: -56.56 CTACAATT T:1566.0(31.25%),B:395.9(24.84%),P:1e-24
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	19 of 25 Initial Sequence: TAGTCTAT... (-65.770)
+		Round 1: -65.77 TAGTCTAT T:249.9(4.85%),B:39.7(2.19%),P:1e-28
+		Round 2: -65.77 TAGTCTAT T:249.9(4.85%),B:39.7(2.19%),P:1e-28
+		=Final=: -4.23 TAGTCTAT T:192.0(3.83%),B:52.1(3.27%),P:1e-1
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	20 of 25 Initial Sequence: AAGAATTT... (-65.040)
+		Round 1: -120.03 AAGAATTT T:2582.2(40.27%),B:630.9(30.12%),P:1e-52
+		Round 2: -120.03 AAGAATTT T:2582.2(40.27%),B:630.9(30.12%),P:1e-52
+		=Final=: -69.64 AAGAATTT T:1122.0(22.39%),B:257.6(16.16%),P:1e-30
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	21 of 25 Initial Sequence: GACTTTGT... (-64.037)
+		Round 1: -73.97 GACTTTGT T:426.3(8.15%),B:78.9(4.34%),P:1e-32
+		Round 2: -73.97 GACTTTGT T:426.3(8.15%),B:78.9(4.34%),P:1e-32
+		=Final=: -36.17 GACTTTGT T:475.0(9.48%),B:103.8(6.51%),P:1e-15
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	22 of 25 Initial Sequence: TAATACGA... (-63.461)
+		Round 1: -80.63 TAATACGA T:67.6(1.33%),B:4.1(0.23%),P:1e-35
+		Round 2: -93.31 TAATGCGA T:220.2(4.30%),B:27.5(1.52%),P:1e-40
+		Round 3: -93.31 TAATGCGA T:220.2(4.30%),B:27.5(1.52%),P:1e-40
+		=Final=: -52.95 TAATGCGA T:210.0(4.19%),B:31.9(2.00%),P:1e-22
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	23 of 25 Initial Sequence: CGCGCGCG... (-62.977)
+		Round 1: -81.97 CGCGCGCG T:1255.7(22.16%),B:295.8(15.45%),P:1e-35
+		Round 2: -81.97 CGCGCGCG T:1255.7(22.16%),B:295.8(15.45%),P:1e-35
+		=Final=: -12.94 CGCGCGCG T:452.0(9.02%),B:116.8(7.33%),P:1e-5
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	24 of 25 Initial Sequence: GATCGTAT... (-60.888)
+		Round 1: -60.89 GATCGTAT T:37.4(0.74%),B:2.9(0.11%),P:1e-26
+		Round 2: -60.89 GATCGTAT T:37.4(0.74%),B:2.9(0.11%),P:1e-26
+		=Final=: -34.34 GATCGTAT T:43.0(0.86%),B:3.4(0.21%),P:1e-14
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	25 of 25 Initial Sequence: GTTTCAAA... (-60.331)
+		Round 1: -116.15 GTTTCAAA T:1822.5(30.49%),B:423.7(21.38%),P:1e-50
+		Round 2: -157.88 GTTTGAAA T:3814.5(53.29%),B:926.5(40.94%),P:1e-68
+		Round 3: -157.88 GTTTGAAA T:3814.5(53.29%),B:926.5(40.94%),P:1e-68
+		=Final=: -49.84 GTTTGAAA T:2494.0(49.77%),B:685.2(42.99%),P:1e-21
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+
+	Finalizing Enrichment Statistics (new in v3.4)
+	Reading input files...
+	6714 total sequences read
+	Cache length = 11180
+	Using binomial scoring
+	Checking enrichment of 25 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Output in file: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/C2_p12_k27ac_lost_vs_gained/homerMotifs.motifs8
+
+
+	Number of Trial motifs (-T) set to 8 (from 10) to work well with 8 CPUs
+	Scanning input files...
+	Parsing sequences...
+	|0%                                   50%                                  100%|
+	================================================================================
+	Total number of Oligos: 512834
+	Autoadjustment for sequence coverage in background: 1.10x
+
+	Oligos: 512834 of 551887 max
+	Tree  : 1051880 of 2759435 max
+	Optimizing memory usage...
+	Cache length = 11180
+	Using binomial scoring
+
+	Global Optimization Phase: Looking for enriched oligos with up to 2 mismatches...
+
+	Screening oligos 512834 (allowing 0 mismatches):
+	|0%                                   50%                                  100%|
+	================================================================================
+		1.69% skipped, 98.31% checked (504182 of 512834), of those checked:
+		1.69% not in target, 0.00% increased p-value, 0.00% high p-value
+
+	Screening oligos 512834 (allowing 1 mismatches):
+	|0%                                   50%                                  100%|
+	================================================================================
+		1.69% skipped, 98.31% checked (504182 of 512834), of those checked:
+		0.00% not in target, 46.99% increased p-value, 33.91% high p-value
+
+	Screening oligos 512834 (allowing 2 mismatches):
+	|0%                                   50%                                  100%|
+	================================================================================
+		64.72% skipped, 35.28% checked (180906 of 512834), of those checked:
+		0.00% not in target, 28.01% increased p-value, 0.00% high p-value
+	Reading input files...
+	6714 total sequences read
+	Cache length = 11180
+	Using binomial scoring
+
+	Local Optimization Phase:
+	1 of 25 Initial Sequence: TGCATATAGA... (-288.134)
+		Round 1: -325.11 TGCATATAGA T:119.5(2.35%),B:2.9(0.11%),P:1e-141
+		Round 2: -325.11 TGCATATAGA T:119.5(2.35%),B:2.9(0.11%),P:1e-141
+		=Final=: -36.71 TGCATATAGA T:27.0(0.54%),B:2.0(0.12%),P:1e-15
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	2 of 25 Initial Sequence: AAGATATATT... (-189.480)
+		Round 1: -311.52 AAGATATATT T:615.4(11.55%),B:63.2(3.52%),P:1e-135
+		Round 2: -311.52 AAGATATATT T:615.4(11.55%),B:63.2(3.52%),P:1e-135
+		=Final=: -236.54 AAGATATATT T:637.0(12.71%),B:78.5(4.92%),P:1e-102
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	3 of 25 Initial Sequence: ATATGAAAAT... (-183.310)
+		Round 1: -193.38 ATATGAAAAT T:101.2(2.00%),B:3.8(0.17%),P:1e-83
+		Round 2: -193.38 ATATGAAAAT T:101.2(2.00%),B:3.8(0.17%),P:1e-83
+		=Final=: -106.20 ATATGAAAAT T:118.0(2.35%),B:7.3(0.46%),P:1e-46
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	4 of 25 Initial Sequence: CATAATTTTA... (-140.640)
+		Round 1: -222.18 CATAATTTTA T:587.8(11.06%),B:73.5(4.07%),P:1e-96
+		Round 2: -222.18 CATAATTTTA T:587.8(11.06%),B:73.5(4.07%),P:1e-96
+		=Final=: -129.90 CATAATTTTA T:608.0(12.13%),B:97.3(6.11%),P:1e-56
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	5 of 25 Initial Sequence: TGCATATTTT... (-144.481)
+		Round 1: -193.38 TGCATATTTT T:101.2(2.00%),B:3.4(0.17%),P:1e-83
+		Round 2: -219.69 TGCRTATTTT T:110.8(2.17%),B:3.7(0.17%),P:1e-95
+		Round 3: -219.69 TGCRTATTTT T:110.8(2.17%),B:3.7(0.17%),P:1e-95
+		=Final=: -148.18 TGCRTATTTT T:132.0(2.63%),B:6.3(0.40%),P:1e-64
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	6 of 25 Initial Sequence: GGAAAATAAA... (-136.735)
+		Round 1: -206.56 GGAAAATAAA T:1602.4(27.37%),B:309.4(16.11%),P:1e-89
+		Round 2: -242.38 GGAAAWTAAA T:2444.1(38.60%),B:498.8(24.66%),P:1e-105
+		Round 3: -248.83 GRAAAWWAAA T:3181.4(47.00%),B:677.1(31.95%),P:1e-108
+		Round 4: -275.20 GGAAAWTAAA T:3434.1(49.61%),B:720.1(33.59%),P:1e-119
+		Round 5: -275.20 GGAAAWTAAA T:3434.1(49.61%),B:720.1(33.59%),P:1e-119
+		=Final=: -101.49 GGAAAWTAAA T:2126.0(42.43%),B:525.8(32.99%),P:1e-44
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	7 of 25 Initial Sequence: AGGAAAACAA... (-163.640)
+		Round 1: -163.64 AGGAAAACAA T:72.4(1.43%),B:2.6(0.11%),P:1e-71
+		Round 2: -163.64 AGGAAAACAA T:72.4(1.43%),B:2.6(0.11%),P:1e-71
+		=Final=: -46.98 AGGAAAACAA T:97.0(1.94%),B:10.4(0.65%),P:1e-20
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	8 of 25 Initial Sequence: CATTTGAAAA... (-143.312)
+		Round 1: -165.11 CATTTGAAAA T:90.9(1.78%),B:3.4(0.17%),P:1e-71
+		Round 2: -204.97 CATTCGAAAA T:106.0(2.07%),B:3.9(0.17%),P:1e-89
+		Round 3: -204.97 CATTCGAAAA T:106.0(2.07%),B:3.9(0.17%),P:1e-89
+		=Final=: -136.48 CATTCGAAAA T:126.0(2.51%),B:6.5(0.41%),P:1e-59
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	9 of 25 Initial Sequence: TTGAAATTTC... (-132.014)
+		Round 1: -251.39 TTGAAATTTC T:210.0(4.09%),B:10.7(0.57%),P:1e-109
+		Round 2: -251.39 TTGAAATTTC T:210.0(4.09%),B:10.7(0.57%),P:1e-109
+		=Final=: -179.65 TTGAAATTTC T:167.0(3.33%),B:8.8(0.55%),P:1e-78
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	10 of 25 Initial Sequence: TTATTTATAT... (-132.014)
+		Round 1: -259.23 TTATTTATAT T:101.0(2.00%),B:2.8(0.11%),P:1e-112
+		Round 2: -259.23 TTATTTATAT T:101.0(2.00%),B:2.8(0.11%),P:1e-112
+		=Final=: -169.92 TTATTTATAT T:121.0(2.41%),B:4.3(0.27%),P:1e-73
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	11 of 25 Initial Sequence: GCAAAGAATA... (-130.442)
+		Round 1: -227.41 GCAAAGAATA T:548.8(10.36%),B:65.7(3.63%),P:1e-98
+		Round 2: -227.41 GCAAAGAATA T:548.8(10.36%),B:65.7(3.63%),P:1e-98
+		=Final=: -171.71 GCAAAGAATA T:441.0(8.80%),B:53.0(3.32%),P:1e-74
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	12 of 25 Initial Sequence: AAAAATATGT... (-128.938)
+		Round 1: -174.64 AAAAATATGT T:237.3(4.62%),B:19.8(1.07%),P:1e-75
+		Round 2: -216.85 AAARATATTT T:499.4(9.48%),B:57.2(3.19%),P:1e-94
+		Round 3: -216.85 AAARATATTT T:499.4(9.48%),B:57.2(3.19%),P:1e-94
+		=Final=: -148.01 AAARATATTT T:549.0(10.96%),B:79.1(4.96%),P:1e-64
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	13 of 25 Initial Sequence: TTTGAATTTT... (-117.360)
+		Round 1: -127.80 TTTGAATTTT T:143.6(2.81%),B:10.4(0.57%),P:1e-55
+		Round 2: -199.60 TCTGAAWTTT T:467.9(8.90%),B:54.7(3.02%),P:1e-86
+		Round 3: -205.32 YCTGAAWTAT T:532.4(10.07%),B:66.3(3.68%),P:1e-89
+		Round 4: -292.01 YCTGAAWTAT T:860.4(15.77%),B:112.6(6.17%),P:1e-126
+		Round 5: -292.01 YCTGAAWTAT T:860.4(15.77%),B:112.6(6.17%),P:1e-126
+		=Final=: -202.79 YCTGAAWTAT T:911.0(18.18%),B:145.0(9.10%),P:1e-88
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	14 of 25 Initial Sequence: AAGATTCAAA... (-117.447)
+		Round 1: -162.96 AAGATTCAAA T:581.4(10.95%),B:86.7(4.77%),P:1e-70
+		Round 2: -162.96 AAGATTCAAA T:581.4(10.95%),B:86.7(4.77%),P:1e-70
+		=Final=: -138.93 AAGATTCAAA T:633.0(12.63%),B:100.5(6.31%),P:1e-60
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	15 of 25 Initial Sequence: TAATGAAAAT... (-125.878)
+		Round 1: -135.22 TAATGAAAAT T:113.1(2.23%),B:6.2(0.34%),P:1e-58
+		Round 2: -137.34 TAATAAAAAT T:288.2(5.59%),B:33.0(1.80%),P:1e-59
+		Round 3: -292.78 TAATAAAAAT T:1865.8(31.08%),B:332.3(17.20%),P:1e-127
+		Round 4: -292.78 TAATAAAAAT T:1865.8(31.08%),B:332.3(17.20%),P:1e-127
+		=Final=: -124.27 TAATAAAAAT T:1048.0(20.91%),B:207.7(13.03%),P:1e-53
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	16 of 25 Initial Sequence: TTTTCTAAAC... (-113.813)
+		Round 1: -122.42 TTTTCTAAAC T:86.8(1.70%),B:4.3(0.23%),P:1e-53
+		Round 2: -129.43 TTTTCTAAAC T:89.9(1.76%),B:4.9(0.23%),P:1e-56
+		Round 3: -129.43 TTTTCTAAAC T:89.9(1.76%),B:4.9(0.23%),P:1e-56
+		=Final=: -83.01 TTTTCTAAAC T:70.0(1.40%),B:3.9(0.24%),P:1e-36
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	17 of 25 Initial Sequence: CTATAATAGT... (-108.845)
+		Round 1: -193.53 CTATAATAGT T:188.9(3.68%),B:11.6(0.62%),P:1e-84
+		Round 2: -193.53 CTATAATAGT T:188.9(3.68%),B:11.6(0.62%),P:1e-84
+		=Final=: -108.53 CTATAATAGT T:170.0(3.39%),B:14.2(0.89%),P:1e-47
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	18 of 25 Initial Sequence: ATAAACAACA... (-107.888)
+		Round 1: -107.89 ATAAACAACA T:54.1(1.07%),B:2.9(0.11%),P:1e-46
+		Round 2: -107.89 ATAAACAACA T:54.1(1.07%),B:2.9(0.11%),P:1e-46
+		=Final=: -54.12 ATAAACAACA T:63.0(1.26%),B:4.3(0.27%),P:1e-23
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	19 of 25 Initial Sequence: TTTCAAACCA... (-103.717)
+		Round 1: -178.18 TTTCAAACCA T:741.2(13.75%),B:116.9(6.38%),P:1e-77
+		Round 2: -178.18 TTTCAAACCA T:741.2(13.75%),B:116.9(6.38%),P:1e-77
+		=Final=: -121.11 TTTCAAACCA T:765.0(15.27%),B:137.6(8.63%),P:1e-52
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	20 of 25 Initial Sequence: ATAAAATGTG... (-102.195)
+		Round 1: -158.62 ATAAAATGTG T:124.1(2.44%),B:6.9(0.34%),P:1e-68
+		Round 2: -171.02 ATAAAATGCG T:107.1(2.11%),B:4.9(0.23%),P:1e-74
+		Round 3: -171.02 ATAAAATGCG T:107.1(2.11%),B:4.9(0.23%),P:1e-74
+		=Final=: -92.94 ATAAAATGCG T:132.0(2.63%),B:10.5(0.66%),P:1e-40
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	21 of 25 Initial Sequence: GAAAATTCTT... (-102.038)
+		Round 1: -156.45 GAAAATTCTT T:123.9(2.42%),B:6.4(0.34%),P:1e-67
+		Round 2: -156.45 GAAAATTCTT T:123.9(2.42%),B:6.4(0.34%),P:1e-67
+		=Final=: -99.18 GAAAATTCTT T:150.0(2.99%),B:12.8(0.80%),P:1e-43
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	22 of 25 Initial Sequence: ATAGATATCT... (-101.405)
+		Round 1: -286.26 ATAGATATCT T:192.3(3.76%),B:7.1(0.40%),P:1e-124
+		Round 2: -286.26 ATAGATATCT T:192.3(3.76%),B:7.1(0.40%),P:1e-124
+		=Final=: -178.01 ATAGATATCT T:216.0(4.31%),B:14.5(0.91%),P:1e-77
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	23 of 25 Initial Sequence: GTTTTGATAT... (-99.977)
+		Round 1: -156.67 GTTTTGATAT T:454.7(8.66%),B:61.8(3.41%),P:1e-68
+		Round 2: -156.67 GTTTTGATAT T:454.7(8.66%),B:61.8(3.41%),P:1e-68
+		=Final=: -120.64 GTTTTGATAT T:484.0(9.66%),B:72.2(4.53%),P:1e-52
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	24 of 25 Initial Sequence: GTTTTAAATA... (-99.747)
+		Round 1: -131.24 GTTTWAAATA T:120.4(2.37%),B:7.1(0.40%),P:1e-56
+		Round 2: -160.11 GTTTAAAATA T:240.6(4.68%),B:21.6(1.19%),P:1e-69
+		Round 3: -181.84 GTTKAAAATM T:331.3(6.39%),B:33.1(1.86%),P:1e-78
+		Round 4: -196.62 GTTTAAAATM T:891.9(16.29%),B:144.4(7.86%),P:1e-85
+		Round 5: -196.62 GTTTAAAATM T:891.9(16.29%),B:144.4(7.86%),P:1e-85
+		=Final=: -127.35 GTTTAAAATM T:940.0(18.76%),B:178.7(11.21%),P:1e-55
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	25 of 25 Initial Sequence: TTAAAAGAAG... (-119.810)
+		Round 1: -139.11 TTAAAAGAAG T:105.3(2.07%),B:5.5(0.28%),P:1e-60
+		Round 2: -139.11 TTAAAAGAAG T:105.3(2.07%),B:5.5(0.28%),P:1e-60
+		=Final=: -90.03 TTAAAAGAAG T:130.0(2.59%),B:10.2(0.64%),P:1e-39
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+
+	Finalizing Enrichment Statistics (new in v3.4)
+	Reading input files...
+	6714 total sequences read
+	Cache length = 11180
+	Using binomial scoring
+	Checking enrichment of 25 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Output in file: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/C2_p12_k27ac_lost_vs_gained/homerMotifs.motifs10
+
+
+	Number of Trial motifs (-T) set to 8 (from 10) to work well with 8 CPUs
+	-blen automatically set to 2
+	Scanning input files...
+	Parsing sequences...
+	|0%                                   50%                                  100%|
+	================================================================================
+	Total number of Oligos: 4862480
+	Autoadjustment for sequence coverage in background: 1.10x
+
+	Oligos: 4862480 of 8830118 max
+	Tree  : 10730748 of 44150590 max
+	Optimizing memory usage...
+	Cache length = 11180
+	Using binomial scoring
+
+	Global Optimization Phase: Looking for enriched oligos with up to 2 mismatches...
+
+	Screening oligos 4862480 (allowing 0 mismatches):
+	|0%                                   50%                                  100%|
+	===============================================================================
+		13.60% skipped, 86.40% checked (4201332 of 4862480), of those checked:
+		13.60% not in target, 0.00% increased p-value, 0.00% high p-value
+
+	Screening oligos 4862480 (allowing 1 mismatches):
+	|0%                                   50%                                  100%|
+	===============================================================================
+		13.60% skipped, 86.40% checked (4201332 of 4862480), of those checked:
+		0.00% not in target, 15.11% increased p-value, 39.45% high p-value
+
+	Screening oligos 4862480 (allowing 2 mismatches):
+	|0%                                   50%                                  100%|
+	===============================================================================
+		54.29% skipped, 45.71% checked (2222424 of 4862480), of those checked:
+		0.00% not in target, 34.81% increased p-value, 0.00% high p-value
+	Reading input files...
+	6714 total sequences read
+	Cache length = 11180
+	Using binomial scoring
+
+	Local Optimization Phase:
+	1 of 25 Initial Sequence: TAGGCTATATGC... (-277.222)
+		Round 1: -284.49 TAGGCTATATGC T:108.9(2.13%),B:2.4(0.11%),P:1e-123
+		Round 2: -295.46 TAGGCTATATGC T:111.4(2.19%),B:2.3(0.11%),P:1e-128
+		Round 3: -295.46 TAGGCTATATGC T:111.4(2.19%),B:2.3(0.11%),P:1e-128
+		=Final=: -20.45 TAGGCTATATGC T:145.0(2.89%),B:28.0(1.76%),P:1e-8
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	2 of 25 Initial Sequence: AAAAATATATAT... (-264.643)
+		Round 1: -264.64 AAAAATATATAT T:2989.7(44.93%),B:619.9(29.66%),P:1e-114
+		Round 2: -264.64 AAAAATATATAT T:2989.7(44.93%),B:619.9(29.66%),P:1e-114
+		=Final=: -26.98 AAAAATATATAT T:274.0(5.47%),B:56.3(3.53%),P:1e-11
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	3 of 25 Initial Sequence: TATTAATGATAT... (-206.853)
+		Round 1: -206.85 TATTAATGATAT T:85.0(1.68%),B:1.5(0.06%),P:1e-89
+		Round 2: -206.85 TATTAATGATAT T:85.0(1.68%),B:1.5(0.06%),P:1e-89
+		=Final=: -161.54 TATTAATGATAT T:105.0(2.10%),B:3.8(0.24%),P:1e-70
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	4 of 25 Initial Sequence: ATTCATATCATT... (-200.064)
+		Round 1: -203.45 ATTCATATCATT T:84.6(1.66%),B:2.6(0.11%),P:1e-88
+		Round 2: -203.45 ATTCATATCATT T:84.6(1.66%),B:2.6(0.11%),P:1e-88
+		=Final=: -125.88 ATTCATATCATT T:101.0(2.02%),B:4.5(0.28%),P:1e-54
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	5 of 25 Initial Sequence: ATTAATTTTCAA... (-199.056)
+		Round 1: -228.55 ATTAATTTTCAA T:549.2(10.38%),B:65.3(3.63%),P:1e-99
+		Round 2: -228.55 ATTAATTTTCAA T:549.2(10.38%),B:65.3(3.63%),P:1e-99
+		=Final=: -208.84 ATTAATTTTCAA T:87.0(1.74%),B:1.9(0.12%),P:1e-90
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	6 of 25 Initial Sequence: CTAAATTGTATT... (-193.325)
+		Round 1: -193.32 CTAAATTGTATT T:81.9(1.60%),B:2.8(0.11%),P:1e-83
+		Round 2: -193.32 CTAAATTGTATT T:81.9(1.60%),B:2.8(0.11%),P:1e-83
+		=Final=: -151.88 CTAAATTGTATT T:101.0(2.02%),B:3.6(0.23%),P:1e-65
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	7 of 25 Initial Sequence: AAGAGAGAACGA... (-193.325)
+		Round 1: -193.32 AAGAGAGAACGA T:81.1(1.60%),B:3.0(0.11%),P:1e-83
+		Round 2: -193.32 AAGAGAGAACGA T:81.1(1.60%),B:3.0(0.11%),P:1e-83
+		=Final=: -113.42 AAGAGAGAACGA T:95.0(1.90%),B:4.7(0.29%),P:1e-49
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	8 of 25 Initial Sequence: GTGTTCAAAAAT... (-193.325)
+		Round 1: -237.98 GTGTTCAAAAAT T:94.6(1.86%),B:3.0(0.11%),P:1e-103
+		Round 2: -237.98 GTGTTCAAAAAT T:94.6(1.86%),B:3.0(0.11%),P:1e-103
+		=Final=: -173.16 GTGTTCAAAAAT T:95.0(1.90%),B:2.7(0.17%),P:1e-75
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	9 of 25 Initial Sequence: ATTCTGACAATT... (-193.325)
+		Round 1: -255.66 ATTCTGACAATT T:99.9(1.96%),B:2.8(0.11%),P:1e-111
+		Round 2: -255.66 ATTCTGACAATT T:99.9(1.96%),B:2.8(0.11%),P:1e-111
+		=Final=: -112.15 ATTCTGACAATT T:113.0(2.26%),B:6.6(0.41%),P:1e-48
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	10 of 25 Initial Sequence: TTACTATATATT... (-193.325)
+		Round 1: -193.32 TTACTATATATT T:81.9(1.60%),B:2.9(0.11%),P:1e-83
+		Round 2: -193.32 TTACTATATATT T:81.9(1.60%),B:2.9(0.11%),P:1e-83
+		=Final=: -119.60 TTACTATATATT T:98.0(1.96%),B:4.2(0.26%),P:1e-51
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	11 of 25 Initial Sequence: AATAGATATATT... (-193.325)
+		Round 1: -259.23 AATAGATATATT T:100.8(1.98%),B:1.7(0.06%),P:1e-112
+		Round 2: -366.79 AAAAAATATTTT T:130.4(2.56%),B:2.8(0.11%),P:1e-159
+		Round 3: -481.13 AAAAAATATWTT T:160.9(3.14%),B:1.5(0.06%),P:1e-208
+		Round 4: -481.13 AAAAAATATWTT T:160.9(3.14%),B:1.5(0.06%),P:1e-208
+		=Final=: -373.25 AAAAAATATWTT T:133.0(2.65%),B:1.6(0.10%),P:1e-162
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	12 of 25 Initial Sequence: AAACAACTTATT... (-186.636)
+		Round 1: -186.64 AAACAACTTATT T:79.4(1.56%),B:3.0(0.11%),P:1e-81
+		Round 2: -186.64 AAACAACTTATT T:79.4(1.56%),B:3.0(0.11%),P:1e-81
+		=Final=: -142.38 AAACAACTTATT T:97.0(1.94%),B:3.9(0.24%),P:1e-61
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	13 of 25 Initial Sequence: TATTATTATAGA... (-186.636)
+		Round 1: -186.64 TATTATTATAGA T:79.5(1.56%),B:1.1(0.06%),P:1e-81
+		Round 2: -186.64 TATTATTATAGA T:79.5(1.56%),B:1.1(0.06%),P:1e-81
+		=Final=: -229.11 TATTATTATAGA T:93.0(1.86%),B:1.4(0.09%),P:1e-99
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	14 of 25 Initial Sequence: GAGATATATTCA... (-184.358)
+		Round 1: -184.36 GAGATATATTCA T:859.3(15.75%),B:141.2(7.70%),P:1e-80
+		Round 2: -184.36 GAGATATATTCA T:859.3(15.75%),B:141.2(7.70%),P:1e-80
+		=Final=: -108.13 GAGATATATTCA T:880.0(17.56%),B:171.5(10.76%),P:1e-46
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	15 of 25 Initial Sequence: AAATGGATATAT... (-200.064)
+		Round 1: -291.79 AAATGGATATAT T:110.6(2.17%),B:2.5(0.11%),P:1e-126
+		Round 2: -291.79 AAATGGATATAT T:110.6(2.17%),B:2.5(0.11%),P:1e-126
+		=Final=: -238.58 AAATGGATATAT T:135.0(2.69%),B:3.4(0.22%),P:1e-103
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	16 of 25 Initial Sequence: AAATTTCATAGA... (-181.941)
+		Round 1: -301.32 AAATTTCATAGA T:171.2(3.36%),B:5.7(0.28%),P:1e-130
+		Round 2: -301.32 AAATTTCATAGA T:171.2(3.36%),B:5.7(0.28%),P:1e-130
+		=Final=: -252.18 AAATTTCATAGA T:213.0(4.25%),B:9.9(0.62%),P:1e-109
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	17 of 25 Initial Sequence: CAATTCATAAAA... (-259.232)
+		Round 1: -374.48 CAATTCATAAAA T:132.9(2.60%),B:3.0(0.11%),P:1e-162
+		Round 2: -374.48 CAATTCATAAAA T:132.9(2.60%),B:3.0(0.11%),P:1e-162
+		=Final=: -213.80 CAATTCATAAAA T:152.0(3.03%),B:5.8(0.36%),P:1e-92
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	18 of 25 Initial Sequence: ACATATTCTATT... (-176.287)
+		Round 1: -176.29 ACATATTCTATT T:94.7(1.86%),B:3.5(0.17%),P:1e-76
+		Round 2: -176.29 ACATATTCTATT T:94.7(1.86%),B:3.5(0.17%),P:1e-76
+		=Final=: -143.05 ACATATTCTATT T:109.0(2.18%),B:4.6(0.29%),P:1e-62
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	19 of 25 Initial Sequence: TCAATTTTTATC... (-173.414)
+		Round 1: -173.41 TCAATTTTTATC T:75.3(1.49%),B:2.7(0.11%),P:1e-75
+		Round 2: -173.41 TCAATTTTTATC T:75.3(1.49%),B:2.7(0.11%),P:1e-75
+		=Final=: -114.91 TCAATTTTTATC T:85.0(1.70%),B:3.6(0.22%),P:1e-49
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	20 of 25 Initial Sequence: ACTTATAAATTT... (-170.142)
+		Round 1: -170.14 ACTTATAAATTT T:74.1(1.47%),B:3.0(0.11%),P:1e-73
+		Round 2: -170.14 ACTTATAAATTT T:74.1(1.47%),B:3.0(0.11%),P:1e-73
+		=Final=: -109.35 ACTTATAAATTT T:93.0(1.86%),B:5.0(0.31%),P:1e-47
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	21 of 25 Initial Sequence: ATCTGTTATATT... (-166.884)
+		Round 1: -166.88 ATCTGTTATATT T:73.2(1.45%),B:2.5(0.11%),P:1e-72
+		Round 2: -166.88 ATCTGTTATATT T:73.2(1.45%),B:2.5(0.11%),P:1e-72
+		=Final=: -97.40 ATCTGTTATATT T:87.0(1.74%),B:4.3(0.27%),P:1e-42
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	22 of 25 Initial Sequence: TTACATTTATTA... (-175.928)
+		Round 1: -200.06 TTACATTTATTA T:83.1(1.64%),B:1.3(0.06%),P:1e-86
+		Round 2: -200.06 TTACATTTATTA T:83.1(1.64%),B:1.3(0.06%),P:1e-86
+		=Final=: -186.98 TTACATTTATTA T:100.0(2.00%),B:2.0(0.13%),P:1e-81
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	23 of 25 Initial Sequence: CAAATTTCCTAT... (-166.884)
+		Round 1: -183.78 CAAATTTCCTAT T:165.9(3.24%),B:9.4(0.51%),P:1e-79
+		Round 2: -183.78 CAAATTTCCTAT T:165.9(3.24%),B:9.4(0.51%),P:1e-79
+		=Final=: -155.64 CAAATTTCCTAT T:187.0(3.73%),B:13.0(0.82%),P:1e-67
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	24 of 25 Initial Sequence: TATATAATTCAG... (-166.884)
+		Round 1: -166.88 TATATAATTCAG T:73.5(1.45%),B:2.6(0.11%),P:1e-72
+		Round 2: -166.88 TATATAATTCAG T:73.5(1.45%),B:2.6(0.11%),P:1e-72
+		=Final=: -101.34 TATATAATTCAG T:89.0(1.78%),B:4.7(0.30%),P:1e-44
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+	25 of 25 Initial Sequence: TTTAAGATCATC... (-166.884)
+		Round 1: -166.88 TTTAAGATCATC T:73.5(1.45%),B:2.3(0.11%),P:1e-72
+		Round 2: -166.88 TTTAAGATCATC T:73.5(1.45%),B:2.3(0.11%),P:1e-72
+		=Final=: -121.62 TTTAAGATCATC T:88.0(1.76%),B:3.3(0.20%),P:1e-52
+		Performing exhaustive masking of motif...
+		Reprioritizing potential motifs...
+
+	Finalizing Enrichment Statistics (new in v3.4)
+	Reading input files...
+	6714 total sequences read
+	Cache length = 11180
+	Using binomial scoring
+	Checking enrichment of 25 motif(s)
+	|0%                                    50%                                  100%|
+	=================================================================================
+	Output in file: /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/C2_p12_k27ac_lost_vs_gained/homerMotifs.motifs12
+
+	(Motifs in homer2 format)
+	Determining similar motifs...	75 reduced to 31 motifs
+	Outputing HTML and sequence logos for motif comparison...
+	Checking de novo motifs against known motifs...
+	Formatting HTML page...
+		1 of 31 (1e-102) similar to SD0003.1_at_AC_acceptor/Jaspar(0.657)
+		2 of 31 (1e-90) similar to Hmga1/MA2124.1/Jaspar(0.726)
+		3 of 31 (1e-77) similar to Mef2d(MADS)/Retina-Mef2d-ChIP-Seq(GSE61391)/Homer(0.674)
+		4 of 31 (1e-76) similar to CHR(?)/Hela-CellCycle-Expression/Homer(0.680)
+		5 of 31 (1e-74) similar to PH0064.1_Hoxb9/Jaspar(0.715)
+		6 of 31 (1e-74) similar to Pit1+1bp(Homeobox)/GCrat-Pit1-ChIP-Seq(GSE58009)/Homer(0.714)
+		7 of 31 (1e-73) similar to PB0019.1_Foxl1_1/Jaspar(0.738)
+		8 of 31 (1e-71) similar to PB0163.1_Six6_2/Jaspar(0.736)
+		9 of 31 (1e-68) similar to EWS:ERG-fusion(ETS)/CADO_ES1-EWS:ERG-ChIP-Seq(SRA014231)/Homer(0.778)
+		10 of 31 (1e-68) similar to PH0046.1_Hoxa10/Jaspar(0.718)
+		11 of 31 (1e-67) similar to PB0165.1_Sox11_2/Jaspar(0.677)
+		12 of 31 (1e-61) similar to PB0066.1_Sox17_1/Jaspar(0.648)
+		13 of 31 (1e-56) similar to LIN54/MA0619.2/Jaspar(0.800)
+		14 of 31 (1e-54) similar to ZNF35/MA2333.1/Jaspar(0.622)
+		15 of 31 (1e-53) similar to DPRX/MA1480.2/Jaspar(0.659)
+		16 of 31 (1e-53) similar to CHR(?)/Hela-CellCycle-Expression/Homer(0.753)
+		17 of 31 (1e-49) similar to LIN54/MA0619.2/Jaspar(0.718)
+		18 of 31 (1e-49) similar to PB0069.1_Sox21_1/Jaspar(0.674)
+		19 of 31 (1e-49) similar to PRDM1/MA0508.4/Jaspar(0.615)
+		20 of 31 (1e-46) similar to PB0146.1_Mafk_2/Jaspar(0.711)
+		21 of 31 (1e-43) similar to PB0119.1_Foxa2_2/Jaspar(0.663)
+		22 of 31 (1e-29) similar to HMBOX1/MA0895.2/Jaspar(0.739)
+		23 of 31 (1e-24) similar to Elf5/MA0136.4/Jaspar(0.657)
+		24 of 31 (1e-23) similar to Elk4(ETS)/Hela-Elk4-ChIP-Seq(GSE31477)/Homer(0.796)
+		25 of 31 (1e-20) similar to PH0044.1_Homez/Jaspar(0.774)
+		26 of 31 (1e-17) similar to HLF/MA0043.4/Jaspar(0.678)
+		27 of 31 (1e-17) similar to FOXN3/MA1489.1/Jaspar(0.745)
+		28 of 31 (1e-16) similar to SOX10/MA0442.3/Jaspar(0.851)
+		29 of 31 (1e-15) similar to Pit1(Homeobox)/GCrat-Pit1-ChIP-Seq(GSE58009)/Homer(0.678)
+		30 of 31 (1e-14) similar to PB0046.1_Mybl1_1/Jaspar(0.817)
+		31 of 31 (1e-5) similar to TCFL5/MA0632.3/Jaspar(0.876)
+	Job finished - if results look good, please send beer to ..
+
+	Cleaning up tmp files...
+
+
+HOMER completed successfully.
+  Significant known motifs (q < 0.05): 0
+
+End time: Wed Dec 23 06:52:08 PST 2026
+=========================================

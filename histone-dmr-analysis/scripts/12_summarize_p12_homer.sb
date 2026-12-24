@@ -1,0 +1,126 @@
+#!/bin/bash
+# histone_dmr_analysis/scripts/12_summarize_p12_homer.sb
+#SBATCH --job-name=p12_homer_summary
+#SBATCH --output=/expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/logs/%x_%j.out
+#SBATCH --partition=shared
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=4G
+#SBATCH --time=00:30:00
+#SBATCH --account=csd940
+
+# Summarize P12 HOMER motif enrichment results across all comparisons.
+# Specifically checks for NeuroD1/2 (5'CATATG) and Math1/Atoh1 (5'ACAGATGG)
+# motifs that Jai expects at hypomethylated DMRs.
+
+echo "========================================="
+echo "P12 HOMER Motif Enrichment — Results Summary"
+echo "========================================="
+echo "Job ID: $SLURM_JOB_ID"
+echo "Node: $HOSTNAME"
+echo "Start time: $(date)"
+echo "========================================="
+echo ""
+
+OUTPUT_BASE="/expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12"
+
+ALL_COMPARISONS=(
+    "A1_p12_mc_hyper_vs_genome"
+    "A2_p12_mc_hypo_vs_genome"
+    "A3_p12_hmc_hyper_vs_genome"
+    "A4_p12_hmc_hypo_vs_genome"
+    "A5_p12_coordinated_vs_discordant"
+    "C1_p12_k27ac_gained_vs_lost"
+    "C2_p12_k27ac_lost_vs_gained"
+    "C3_p12_k27ac_gained_vs_genome"
+    "C4_p12_k27ac_lost_vs_genome"
+    "D1_p12_k27me3_gained_vs_lost"
+    "D2_p12_k27me3_lost_vs_gained"
+    "D3_p12_k27me3_gained_vs_genome"
+    "D4_p12_k27me3_lost_vs_genome"
+)
+
+MOTIFS_OF_INTEREST=(
+    "REST" "NRSF" "YY1" "SUZ12" "EZH2"
+    "NeuroD" "MEF2" "CREB" "Brn2" "POU3F2"
+    "FOXK1" "FOXK2" "ASXL"
+    "CXXC" "IDAX" "TET"
+    "Math1" "Atoh1" "Neurog" "bHLH"
+    "E-box" "Olig2" "Ascl1"
+)
+
+COMPLETED=0
+FAILED=0
+
+for OUTDIR in "${ALL_COMPARISONS[@]}"; do
+    OUTPATH="${OUTPUT_BASE}/${OUTDIR}"
+    KNOWN="${OUTPATH}/knownResults.txt"
+
+    echo "--- ${OUTDIR} ---"
+
+    if [[ ! -f "$KNOWN" ]]; then
+        echo "  WARNING: knownResults.txt not found (job may have failed)"
+        FAILED=$((FAILED + 1))
+        echo ""
+        continue
+    fi
+
+    COMPLETED=$((COMPLETED + 1))
+    SIG_COUNT=$(awk -F'\t' 'NR>1 && $6+0 < 0.05' "$KNOWN" | wc -l | tr -d ' ')
+    echo "  Significant known motifs (q < 0.05): ${SIG_COUNT}"
+
+    echo "  Top 5 known motifs:"
+    awk -F'\t' 'NR>1 && NR<=6 {printf "    %s  p=%s  q=%s\n", $1, $3, $6}' "$KNOWN"
+
+    echo "  Motifs of interest:"
+    for MOTIF in "${MOTIFS_OF_INTEREST[@]}"; do
+        HIT=$(grep -i "${MOTIF}" "$KNOWN" | head -1)
+        if [[ -n "$HIT" ]]; then
+            MOT_NAME=$(echo "$HIT" | cut -f1)
+            MOT_P=$(echo "$HIT" | cut -f3)
+            MOT_Q=$(echo "$HIT" | cut -f6)
+            echo "    ${MOTIF}: ${MOT_NAME}  p=${MOT_P}  q=${MOT_Q}"
+        fi
+    done
+
+    DENOVO_COUNT=$(ls "${OUTPATH}"/homerResults/motif*.motif 2>/dev/null | wc -l | tr -d ' ')
+    echo "  De novo motifs found: ${DENOVO_COUNT}"
+
+    # Check de novo motifs for the specific sequences Jai mentioned
+    if [[ -d "${OUTPATH}/homerResults" ]]; then
+        for MOTIF_FILE in "${OUTPATH}"/homerResults/motif*.motif; do
+            if [[ -f "$MOTIF_FILE" ]]; then
+                BEST_MATCH=$(head -1 "$MOTIF_FILE" | grep -oi 'BestGuess:[^ ]*' | head -1)
+                if echo "$BEST_MATCH" | grep -qi 'NeuroD\|Math1\|Atoh1\|Neurog\|bHLH'; then
+                    echo "    ** De novo hit: $(basename "$MOTIF_FILE") → ${BEST_MATCH}"
+                fi
+            fi
+        done
+    fi
+    echo ""
+done
+
+echo "========================================="
+echo "Summary: ${COMPLETED}/${#ALL_COMPARISONS[@]} completed, ${FAILED}/${#ALL_COMPARISONS[@]} missing/failed"
+echo ""
+echo "KEY COMPARISONS for Jai's hypothesis (NeuroD1/2 + Math1 at hypomethylated DMRs):"
+echo "  → Check A2 (mc_hypo) for NeuroD/Math1/Atoh1/bHLH enrichment"
+echo "  → Check A4 (hmc_hypo) for the same motifs"
+echo "  → Check A5 (coordinated vs discordant) for differential motif usage"
+echo ""
+echo "Specific sequences to look for in de novo motifs:"
+echo "  5'CATATG  — NeuroD1/2 E-box (expect in A2/A4)"
+echo "  5'ACAGATGG — Math1/Atoh1 (expect in A2/A4)"
+echo ""
+echo "Output directory: ${OUTPUT_BASE}"
+echo ""
+echo "Next steps:"
+echo "  1. Review HTML reports: \${OUTPUT_BASE}/*/knownResults.html"
+echo "  2. rsync results to local:"
+echo "     rsync -avP expanse:${OUTPUT_BASE} histone_dmr_analysis/results/"
+echo ""
+echo "End time: $(date)"
+echo "========================================="
+
+exit ${FAILED}

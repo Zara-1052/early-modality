@@ -1,0 +1,56 @@
+=========================================
+P12 HOMER BED Preparation
+Job ID: 56680792  Node: exp-1-20  Start: Wed Dec 23 03:45:36 PST 2026
+=========================================
+Configuration:
+  P12 DMR mc:    /expanse/lustre/projects/csd940/zalibhai/early-modality/Results/gencode.vM25.mouse.genes.annotation/DMR_20261008_101358/DMR_mc_control__mutant_20261008_101358.bed
+  P12 DMR hmc:   /expanse/lustre/projects/csd940/zalibhai/early-modality/Results/gencode.vM25.mouse.genes.annotation/DMR_20261008_101358/DMR_hmc_control__mutant_20261008_101358.bed
+  P12 K27ac up:  /expanse/lustre/projects/csd940/zalibhai/early-modality/data/fullpeak/P12_H3K27ac_fullpeak_up.bed
+  P12 K27ac dn:  /expanse/lustre/projects/csd940/zalibhai/early-modality/data/fullpeak/P12_H3K27ac_fullpeak_down.bed
+  P12 K27me3 up: /expanse/lustre/projects/csd940/zalibhai/mariner_hi-c/peaks/new/P12_H3K27me3_up.bed
+  P12 K27me3 dn: /expanse/lustre/projects/csd940/zalibhai/mariner_hi-c/peaks/new/P12_H3K27me3_down.bed
+  Output BED:    /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds
+
+Input validation:
+  OK: DMR_mc_control__mutant_20261008_101358.bed (20995 lines)
+  OK: DMR_hmc_control__mutant_20261008_101358.bed (20995 lines)
+  OK: P12_H3K27ac_fullpeak_up.bed (1703 lines)
+  OK: P12_H3K27ac_fullpeak_down.bed (5013 lines)
+  OK: P12_H3K27me3_up.bed (1594 lines)
+  OK: P12_H3K27me3_down.bed (1913 lines)
+
+Converting P12 DMR BEDs...
+  mc_hyper_homer.bed:  532 regions
+  mc_hypo_homer.bed:   4552 regions
+  hmc_hyper_homer.bed: 2519 regions
+  hmc_hypo_homer.bed:  252 regions
+
+Extracting coordinated and discordant P12 DMR BEDs...
+  Coordinated genes (mc↑/hmc↓): 96
+  Discordant genes (mc↓/hmc↑):  1404
+  coordinated_q4.bed:  96 regions
+  discordant_q2.bed:   1404 regions
+
+Copying P12 K27ac fullpeak BEDs...
+  k27ac_gained.bed: 1703 regions
+  k27ac_lost.bed:   5013 regions
+
+Copying P12 K27me3 BEDs...
+  k27me3_gained.bed: 1594 regions
+  k27me3_lost.bed:   1913 regions
+
+Final BED validation:
+  OK: mc_hyper_homer.bed (532 regions)
+  OK: mc_hypo_homer.bed (4552 regions)
+  OK: hmc_hyper_homer.bed (2519 regions)
+  OK: hmc_hypo_homer.bed (252 regions)
+  OK: coordinated_q4.bed (96 regions)
+  OK: discordant_q2.bed (1404 regions)
+  OK: k27ac_gained.bed (1703 regions)
+  OK: k27ac_lost.bed (5013 regions)
+  OK: k27me3_gained.bed (1594 regions)
+  OK: k27me3_lost.bed (1913 regions)
+
+All 10 BED files validated successfully.
+End time: Wed Dec 23 03:45:37 PST 2026
+=========================================

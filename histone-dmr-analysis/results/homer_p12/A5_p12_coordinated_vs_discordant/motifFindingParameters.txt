@@ -1,0 +1,1 @@
+cmd = /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds/coordinated_q4.bed mm10 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/A5_p12_coordinated_vs_discordant -bg /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds/discordant_q2.bed -size given -mask -p 8

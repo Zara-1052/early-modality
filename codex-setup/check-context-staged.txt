@@ -1,0 +1,10 @@
+Test state: /Users/zakiralibhai/early-modality/codex-setup/checks/04eada1e48ba4e0ca2b6fe73b6ff6687
+PASS 650K and 720K boundaries, concurrent deduplication, skipped threshold and separate sessions
+PASS recovery, reset, long tool output, incomplete last record, missing transcript notice
+Live transcript (tokens, window, timestamp): (250668, 638400, '2026-12-20T07:40:23.244Z')
+Current thresholds: (500917, 554862)
+Traceback (most recent call last):
+  File "/Users/zakiralibhai/early-modality/codex-setup/check_context_reminder.py", line 110, in <module>
+    assert "Final reminder" in result, result
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Early reminder · 650,001 tokens in the last usage report. Review project continuity while there is room.

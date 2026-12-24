@@ -1,0 +1,1 @@
+cmd = /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/beds/mc_hypo_homer.bed mm10 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/results/homer_p12/A2_p12_mc_hypo_vs_genome -size given -mask -p 8

@@ -1,0 +1,157 @@
+#!/bin/bash
+# histone_dmr_analysis/scripts/01_prepare_adult_scatter_data.sb
+#SBATCH --job-name=scatter_prep
+#SBATCH --output=/expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/logs/%x_%j.out
+#SBATCH --partition=shared
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=16G
+#SBATCH --time=02:00:00
+#SBATCH --account=csd940
+
+# Join adult DiffBind histone-mark data with modality DMR data to produce
+# per-locus TSVs for scatter plots. For each mark × meth_type × region
+# combination, intersect DMR coordinates with DiffBind peaks and output
+# paired fold-change values.
+#
+# Output: data/scatter/scatter_data_{mark}_{meth}_{region}.tsv (18 files)
+
+source ~/.bashrc
+conda activate mariner_env
+set -eo pipefail
+
+BASE="/expanse/lustre/projects/csd940/zalibhai"
+OUT_BASE="${BASE}/histone_dmr_analysis"
+DATA_DIR="${OUT_BASE}/data/scatter"
+BED_WORK="${OUT_BASE}/data/beds/work"
+DMR_BASE="${BASE}/mariner_hi-c/biomodal/downstream/modality/DMR_processed/CG"
+DIFFBIND_DIR="${BASE}/mariner_hi-c/peaks/diffbind"
+
+mkdir -p "$DATA_DIR" "$BED_WORK"
+
+echo "========================================="
+echo "Scatter data preparation — adult DiffBind × DMR"
+echo "Job ID: $SLURM_JOB_ID  Node: $HOSTNAME  Start: $(date)"
+echo "========================================="
+
+# --- Step 1: Convert DiffBind TSVs to BED3+Fold+FDR ---
+
+MARKS=(K119ub K27ac K27me3)
+DIFFBIND_FILES=(
+    "${DIFFBIND_DIR}/K119ub_diffbind_results_summit_appended_ap.txt"
+    "${DIFFBIND_DIR}/K27ac_diffbind_results_summit_appended_ap.txt"
+    "${DIFFBIND_DIR}/K27me3_diffbind_results_summit_appended_ap.txt"
+)
+
+echo ""
+echo "--- Converting DiffBind TSVs to BED ---"
+for i in 0 1 2; do
+    MARK="${MARKS[$i]}"
+    INFILE="${DIFFBIND_FILES[$i]}"
+    OUTBED="${BED_WORK}/diffbind_${MARK}.bed"
+
+    if [[ ! -s "$INFILE" ]]; then
+        echo "ERROR: missing DiffBind file: $INFILE"
+        exit 1
+    fi
+
+    # Summit_Chr(1) Summit_Start(2) Summit_End(3) ... Fold(12) FDR(14)
+    awk -F'\t' 'NR>1 && $1~/^chr[0-9XY]+$/ {
+        print $1"\t"$2"\t"$3"\t"$12"\t"$14
+    }' "$INFILE" | sort -k1,1 -k2,2n > "$OUTBED"
+
+    echo "  ${MARK}: $(wc -l < "$OUTBED") peaks"
+done
+
+# --- Step 2: Prepare DMR BEDs per annotation × meth type ---
+
+ANNOTATIONS=(genes promoters cpg_islands cpg_shores cpg_shelves tss_region)
+METH_TYPES=(mc hmc)
+REGIONS_DISPLAY=(genes promoters cpg_islands cpg_shores cpg_shelves tss_region)
+
+echo ""
+echo "--- Preparing DMR BEDs per annotation ---"
+
+for METH in "${METH_TYPES[@]}"; do
+    for ANNOT in "${ANNOTATIONS[@]}"; do
+        SIG_BED="${DMR_BASE}/${ANNOT}/bed/${METH}_significant_q0.05.bed"
+        OUT_BED="${BED_WORK}/dmr_${METH}_${ANNOT}.bed"
+
+        if [[ ! -s "$SIG_BED" ]]; then
+            echo "  SKIP: $SIG_BED not found"
+            continue
+        fi
+
+        # modality BED format: Chromosome(1) Start(2) End(3) ... mod_fold_change(8) mod_difference(9) dmr_qvalue(12) Name(14)
+        # Add chr prefix, filter q<0.05, output BED with metadata
+        awk -F'\t' 'NR>1 && $12+0 < 0.05 {
+            chr = $1; if (chr !~ /^chr/) chr = "chr" chr
+            name = (NF >= 14) ? $14 : "."
+            print chr"\t"$2"\t"$3"\t"name"\t"$8"\t"$9"\t"$12
+        }' "$SIG_BED" | sort -k1,1 -k2,2n > "$OUT_BED"
+
+        echo "  ${METH}_${ANNOT}: $(wc -l < "$OUT_BED") DMRs"
+    done
+done
+
+# --- Step 3: Create "overall" DMR BEDs (union of all annotations) ---
+
+echo ""
+echo "--- Creating overall DMR BEDs (union of all annotations) ---"
+
+for METH in "${METH_TYPES[@]}"; do
+    OVERALL="${BED_WORK}/dmr_${METH}_overall.bed"
+    cat ${BED_WORK}/dmr_${METH}_*.bed 2>/dev/null \
+        | grep -v "^$" \
+        | sort -k1,1 -k2,2n \
+        | awk -F'\t' '!seen[$1":"$2":"$3]++' \
+        > "$OVERALL"
+    echo "  ${METH}_overall: $(wc -l < "$OVERALL") DMRs (deduplicated by coordinates)"
+done
+
+# --- Step 4: Intersect DMR × DiffBind for each combination ---
+
+echo ""
+echo "--- Intersecting DMR × DiffBind ---"
+
+REGION_KEYS=(overall genes promoters)
+
+for MARK in "${MARKS[@]}"; do
+    DIFFBED="${BED_WORK}/diffbind_${MARK}.bed"
+    for METH in "${METH_TYPES[@]}"; do
+        for REGION in "${REGION_KEYS[@]}"; do
+            DMR_BED="${BED_WORK}/dmr_${METH}_${REGION}.bed"
+            OUT_TSV="${DATA_DIR}/scatter_data_${MARK}_${METH}_${REGION}.tsv"
+
+            if [[ ! -s "$DMR_BED" ]]; then
+                echo "  SKIP: ${MARK}_${METH}_${REGION} (no DMR BED)"
+                continue
+            fi
+
+            # Header
+            echo -e "dmr_chr\tdmr_start\tdmr_end\tgene\tmeth_fold\tmeth_diff\tmeth_q\tmark_fold\tmark_fdr" > "$OUT_TSV"
+
+            # Intersect: -wa (DMR fields) -wb (DiffBind fields)
+            # DMR cols: chr(1) start(2) end(3) name(4) fold(5) diff(6) q(7)
+            # DiffBind cols: chr(8) start(9) end(10) fold(11) fdr(12)
+            # When multiple DiffBind peaks overlap one DMR, keep the one with smallest FDR
+            bedtools intersect -a "$DMR_BED" -b "$DIFFBED" -wa -wb \
+                | sort -k1,1 -k2,2n -k12,12g \
+                | awk -F'\t' '!seen[$1":"$2":"$3]++ {
+                    print $1"\t"$2"\t"$3"\t"$4"\t"$5"\t"$6"\t"$7"\t"$11"\t"$12
+                }' >> "$OUT_TSV"
+
+            N=$(($(wc -l < "$OUT_TSV") - 1))
+            echo "  ${MARK}_${METH}_${REGION}: ${N} paired loci"
+        done
+    done
+done
+
+echo ""
+echo "========================================="
+echo "Scatter data files:"
+ls -lh "$DATA_DIR"/scatter_data_*.tsv 2>/dev/null
+echo ""
+echo "End: $(date)"
+echo "========================================="

@@ -1,0 +1,71 @@
+=========================================
+Scatter data preparation — adult DiffBind × DMR
+Job ID: 56680791  Node: exp-1-20  Start: Wed Dec 23 03:44:30 PST 2026
+=========================================
+
+--- Converting DiffBind TSVs to BED ---
+  K119ub: 41354 peaks
+  K27ac: 25647 peaks
+  K27me3: 18320 peaks
+
+--- Preparing DMR BEDs per annotation ---
+  mc_genes: 10789 DMRs
+  mc_promoters: 1692 DMRs
+  mc_cpg_islands: 442 DMRs
+  mc_cpg_shores: 9842 DMRs
+  mc_cpg_shelves: 6924 DMRs
+  mc_tss_region: 192 DMRs
+  hmc_genes: 11499 DMRs
+  hmc_promoters: 430 DMRs
+  hmc_cpg_islands: 172 DMRs
+  hmc_cpg_shores: 4298 DMRs
+  hmc_cpg_shelves: 5040 DMRs
+  hmc_tss_region: 31 DMRs
+
+--- Creating overall DMR BEDs (union of all annotations) ---
+  mc_overall: 29665 DMRs (deduplicated by coordinates)
+  hmc_overall: 21349 DMRs (deduplicated by coordinates)
+
+--- Intersecting DMR × DiffBind ---
+  K119ub_mc_overall: 8583 paired loci
+  K119ub_mc_genes: 5379 paired loci
+  K119ub_mc_promoters: 348 paired loci
+  K119ub_hmc_overall: 6589 paired loci
+  K119ub_hmc_genes: 5234 paired loci
+  K119ub_hmc_promoters: 91 paired loci
+  K27ac_mc_overall: 9081 paired loci
+  K27ac_mc_genes: 6208 paired loci
+  K27ac_mc_promoters: 389 paired loci
+  K27ac_hmc_overall: 7725 paired loci
+  K27ac_hmc_genes: 6627 paired loci
+  K27ac_hmc_promoters: 90 paired loci
+  K27me3_mc_overall: 3128 paired loci
+  K27me3_mc_genes: 1859 paired loci
+  K27me3_mc_promoters: 132 paired loci
+  K27me3_hmc_overall: 2219 paired loci
+  K27me3_hmc_genes: 1721 paired loci
+  K27me3_hmc_promoters: 35 paired loci
+
+=========================================
+Scatter data files:
+-rw-r--r-- 1 zalibhai csd940 668K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K119ub_hmc_genes.tsv
+-rw-r--r-- 1 zalibhai csd940 833K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K119ub_hmc_overall.tsv
+-rw-r--r-- 1 zalibhai csd940  12K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K119ub_hmc_promoters.tsv
+-rw-r--r-- 1 zalibhai csd940 684K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K119ub_mc_genes.tsv
+-rw-r--r-- 1 zalibhai csd940 1.1M Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K119ub_mc_overall.tsv
+-rw-r--r-- 1 zalibhai csd940  44K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K119ub_mc_promoters.tsv
+-rw-r--r-- 1 zalibhai csd940 844K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27ac_hmc_genes.tsv
+-rw-r--r-- 1 zalibhai csd940 978K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27ac_hmc_overall.tsv
+-rw-r--r-- 1 zalibhai csd940  12K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27ac_hmc_promoters.tsv
+-rw-r--r-- 1 zalibhai csd940 785K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27ac_mc_genes.tsv
+-rw-r--r-- 1 zalibhai csd940 1.2M Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27ac_mc_overall.tsv
+-rw-r--r-- 1 zalibhai csd940  49K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27ac_mc_promoters.tsv
+-rw-r--r-- 1 zalibhai csd940 219K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27me3_hmc_genes.tsv
+-rw-r--r-- 1 zalibhai csd940 280K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27me3_hmc_overall.tsv
+-rw-r--r-- 1 zalibhai csd940 4.5K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27me3_hmc_promoters.tsv
+-rw-r--r-- 1 zalibhai csd940 237K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27me3_mc_genes.tsv
+-rw-r--r-- 1 zalibhai csd940 392K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27me3_mc_overall.tsv
+-rw-r--r-- 1 zalibhai csd940  17K Dec 23 03:44 /expanse/lustre/projects/csd940/zalibhai/histone_dmr_analysis/data/scatter/scatter_data_K27me3_mc_promoters.tsv
+
+End: Wed Dec 23 03:44:41 PST 2026
+=========================================
